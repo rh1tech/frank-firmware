@@ -387,9 +387,8 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-msx',
     releases: 'https://github.com/rh1tech/frank-msx/releases',
-    thumbnail: 'images/frank-msx/screen1.png',
+    thumbnail: 'images/frank-msx/screen2.png',
     screenshots: [
-      'images/frank-msx/screen1.png',
       'images/frank-msx/screen2.png',
       'images/frank-msx/screen3.png',
       'images/frank-msx/screen4.png',
@@ -718,7 +717,6 @@ export const FIRMWARE: Record<string, Firmware> = {
     thumbnail: 'images/frank-386/screen3.png',
     screenshots: [
       'images/frank-386/screen3.png',
-      'images/frank-386/screen1.png',
       'images/frank-386/screen2.png',
       'images/frank-386/screen4.png',
     ],
@@ -956,7 +954,6 @@ export const FIRMWARE: Record<string, Firmware> = {
       'images/frank-duke3d/screen1.png',
       'images/frank-duke3d/screen2.png',
       'images/frank-duke3d/screen3.png',
-      'images/frank-duke3d/screen4.png',
     ],
   },
   'frank-prince': {
@@ -1283,7 +1280,6 @@ export const FIRMWARE: Record<string, Firmware> = {
     thumbnail: 'images/frank-fodder/screen1.png',
     screenshots: [
       'images/frank-fodder/screen1.png',
-      'images/frank-fodder/screen2.png',
       'images/frank-fodder/screen3.png',
       'images/frank-fodder/screen4.png',
       'images/frank-fodder/screen5.png',
@@ -1539,9 +1535,8 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-kickstart',
     releases: 'https://github.com/rh1tech/frank-kickstart/releases',
-    thumbnail: 'images/frank-kickstart/screen1.png',
+    thumbnail: 'images/frank-kickstart/screen2.png',
     screenshots: [
-      'images/frank-kickstart/screen1.png',
       'images/frank-kickstart/screen2.png',
       'images/frank-kickstart/screen3.png',
     ],
@@ -1713,7 +1708,6 @@ export const FIRMWARE: Record<string, Firmware> = {
     screenshots: [
       'images/frank-blood/screen1.png',
       'images/frank-blood/screen2.png',
-      'images/frank-blood/screen3.png',
       'images/frank-blood/screen4.png',
     ],
   },
@@ -1772,7 +1766,6 @@ export const FIRMWARE: Record<string, Firmware> = {
       'images/frank-carma/screen1.png',
       'images/frank-carma/screen2.png',
       'images/frank-carma/screen3.png',
-      'images/frank-carma/screen4.png',
     ],
   },
   'frank-castle': {
@@ -1829,8 +1822,6 @@ export const FIRMWARE: Record<string, Firmware> = {
     screenshots: [
       'images/frank-castle/screen1.png',
       'images/frank-castle/screen2.png',
-      'images/frank-castle/screen3.png',
-      'images/frank-castle/screen4.png',
     ],
   },
   'frank-diablo': {
@@ -1946,7 +1937,6 @@ export const FIRMWARE: Record<string, Firmware> = {
       'images/frank-dk1/screen1.png',
       'images/frank-dk1/screen2.png',
       'images/frank-dk1/screen3.png',
-      'images/frank-dk1/screen4.png',
     ],
   },
   'frank-quake2': {
@@ -2115,7 +2105,6 @@ export const FIRMWARE: Record<string, Firmware> = {
       'images/frank-redneck/screen1.png',
       'images/frank-redneck/screen2.png',
       'images/frank-redneck/screen3.png',
-      'images/frank-redneck/screen4.png',
     ],
   },
   'frank-shadowwarrior': {
@@ -2667,7 +2656,6 @@ export const FIRMWARE: Record<string, Firmware> = {
     thumbnail: 'images/frank-dino/screen1.png',
     screenshots: [
       'images/frank-dino/screen1.png',
-      'images/frank-dino/screen2.png',
     ],
   },
   'frank-xt8086': {

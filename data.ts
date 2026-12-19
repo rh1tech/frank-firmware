@@ -954,6 +954,7 @@ export const FIRMWARE: Record<string, Firmware> = {
       'images/frank-duke3d/screen1.png',
       'images/frank-duke3d/screen2.png',
       'images/frank-duke3d/screen3.png',
+      'images/frank-duke3d/bench1.png',
     ],
   },
   'frank-prince': {
@@ -1277,15 +1278,15 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-fodder',
     releases: 'https://github.com/rh1tech/frank-fodder/releases',
-    thumbnail: 'images/frank-fodder/screen1.png',
+    thumbnail: 'images/frank-fodder/screen8.png',
     screenshots: [
+      'images/frank-fodder/screen8.png',
       'images/frank-fodder/screen1.png',
       'images/frank-fodder/screen3.png',
-      'images/frank-fodder/screen4.png',
       'images/frank-fodder/screen5.png',
       'images/frank-fodder/screen6.png',
       'images/frank-fodder/screen7.png',
-      'images/frank-fodder/screen8.png',
+      'images/frank-fodder/screen4.png',
     ],
   },
   // -----------------------------------------------------------------
@@ -1649,9 +1650,9 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M2'],
     repository: 'https://github.com/rh1tech/frank-ecat',
     releases: 'https://github.com/rh1tech/frank-ecat/releases',
-    thumbnail: 'images/frank-ecat/screen1.png',
+    thumbnail: 'images/frank-ecat/bench1.png',
     screenshots: [
-      'images/frank-ecat/screen1.png',
+      'images/frank-ecat/bench1.png',
     ],
   },
   'frank-blood': {
@@ -1704,11 +1705,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-blood',
     releases: 'https://github.com/rh1tech/frank-blood/releases',
-    thumbnail: 'images/frank-blood/screen1.png',
+    thumbnail: 'images/frank-blood/bench1.png',
     screenshots: [
-      'images/frank-blood/screen1.png',
+      'images/frank-blood/bench1.png',
+      'images/frank-blood/bench2.png',
+      'images/frank-blood/bench3.png',
       'images/frank-blood/screen2.png',
-      'images/frank-blood/screen4.png',
     ],
   },
   'frank-carma': {
@@ -1764,8 +1766,9 @@ export const FIRMWARE: Record<string, Firmware> = {
     thumbnail: 'images/frank-carma/screen1.png',
     screenshots: [
       'images/frank-carma/screen1.png',
+      'images/frank-carma/bench1.png',
       'images/frank-carma/screen2.png',
-      'images/frank-carma/screen3.png',
+      'images/frank-carma/bench2.png',
     ],
   },
   'frank-castle': {
@@ -2214,8 +2217,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M2'],
     repository: 'https://github.com/rh1tech/frank-war1',
     releases: 'https://github.com/rh1tech/frank-war1/releases',
-    thumbnail: 'images/placeholder.svg',
-    screenshots: [],
+    thumbnail: 'images/frank-war1/bench1.png',
+    screenshots: [
+      'images/frank-war1/bench1.png',
+      'images/frank-war1/bench2.png',
+      'images/frank-war1/bench3.png',
+    ],
   },
   'frank-war2': {
     slug: 'frank-war2',
@@ -2441,8 +2448,10 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M2'],
     repository: 'https://github.com/rh1tech/frank-gamepad',
     releases: 'https://github.com/rh1tech/frank-gamepad/releases',
-    thumbnail: 'images/placeholder.svg',
-    screenshots: [],
+    thumbnail: 'images/frank-gamepad/bench1.png',
+    screenshots: [
+      'images/frank-gamepad/bench1.png',
+    ],
   },
   'frank-manul': {
     slug: 'frank-manul',

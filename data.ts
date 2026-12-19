@@ -44,22 +44,41 @@ export const FIRMWARE_ORDER: string[] = [
   'frank-micro',
   'frank-c64',
   'frank-apple',
+  'frank-amiga',
+  'frank-ecat',
+  'frank-dino',
   // PC
   'frank-386',
+  'frank-xt8086',
   // Games
   'frank-idtech1',
-  'frank-doom',
-  'frank-heretic',
   'frank-wolf3d',
   'frank-duke3d',
   'frank-prince',
   'frank-digger',
   'frank-quest',
   'frank-fodder',
+  'frank-blood',
+  'frank-carma',
+  'frank-castle',
+  'frank-diablo',
+  'frank-dk1',
+  'frank-quake2',
+  'frank-redalert',
+  'frank-redneck',
+  'frank-shadowwarrior',
+  'frank-war1',
+  'frank-war2',
   // OS / Utilities
   'frank-os',
   'frank-video',
   'frank-kickstart',
+  'frank-dev',
+  'frank-test',
+  'frank-gamepad',
+  'frank-manul',
+  'frank-netcard',
+  'athena',
 ];
 
 export const FIRMWARE: Record<string, Firmware> = {
@@ -368,13 +387,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-msx',
     releases: 'https://github.com/rh1tech/frank-msx/releases',
-    thumbnail: 'images/frank-msx/screenshot4.png',
+    thumbnail: 'images/frank-msx/screen1.png',
     screenshots: [
-      'images/frank-msx/screenshot1.png',
-      'images/frank-msx/screenshot2.png',
-      'images/frank-msx/screenshot3.png',
-      'images/frank-msx/screenshot4.png',
-      'images/frank-msx/screenshot5.png',
+      'images/frank-msx/screen1.png',
+      'images/frank-msx/screen2.png',
+      'images/frank-msx/screen3.png',
+      'images/frank-msx/screen4.png',
     ],
   },
   'frank-cpc': {
@@ -407,13 +425,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-cpc',
     releases: 'https://github.com/rh1tech/frank-cpc/releases',
-    thumbnail: 'images/frank-cpc/screenshot1.jpg',
+    thumbnail: 'images/frank-cpc/screen1.jpg',
     screenshots: [
-      'images/frank-cpc/screenshot1.jpg',
-      'images/frank-cpc/screenshot2.jpg',
-      'images/frank-cpc/screenshot3.jpg',
-      'images/frank-cpc/screenshot4.jpg',
-      'images/frank-cpc/screenshot5.jpg',
+      'images/frank-cpc/screen1.jpg',
+      'images/frank-cpc/screen2.jpg',
+      'images/frank-cpc/screen3.jpg',
+      'images/frank-cpc/screen4.jpg',
     ],
   },
   'frank-micro': {
@@ -446,12 +463,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-micro',
     releases: 'https://github.com/rh1tech/frank-micro/releases',
-    thumbnail: 'images/frank-micro/screen_1.jpg',
+    thumbnail: 'images/frank-micro/screen1.jpg',
     screenshots: [
-      'images/frank-micro/screen_1.jpg',
-      'images/frank-micro/screen_2.jpg',
-      'images/frank-micro/screen_3.jpg',
-      'images/frank-micro/screen_4.jpg',
+      'images/frank-micro/screen1.jpg',
+      'images/frank-micro/screen2.jpg',
+      'images/frank-micro/screen3.jpg',
+      'images/frank-micro/screen4.jpg',
     ],
   },
   'frank-c64': {
@@ -529,10 +546,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-c64',
     releases: 'https://github.com/rh1tech/frank-c64/releases',
-    thumbnail: 'images/frank-c64/screen2.png',
+    thumbnail: 'images/frank-c64/screen1.png',
     screenshots: [
       'images/frank-c64/screen1.png',
       'images/frank-c64/screen2.png',
+      'images/frank-c64/screen3.png',
+      'images/frank-c64/screen4.png',
     ],
   },
   'frank-apple': {
@@ -696,13 +715,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-386',
     releases: 'https://github.com/rh1tech/frank-386/releases',
-    thumbnail: 'images/frank-386/screen3.png',
+    thumbnail: 'images/frank-386/screen1.png',
     screenshots: [
       'images/frank-386/screen1.png',
       'images/frank-386/screen2.png',
       'images/frank-386/screen3.png',
       'images/frank-386/screen4.png',
-      'images/frank-386/screen5.png',
     ],
   },
   // -----------------------------------------------------------------
@@ -778,170 +796,13 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-idtech1',
     releases: 'https://github.com/rh1tech/frank-idtech1/releases',
-    thumbnail: 'images/frank-idtech1/screen4.png',
+    thumbnail: 'images/frank-idtech1/screen1.png',
     screenshots: [
       'images/frank-idtech1/screen1.png',
       'images/frank-idtech1/screen2.png',
       'images/frank-idtech1/screen3.png',
       'images/frank-idtech1/screen4.png',
-      'images/frank-idtech1/screen5.png',
     ],
-  },
-  'frank-doom': {
-    slug: 'frank-doom',
-    name: 'frank-doom',
-    category: 'game',
-    excerptEn: 'Standalone DOOM port for FRANK.',
-    excerptRu: 'Отдельная прошивка DOOM для FRANK.',
-    excerptUk: 'Окрема прошивка DOOM для FRANK.',
-    excerptBe: 'Асобная прашыўка DOOM для FRANK.',
-    excerptDe: 'Eigenständiger DOOM-Port für FRANK.',
-    summaryEn:
-      'A standalone DOOM build for the RP2350, based on doomgeneric and Chocolate Doom. Faster cold boot than the combined idTech1 firmware when only DOOM is required.',
-    summaryRu:
-      'Отдельная сборка DOOM для RP2350 на основе doomgeneric и Chocolate Doom. Запускается быстрее, чем объединённая сборка idTech1, и предназначена для случаев, когда требуется только DOOM.',
-    summaryUk:
-      'Окрема збірка DOOM для RP2350 на основі doomgeneric і Chocolate Doom. Запускається швидше, ніж об’єднана збірка idTech1, і призначена для випадків, коли потрібен лише DOOM.',
-    summaryBe:
-      'Асобная зборка DOOM для RP2350 на аснове doomgeneric і Chocolate Doom. Запускаецца хутчэй, чым аб’яднаная зборка idTech1, і прызначана для выпадкаў, калі патрэбен толькі DOOM.',
-    summaryDe:
-      'Ein eigenständiger DOOM-Build für den RP2350 auf Basis von doomgeneric und Chocolate Doom. Schnellerer Kaltstart als die kombinierte idTech1-Firmware, wenn nur DOOM benötigt wird.',
-    historyEn:
-      'DOOM shipped on December 10, 1993, distributed by id Software as shareware over BBS uploads and FTP mirrors that nearly buckled under the demand. It defined the modern first-person shooter — texture-mapped 3D, a deathmatch mode that sold corporate America on networking, modding via WAD files, and a soundtrack that everyone of a certain age can still hum. After id open-sourced the engine in 1997, DOOM became the lingua franca of "can it run...?" lists.',
-    historyRu:
-      'DOOM был выпущен компанией id Software 10 декабря 1993 года и распространялся по модели shareware через сети BBS и FTP-зеркала. Игра определила облик современного FPS: текстурированная 3D-графика, режим deathmatch, поддержка пользовательских модификаций через WAD-файлы и характерный саундтрек. После публикации исходного кода движка в 1997 году DOOM был портирован на широкий ряд устройств; прошивка frank-doom продолжает этот ряд.',
-    historyUk:
-      'DOOM було випущено компанією id Software 10 грудня 1993 року, гра поширювалася за моделлю shareware через мережі BBS та FTP-дзеркала. Вона визначила обличчя сучасного FPS: текстурована 3D-графіка, режим deathmatch, підтримка користувацьких модифікацій через WAD-файли та характерний саундтрек. Після публікації вихідного коду рушія 1997 року DOOM було портовано на широкий ряд пристроїв; прошивка frank-doom продовжує цей ряд.',
-    historyBe:
-      'DOOM быў выпушчаны кампаніяй id Software 10 снежня 1993 года, гульня распаўсюджвалася па мадэлі shareware праз сеткі BBS і FTP-люстэркі. Яна вызначыла аблічча сучаснага FPS: тэкстураваная 3D-графіка, рэжым deathmatch, падтрымка карыстальніцкіх мадыфікацый праз WAD-файлы і характэрны саўндтрэк. Пасля публікацыі зыходнага кода рухавіка ў 1997 годзе DOOM быў партаваны на шырокі шэраг прылад; прашыўка frank-doom працягвае гэты шэраг.',
-    historyDe:
-      'DOOM erschien am 10. Dezember 1993 und wurde von id Software als Shareware über BBS-Uploads und FTP-Mirror verteilt, die unter dem Andrang fast zusammenbrachen. Es definierte den modernen Ego-Shooter — texturiertes 3D, ein Deathmatch-Modus, der die US-Wirtschaft vom Wert von Netzwerken überzeugte, Modding über WAD-Dateien und ein Soundtrack, den jeder ab einem gewissen Alter heute noch summen kann. Nachdem id 1997 die Engine quelloffen freigab, wurde DOOM zur Lingua franca der „Läuft das auf …?“-Listen.',
-    highlightsEn: [
-      'doomgeneric + Chocolate Doom engine, smaller image than the combined build.',
-      'Native 320×240 HDMI output via PIO.',
-      'OPL2 music via EMU8950 with ARM-assembly inner loop.',
-      'I2S audio output.',
-      'PS/2 keyboard and mouse, USB HID keyboard and mouse, USB hub supported.',
-      'Loads any DOOM-engine WAD from SD; saves to /savegame/.',
-    ],
-    highlightsRu: [
-      'Движок на основе doomgeneric и Chocolate Doom; меньший размер прошивки по сравнению с объединённой сборкой.',
-      'Нативный вывод HDMI 320×240 через PIO.',
-      'Музыка OPL2 через EMU8950 с внутренним циклом на ARM-ассемблере.',
-      'Вывод звука по I2S.',
-      'Поддержка PS/2-клавиатуры и мыши, USB HID-клавиатуры и мыши, USB-хабов.',
-      'Загрузка любых WAD-файлов формата DOOM с SD-карты; сохранения — в каталог /savegame/.',
-    ],
-    highlightsUk: [
-      'Рушій на основі doomgeneric та Chocolate Doom; менший розмір прошивки порівняно з об’єднаною збіркою.',
-      'Нативне виведення HDMI 320×240 через PIO.',
-      'Музика OPL2 через EMU8950 з внутрішнім циклом на ARM-асемблері.',
-      'Виведення звуку по I2S.',
-      'Підтримка PS/2-клавіатури та миші, USB HID-клавіатури та миші, USB-хабів.',
-      'Завантаження будь-яких WAD-файлів формату DOOM з SD-карти; збереження — у каталог /savegame/.',
-    ],
-    highlightsBe: [
-      'Рухавік на аснове doomgeneric і Chocolate Doom; меншы памер прашыўкі ў параўнанні з аб’яднанай зборкай.',
-      'Натыўны вывад HDMI 320×240 праз PIO.',
-      'Музыка OPL2 праз EMU8950 з унутраным цыклам на ARM-асэмблеры.',
-      'Вывад гуку па I2S.',
-      'Падтрымка PS/2-клавіятуры і мышы, USB HID-клавіятуры і мышы, USB-хабаў.',
-      'Загрузка любых WAD-файлаў фармату DOOM з SD-карты; захаванні — у каталог /savegame/.',
-    ],
-    highlightsDe: [
-      'doomgeneric + Chocolate-Doom-Engine, kleineres Image als der kombinierte Build.',
-      'Native HDMI-Ausgabe in 320×240 über PIO.',
-      'OPL2-Musik via EMU8950 mit innerer Schleife in ARM-Assembly.',
-      'I2S-Audio.',
-      'PS/2-Tastatur und -Maus, USB-HID-Tastatur und -Maus, USB-Hub unterstützt.',
-      'Lädt beliebige DOOM-Engine-WADs von der SD-Karte; speichert nach /savegame/.',
-    ],
-    videoOutputs: ['HDMI'],
-    audio: ['I2S'],
-    psram: 'required',
-    compatibility: ['M1', 'M2'],
-    repository: 'https://github.com/rh1tech/frank-doom',
-    releases: 'https://github.com/rh1tech/frank-doom/releases',
-    thumbnail: 'images/frank-doom/screen1.png',
-    screenshots: ['images/frank-doom/screen1.png'],
-  },
-  'frank-heretic': {
-    slug: 'frank-heretic',
-    name: 'frank-heretic',
-    category: 'game',
-    excerptEn: 'Standalone Heretic port for FRANK.',
-    excerptRu: 'Отдельная прошивка Heretic для FRANK.',
-    excerptUk: 'Окрема прошивка Heretic для FRANK.',
-    excerptBe: 'Асобная прашыўка Heretic для FRANK.',
-    excerptDe: 'Eigenständiger Heretic-Port für FRANK.',
-    summaryEn:
-      'A standalone Heretic build for FRANK based on Chocolate Heretic and doomgeneric. Smaller image and faster cold boot than the combined idTech1 firmware.',
-    summaryRu:
-      'Отдельная сборка Heretic для FRANK на основе Chocolate Heretic и doomgeneric. Меньший размер прошивки и более быстрая загрузка по сравнению с объединённой сборкой idTech1.',
-    summaryUk:
-      'Окрема збірка Heretic для FRANK на основі Chocolate Heretic і doomgeneric. Менший розмір прошивки та швидше завантаження порівняно з об’єднаною збіркою idTech1.',
-    summaryBe:
-      'Асобная зборка Heretic для FRANK на аснове Chocolate Heretic і doomgeneric. Меншы памер прашыўкі і хутчэйшая загрузка ў параўнанні з аб’яднанай зборкай idTech1.',
-    summaryDe:
-      'Ein eigenständiger Heretic-Build für FRANK auf Basis von Chocolate Heretic und doomgeneric. Kleineres Image und schnellerer Kaltstart als die kombinierte idTech1-Firmware.',
-    historyEn:
-      'Heretic was developed by Raven Software and published by id Software in December 1994, taking the DOOM engine into a fantasy setting. It introduced inventory items and full vertical aiming — small, surgical changes that other idTech1 games (including its own sequel Hexen) would inherit. Critically well-received and commercially solid, Heretic established Raven as id\'s long-running engine partner.',
-    historyRu:
-      'Heretic был разработан студией Raven Software и издан id Software в декабре 1994 года. Игра использовала движок DOOM, но переносила действие в фэнтезийный сеттинг. В Heretic была впервые реализована система инвентаря и полное вертикальное прицеливание — нововведения, которые позднее были унаследованы другими играми на idTech1, включая сиквел Hexen. Игра получила положительные оценки и устойчивые продажи, что закрепило за Raven Software статус постоянного партнёра id Software по разработке игр на их движках.',
-    historyUk:
-      'Heretic було розроблено студією Raven Software та видано id Software у грудні 1994 року. Гра використовувала рушій DOOM, але переносила дію у фентезійний сеттинг. У Heretic було вперше реалізовано систему інвентарю та повне вертикальне прицілювання — нововведення, які пізніше успадкували інші ігри на idTech1, включно з сиквелом Hexen. Гра отримала позитивні оцінки і стійкі продажі, що закріпило за Raven Software статус постійного партнера id Software з розробки ігор на їхніх рушіях.',
-    historyBe:
-      'Heretic быў распрацаваны студыяй Raven Software і выдадзены id Software у снежні 1994 года. Гульня выкарыстоўвала рухавік DOOM, але пераносіла дзеянне ў фэнтэзійны сэтынг. У Heretic упершыню была рэалізавана сістэма інвентара і поўнае вертыкальнае прыцэльванне — новаўвядзенні, якія пазней былі ўспадкаваны іншымі гульнямі на idTech1, уключаючы сіквел Hexen. Гульня атрымала станоўчыя адзнакі і ўстойлівыя продажы, што замацавала за Raven Software статус сталага партнёра id Software па распрацоўцы гульняў на іх рухавіках.',
-    historyDe:
-      'Heretic wurde von Raven Software entwickelt und im Dezember 1994 von id Software veröffentlicht. Es überführte die DOOM-Engine in eine Fantasy-Welt und führte Inventar-Items und volles vertikales Zielen ein — kleine, gezielte Änderungen, die spätere idTech1-Spiele (einschließlich des eigenen Nachfolgers Hexen) übernahmen. Mit guten Kritiken und solidem kommerziellem Erfolg etablierte Heretic Raven als langjährigen Engine-Partner von id.',
-    highlightsEn: [
-      'Chocolate Heretic + doomgeneric engine, faster cold boot than the combined image.',
-      'Native 320×240 HDMI output via PIO.',
-      'OPL2 music via EMU8950 (pure C path).',
-      'I2S audio output.',
-      'Loads HERETIC.WAD or HERETIC1.WAD (shareware) from SD; saves to heretic/saves/.',
-      'PS/2 keyboard and mouse, USB HID keyboard and mouse.',
-    ],
-    highlightsRu: [
-      'Движок Chocolate Heretic + doomgeneric; ускоренная загрузка по сравнению с объединённой сборкой.',
-      'Нативный вывод HDMI 320×240 через PIO.',
-      'Музыка OPL2 через EMU8950 (чистый C, без ARM-ассемблерных оптимизаций).',
-      'Вывод звука по I2S.',
-      'Загрузка HERETIC.WAD или HERETIC1.WAD (shareware) с SD-карты; сохранения — в каталог heretic/saves/.',
-      'Поддержка PS/2-клавиатуры и мыши, USB HID-клавиатуры и мыши.',
-    ],
-    highlightsUk: [
-      'Рушій Chocolate Heretic + doomgeneric; пришвидшене завантаження порівняно з об’єднаною збіркою.',
-      'Нативне виведення HDMI 320×240 через PIO.',
-      'Музика OPL2 через EMU8950 (чистий C, без ARM-асемблерних оптимізацій).',
-      'Виведення звуку по I2S.',
-      'Завантаження HERETIC.WAD або HERETIC1.WAD (shareware) з SD-карти; збереження — у каталог heretic/saves/.',
-      'Підтримка PS/2-клавіатури та миші, USB HID-клавіатури та миші.',
-    ],
-    highlightsBe: [
-      'Рухавік Chocolate Heretic + doomgeneric; паскораная загрузка ў параўнанні з аб’яднанай зборкай.',
-      'Натыўны вывад HDMI 320×240 праз PIO.',
-      'Музыка OPL2 праз EMU8950 (чысты C, без ARM-асэмблерных аптымізацый).',
-      'Вывад гуку па I2S.',
-      'Загрузка HERETIC.WAD або HERETIC1.WAD (shareware) з SD-карты; захаванні — у каталог heretic/saves/.',
-      'Падтрымка PS/2-клавіятуры і мышы, USB HID-клавіятуры і мышы.',
-    ],
-    highlightsDe: [
-      'Chocolate-Heretic- + doomgeneric-Engine, schnellerer Kaltstart als das kombinierte Image.',
-      'Native HDMI-Ausgabe in 320×240 über PIO.',
-      'OPL2-Musik via EMU8950 (reiner C-Pfad).',
-      'I2S-Audio.',
-      'Lädt HERETIC.WAD oder HERETIC1.WAD (Shareware) von der SD-Karte; speichert nach heretic/saves/.',
-      'PS/2-Tastatur und -Maus, USB-HID-Tastatur und -Maus.',
-    ],
-    videoOutputs: ['HDMI'],
-    audio: ['I2S'],
-    psram: 'required',
-    compatibility: ['M1', 'M2'],
-    repository: 'https://github.com/rh1tech/frank-heretic',
-    releases: 'https://github.com/rh1tech/frank-heretic/releases',
-    thumbnail: 'images/frank-heretic/screen1.png',
-    screenshots: ['images/frank-heretic/screen1.png'],
   },
   'frank-wolf3d': {
     slug: 'frank-wolf3d',
@@ -1090,7 +951,7 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-duke3d',
     releases: 'https://github.com/rh1tech/frank-duke3d/releases',
-    thumbnail: 'images/frank-duke3d/screen3.png',
+    thumbnail: 'images/frank-duke3d/screen1.png',
     screenshots: [
       'images/frank-duke3d/screen1.png',
       'images/frank-duke3d/screen2.png',
@@ -1336,15 +1197,12 @@ export const FIRMWARE: Record<string, Firmware> = {
     compatibility: ['M1', 'M2'],
     repository: 'https://github.com/rh1tech/frank-quest',
     releases: 'https://github.com/rh1tech/frank-quest/releases',
-    thumbnail: 'images/frank-quest/kyra.png',
+    thumbnail: 'images/frank-quest/screen1.png',
     screenshots: [
-      'images/frank-quest/intro.png',
-      'images/frank-quest/larry.png',
-      'images/frank-quest/throttle.png',
-      'images/frank-quest/throttle2.png',
-      'images/frank-quest/gobliins.png',
-      'images/frank-quest/kyra.png',
-      'images/frank-quest/loader.png',
+      'images/frank-quest/screen1.png',
+      'images/frank-quest/screen2.png',
+      'images/frank-quest/screen3.png',
+      'images/frank-quest/screen4.png',
     ],
   },
   'frank-fodder': {
@@ -1686,6 +1544,1188 @@ export const FIRMWARE: Record<string, Firmware> = {
       'images/frank-kickstart/screen1.png',
       'images/frank-kickstart/screen2.png',
       'images/frank-kickstart/screen3.png',
+    ],
+  },
+  'frank-amiga': {
+    slug: 'frank-amiga',
+    name: 'frank-amiga',
+    category: 'computer',
+    excerptEn: 'Amiga emulator for FRANK: A500, A500+, A600, A1200 and CD32.',
+    excerptRu: 'Эмулятор Amiga для FRANK: A500, A500+, A600, A1200 и CD32.',
+    excerptUk: 'Емулятор Amiga для FRANK: A500, A500+, A600, A1200 і CD32.',
+    excerptBe: 'Эмулятар Amiga для FRANK: A500, A500+, A600, A1200 і CD32.',
+    excerptDe: 'Amiga-Emulator für FRANK: A500, A500+, A600, A1200 und CD32.',
+    summaryEn:
+      'An Amiga emulator for the RP2350 boards with 8 MB PSRAM: the A500, A500+, A600, A1200 and CD32 on a single chip, or, on a two-chip FRANK Next, an A500 / A1200 with its chipset scheduled DMA slot by DMA slot. The single-chip build is based on pico-amiga.',
+    summaryRu:
+      'Эмулятор Amiga для плат на RP2350 с 8 МБ PSRAM: A500, A500+, A600, A1200 и CD32 на одном кристалле, а на двухкристальном FRANK Next — A500 / A1200 с чипсетом, работающим такт в такт по слотам DMA. Однокристальная сборка основана на pico-amiga.',
+    summaryUk:
+      'Емулятор Amiga для плат на RP2350 з 8 МБ PSRAM: A500, A500+, A600, A1200 і CD32 на одному кристалі, а на двокристальному FRANK Next — A500 / A1200 з чипсетом, що працює такт у такт за слотами DMA. Однокристальна збірка заснована на pico-amiga.',
+    summaryBe:
+      'Эмулятар Amiga для плат на RP2350 з 8 МБ PSRAM: A500, A500+, A600, A1200 і CD32 на адным крышталі, а на двухкрышталёвым FRANK Next — A500 / A1200 з чыпсэтам, які працуе такт у такт па слотах DMA. Аднакрышталёвая зборка заснаваная на pico-amiga.',
+    summaryDe:
+      'Ein Amiga-Emulator für RP2350-Platinen mit 8 MB PSRAM: A500, A500+, A600, A1200 und CD32 auf einem Chip, oder auf dem Zwei-Chip-FRANK-Next ein A500 / A1200, dessen Chipsatz DMA-Slot für DMA-Slot getaktet läuft. Der Ein-Chip-Build basiert auf pico-amiga.',
+    highlightsEn: [
+      'A500, A500+, A600, A1200 and CD32 models on one RP2350.',
+      'Two-chip mode on FRANK Next: the chipset runs on the second RP2350.',
+      'HDMI or DVI on every board, composite TV on M2; disks and CDs from the microSD card.',
+    ],
+    highlightsRu: [
+      'Модели A500, A500+, A600, A1200 и CD32 на одном RP2350.',
+      'Двухкристальный режим на FRANK Next: чипсет работает на втором RP2350.',
+      'HDMI или DVI на любой плате, композитный выход на M2; диски и CD с карты microSD.',
+    ],
+    highlightsUk: [
+      'Моделі A500, A500+, A600, A1200 і CD32 на одному RP2350.',
+      'Двокристальний режим на FRANK Next: чипсет працює на другому RP2350.',
+      'HDMI або DVI на будь-якій платі, композитний вихід на M2; диски й CD з картки microSD.',
+    ],
+    highlightsBe: [
+      'Мадэлі A500, A500+, A600, A1200 і CD32 на адным RP2350.',
+      'Двухкрышталёвы рэжым на FRANK Next: чыпсэт працуе на другім RP2350.',
+      'HDMI або DVI на любой плаце, кампазітны выхад на M2; дыскі і CD з карткі microSD.',
+    ],
+    highlightsDe: [
+      'A500, A500+, A600, A1200 und CD32 auf einem RP2350.',
+      'Zwei-Chip-Modus auf FRANK Next: der Chipsatz läuft auf dem zweiten RP2350.',
+      'HDMI oder DVI auf jeder Platine, Composite-TV auf M2; Disketten und CDs von der microSD-Karte.',
+    ],
+    videoOutputs: ['HDMI', 'Composite'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-amiga',
+    releases: 'https://github.com/rh1tech/frank-amiga/releases',
+    thumbnail: 'images/frank-amiga/screen1.png',
+    screenshots: [
+      'images/frank-amiga/screen1.png',
+      'images/frank-amiga/screen2.png',
+      'images/frank-amiga/screen3.png',
+      'images/frank-amiga/screen4.png',
+    ],
+  },
+  'frank-ecat': {
+    slug: 'frank-ecat',
+    name: 'frank-ecat',
+    category: 'computer',
+    excerptEn: 'Soviet and Eastern-bloc computers on FRANK (eCat3).',
+    excerptRu: 'Советские компьютеры и компьютеры соцлагеря на FRANK (eCat3).',
+    excerptUk: 'Радянські комп’ютери й комп’ютери соцтабору на FRANK (eCat3).',
+    excerptBe: 'Савецкія камп’ютары і камп’ютары сацлагера на FRANK (eCat3).',
+    excerptDe: 'Sowjetische und Ostblock-Computer auf FRANK (eCat3).',
+    summaryEn:
+      'Soviet and Eastern-bloc home and office computers on a single RP2350: eCat3, Mikhail Revzin’s universal emulator, compiled for the microcontroller. Each family is one firmware with its configurations and ROMs in flash: Agat, BK, DVK, Elektronika 85, Irisha, Orion-128, Poisk, Pravetz, Radio-86RK, UKNC and Unior.',
+    summaryRu:
+      'Советские домашние и офисные компьютеры и машины соцлагеря на одном RP2350: eCat3, универсальный эмулятор Михаила Ревзина, собранный для микроконтроллера. Каждое семейство — отдельная прошивка с конфигурациями и ПЗУ во флеш-памяти: Агат, БК, ДВК, Электроника 85, Ириша, Орион-128, Поиск, Правец, Радио-86РК, УКНЦ и Юниор.',
+    summaryUk:
+      'Радянські домашні й офісні комп’ютери та машини соцтабору на одному RP2350: eCat3, універсальний емулятор Михайла Ревзіна, зібраний для мікроконтролера. Кожна родина — окрема прошивка з конфігураціями й ПЗП у флеш-пам’яті: Агат, БК, ДВК, Електроніка 85, Іриша, Оріон-128, Пошук, Правець, Радіо-86РК, УКНЦ і Юніор.',
+    summaryBe:
+      'Савецкія хатнія і офісныя камп’ютары і машыны сацлагера на адным RP2350: eCat3, універсальны эмулятар Міхаіла Рэўзіна, сабраны для мікракантролера. Кожная сям’я — асобная прашыўка з канфігурацыямі і ПЗП у флэш-памяці: Агат, БК, ДВК, Электроніка 85, Ірыша, Арыён-128, Пошук, Правец, Радыё-86РК, УКНЦ і Юніор.',
+    summaryDe:
+      'Sowjetische und Ostblock-Heim- und Bürocomputer auf einem RP2350: eCat3, der universelle Emulator von Michail Rewsin, für den Mikrocontroller übersetzt. Jede Familie ist eine Firmware mit ihren Konfigurationen und ROMs im Flash: Agat, BK, DWK, Elektronika 85, Irischa, Orion-128, Poisk, Prawez, Radio-86RK, UKNC und Junior.',
+    highlightsEn: [
+      'Eleven machine families, from the BK-0010 to the UKNC.',
+      'HDMI picture and sound, a USB keyboard.',
+      'Disk and tape images on the microSD card.',
+    ],
+    highlightsRu: [
+      'Одиннадцать семейств машин — от БК-0010 до УКНЦ.',
+      'Изображение и звук по HDMI, USB-клавиатура.',
+      'Образы дисков и кассет на карте microSD.',
+    ],
+    highlightsUk: [
+      'Одинадцять родин машин — від БК-0010 до УКНЦ.',
+      'Зображення і звук через HDMI, USB-клавіатура.',
+      'Образи дисків і касет на картці microSD.',
+    ],
+    highlightsBe: [
+      'Адзінаццаць сем’яў машын — ад БК-0010 да УКНЦ.',
+      'Выява і гук праз HDMI, USB-клавіятура.',
+      'Вобразы дыскаў і касет на картцы microSD.',
+    ],
+    highlightsDe: [
+      'Elf Rechnerfamilien, vom BK-0010 bis zum UKNC.',
+      'Bild und Ton über HDMI, USB-Tastatur.',
+      'Disketten- und Kassetten-Images auf der microSD-Karte.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-ecat',
+    releases: 'https://github.com/rh1tech/frank-ecat/releases',
+    thumbnail: 'images/frank-ecat/screen1.png',
+    screenshots: [
+      'images/frank-ecat/screen1.png',
+    ],
+  },
+  'frank-blood': {
+    slug: 'frank-blood',
+    name: 'frank-blood',
+    category: 'game',
+    excerptEn: 'Blood (1997) on a single RP2350.',
+    excerptRu: 'Blood (1997) на одном RP2350.',
+    excerptUk: 'Blood (1997) на одному RP2350.',
+    excerptBe: 'Blood (1997) на адным RP2350.',
+    excerptDe: 'Blood (1997) auf einem einzigen RP2350.',
+    summaryEn:
+      'Blood, Monolith’s 1997 shooter, on a single RP2350 with 8 MB of PSRAM, on every frank-sdk board with a picture: HDMI, VGA or composite video, sound and music on HDMI or the board’s DAC, a USB keyboard, mouse or gamepad.',
+    summaryRu:
+      'Blood, шутер Monolith 1997 года, на одном RP2350 с 8 МБ PSRAM, на любой плате frank-sdk с видеовыходом: HDMI, VGA или композитный сигнал, звук и музыка по HDMI или через ЦАП платы, USB-клавиатура, мышь или геймпад.',
+    summaryUk:
+      'Blood, шутер Monolith 1997 року, на одному RP2350 з 8 МБ PSRAM, на будь-якій платі frank-sdk з відеовиходом: HDMI, VGA або композитний сигнал, звук і музика через HDMI або ЦАП плати, USB-клавіатура, миша чи геймпад.',
+    summaryBe:
+      'Blood, шутар Monolith 1997 года, на адным RP2350 з 8 МБ PSRAM, на любой плаце frank-sdk з відэавыхадам: HDMI, VGA або кампазітны сігнал, гук і музыка праз HDMI або ЦАП платы, USB-клавіятура, мыш ці геймпад.',
+    summaryDe:
+      'Blood, Monoliths Shooter von 1997, auf einem RP2350 mit 8 MB PSRAM, auf jeder frank-sdk-Platine mit Bildausgang: HDMI, VGA oder Composite, Ton und Musik über HDMI oder den DAC der Platine, USB-Tastatur, -Maus oder -Gamepad.',
+    highlightsEn: [
+      'The full game from your own data on the microSD card.',
+      'HDMI, VGA or composite TV, on every board frank-sdk drives.',
+      'Settings menu for display, sound and controls.',
+    ],
+    highlightsRu: [
+      'Полная игра с ваших данных на карте microSD.',
+      'HDMI, VGA или композитный выход на любой плате frank-sdk.',
+      'Меню настроек изображения, звука и управления.',
+    ],
+    highlightsUk: [
+      'Повна гра з ваших даних на картці microSD.',
+      'HDMI, VGA або композитний вихід на будь-якій платі frank-sdk.',
+      'Меню налаштувань зображення, звуку й керування.',
+    ],
+    highlightsBe: [
+      'Поўная гульня з вашых даных на картцы microSD.',
+      'HDMI, VGA або кампазітны выхад на любой плаце frank-sdk.',
+      'Меню наладаў выявы, гуку і кіравання.',
+    ],
+    highlightsDe: [
+      'Das ganze Spiel aus Ihren eigenen Daten auf der microSD-Karte.',
+      'HDMI, VGA oder Composite-TV auf jeder Platine, die frank-sdk unterstützt.',
+      'Einstellungsmenü für Bild, Ton und Steuerung.',
+    ],
+    videoOutputs: ['HDMI', 'VGA', 'Composite'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-blood',
+    releases: 'https://github.com/rh1tech/frank-blood/releases',
+    thumbnail: 'images/frank-blood/screen1.png',
+    screenshots: [
+      'images/frank-blood/screen1.png',
+      'images/frank-blood/screen2.png',
+      'images/frank-blood/screen3.png',
+      'images/frank-blood/screen4.png',
+    ],
+  },
+  'frank-carma': {
+    slug: 'frank-carma',
+    name: 'frank-carma',
+    category: 'game',
+    excerptEn: 'Carmageddon (1997) on a single RP2350.',
+    excerptRu: 'Carmageddon (1997) на одном RP2350.',
+    excerptUk: 'Carmageddon (1997) на одному RP2350.',
+    excerptBe: 'Carmageddon (1997) на адным RP2350.',
+    excerptDe: 'Carmageddon (1997) auf einem einzigen RP2350.',
+    summaryEn:
+      'Carmageddon, Stainless Software’s 1997 racer, on one RP2350 with 8 MB of PSRAM, built on dethrace: HDMI, VGA or composite video, the sound and the CD music on HDMI or the board’s DAC, a USB keyboard, mouse or gamepad, the game data on the SD card.',
+    summaryRu:
+      'Carmageddon, гонка Stainless Software 1997 года, на одном RP2350 с 8 МБ PSRAM, на основе dethrace: HDMI, VGA или композитный сигнал, звук и CD-музыка по HDMI или через ЦАП платы, USB-клавиатура, мышь или геймпад, данные игры на SD-карте.',
+    summaryUk:
+      'Carmageddon, перегони Stainless Software 1997 року, на одному RP2350 з 8 МБ PSRAM, на основі dethrace: HDMI, VGA або композитний сигнал, звук і CD-музика через HDMI або ЦАП плати, USB-клавіатура, миша чи геймпад, дані гри на SD-картці.',
+    summaryBe:
+      'Carmageddon, гонка Stainless Software 1997 года, на адным RP2350 з 8 МБ PSRAM, на аснове dethrace: HDMI, VGA або кампазітны сігнал, гук і CD-музыка праз HDMI або ЦАП платы, USB-клавіятура, мыш ці геймпад, даныя гульні на SD-картцы.',
+    summaryDe:
+      'Carmageddon, das Rennspiel von Stainless Software aus 1997, auf einem RP2350 mit 8 MB PSRAM, auf Basis von dethrace: HDMI, VGA oder Composite, Ton und CD-Musik über HDMI oder den DAC der Platine, USB-Tastatur, -Maus oder -Gamepad, Spieldaten auf der SD-Karte.',
+    highlightsEn: [
+      'The dethrace engine on frank-sdk, on every board with a picture.',
+      'CD music and sound effects over HDMI or I2S.',
+      'Your own game data on the microSD card.',
+    ],
+    highlightsRu: [
+      'Движок dethrace на frank-sdk — на любой плате с видеовыходом.',
+      'CD-музыка и звуковые эффекты по HDMI или I2S.',
+      'Ваши данные игры на карте microSD.',
+    ],
+    highlightsUk: [
+      'Рушій dethrace на frank-sdk — на будь-якій платі з відеовиходом.',
+      'CD-музика і звукові ефекти через HDMI або I2S.',
+      'Ваші дані гри на картці microSD.',
+    ],
+    highlightsBe: [
+      'Рухавік dethrace на frank-sdk — на любой плаце з відэавыхадам.',
+      'CD-музыка і гукавыя эфекты праз HDMI або I2S.',
+      'Вашы даныя гульні на картцы microSD.',
+    ],
+    highlightsDe: [
+      'Die dethrace-Engine auf frank-sdk, auf jeder Platine mit Bildausgang.',
+      'CD-Musik und Soundeffekte über HDMI oder I2S.',
+      'Ihre eigenen Spieldaten auf der microSD-Karte.',
+    ],
+    videoOutputs: ['HDMI', 'VGA', 'Composite'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-carma',
+    releases: 'https://github.com/rh1tech/frank-carma/releases',
+    thumbnail: 'images/frank-carma/screen1.png',
+    screenshots: [
+      'images/frank-carma/screen1.png',
+      'images/frank-carma/screen2.png',
+      'images/frank-carma/screen3.png',
+      'images/frank-carma/screen4.png',
+    ],
+  },
+  'frank-castle': {
+    slug: 'frank-castle',
+    name: 'frank-castle',
+    category: 'game',
+    excerptEn: 'Castlevania: Symphony of the Night on a single RP2350.',
+    excerptRu: 'Castlevania: Symphony of the Night на одном RP2350.',
+    excerptUk: 'Castlevania: Symphony of the Night на одному RP2350.',
+    excerptBe: 'Castlevania: Symphony of the Night на адным RP2350.',
+    excerptDe: 'Castlevania: Symphony of the Night auf einem einzigen RP2350.',
+    summaryEn:
+      'Castlevania: Symphony of the Night, Konami’s 1997 PlayStation classic, on a single RP2350 on the FRANK M2 board: HDMI picture and sound (or an I2S DAC), a USB keyboard or gamepad, and the game read straight from your own disc image on the microSD card.',
+    summaryRu:
+      'Castlevania: Symphony of the Night, классика Konami для PlayStation 1997 года, на одном RP2350 на плате FRANK M2: изображение и звук по HDMI (или через I2S ЦАП), USB-клавиатура или геймпад, игра читается прямо с вашего образа диска на карте microSD.',
+    summaryUk:
+      'Castlevania: Symphony of the Night, класика Konami для PlayStation 1997 року, на одному RP2350 на платі FRANK M2: зображення і звук через HDMI (або I2S ЦАП), USB-клавіатура чи геймпад, гра читається прямо з вашого образу диска на картці microSD.',
+    summaryBe:
+      'Castlevania: Symphony of the Night, класіка Konami для PlayStation 1997 года, на адным RP2350 на плаце FRANK M2: выява і гук праз HDMI (або I2S ЦАП), USB-клавіятура ці геймпад, гульня чытаецца проста з вашага вобраза дыска на картцы microSD.',
+    summaryDe:
+      'Castlevania: Symphony of the Night, Konamis PlayStation-Klassiker von 1997, auf einem RP2350 auf der FRANK-M2-Platine: Bild und Ton über HDMI (oder einen I2S-DAC), USB-Tastatur oder -Gamepad, das Spiel direkt von Ihrem eigenen Disc-Image auf der microSD-Karte.',
+    highlightsEn: [
+      'The PlayStation game from your own disc image.',
+      'HDMI picture and sound, or an I2S DAC.',
+      'USB keyboard or gamepad, with remappable controls.',
+    ],
+    highlightsRu: [
+      'Игра для PlayStation с вашего образа диска.',
+      'Изображение и звук по HDMI или через I2S ЦАП.',
+      'USB-клавиатура или геймпад, управление настраивается.',
+    ],
+    highlightsUk: [
+      'Гра для PlayStation з вашого образу диска.',
+      'Зображення і звук через HDMI або I2S ЦАП.',
+      'USB-клавіатура чи геймпад, керування налаштовується.',
+    ],
+    highlightsBe: [
+      'Гульня для PlayStation з вашага вобраза дыска.',
+      'Выява і гук праз HDMI або I2S ЦАП.',
+      'USB-клавіятура ці геймпад, кіраванне наладжваецца.',
+    ],
+    highlightsDe: [
+      'Das PlayStation-Spiel von Ihrem eigenen Disc-Image.',
+      'Bild und Ton über HDMI oder einen I2S-DAC.',
+      'USB-Tastatur oder -Gamepad mit frei belegbarer Steuerung.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-castle',
+    releases: 'https://github.com/rh1tech/frank-castle/releases',
+    thumbnail: 'images/frank-castle/screen1.png',
+    screenshots: [
+      'images/frank-castle/screen1.png',
+      'images/frank-castle/screen2.png',
+      'images/frank-castle/screen3.png',
+      'images/frank-castle/screen4.png',
+    ],
+  },
+  'frank-diablo': {
+    slug: 'frank-diablo',
+    name: 'frank-diablo',
+    category: 'game',
+    excerptEn: 'Diablo (DevilutionX) on a single RP2350.',
+    excerptRu: 'Diablo (DevilutionX) на одном RP2350.',
+    excerptUk: 'Diablo (DevilutionX) на одному RP2350.',
+    excerptBe: 'Diablo (DevilutionX) на адным RP2350.',
+    excerptDe: 'Diablo (DevilutionX) auf einem einzigen RP2350.',
+    summaryEn:
+      'Diablo for the RP2350: DevilutionX 1.5.5 at 640×480 on HDMI (HSTX, or PIO on the boards whose HDMI pins HSTX cannot reach), with sound over HDMI or the board’s I2S DAC, a USB keyboard and mouse, and your own game data on the SD card.',
+    summaryRu:
+      'Diablo для RP2350: DevilutionX 1.5.5 в 640×480 по HDMI (HSTX или PIO на платах, где выводы HDMI недоступны HSTX), звук по HDMI или через I2S ЦАП платы, USB-клавиатура и мышь, ваши данные игры на SD-карте.',
+    summaryUk:
+      'Diablo для RP2350: DevilutionX 1.5.5 у 640×480 через HDMI (HSTX або PIO на платах, де виводи HDMI недосяжні для HSTX), звук через HDMI або I2S ЦАП плати, USB-клавіатура і миша, ваші дані гри на SD-картці.',
+    summaryBe:
+      'Diablo для RP2350: DevilutionX 1.5.5 у 640×480 праз HDMI (HSTX або PIO на платах, дзе вывады HDMI недасяжныя для HSTX), гук праз HDMI або I2S ЦАП платы, USB-клавіятура і мыш, вашы даныя гульні на SD-картцы.',
+    summaryDe:
+      'Diablo für den RP2350: DevilutionX 1.5.5 in 640×480 über HDMI (HSTX, oder PIO auf Platinen, deren HDMI-Pins HSTX nicht erreicht), Ton über HDMI oder den I2S-DAC der Platine, USB-Tastatur und -Maus, Ihre eigenen Spieldaten auf der SD-Karte.',
+    highlightsEn: [
+      'DevilutionX 1.5.5 at 640×480.',
+      'HDMI over HSTX or PIO, sound over HDMI or I2S.',
+      'USB keyboard and mouse.',
+    ],
+    highlightsRu: [
+      'DevilutionX 1.5.5 в разрешении 640×480.',
+      'HDMI через HSTX или PIO, звук по HDMI или I2S.',
+      'USB-клавиатура и мышь.',
+    ],
+    highlightsUk: [
+      'DevilutionX 1.5.5 у роздільності 640×480.',
+      'HDMI через HSTX або PIO, звук через HDMI або I2S.',
+      'USB-клавіатура і миша.',
+    ],
+    highlightsBe: [
+      'DevilutionX 1.5.5 у раздзяляльнасці 640×480.',
+      'HDMI праз HSTX або PIO, гук праз HDMI або I2S.',
+      'USB-клавіятура і мыш.',
+    ],
+    highlightsDe: [
+      'DevilutionX 1.5.5 in 640×480.',
+      'HDMI über HSTX oder PIO, Ton über HDMI oder I2S.',
+      'USB-Tastatur und -Maus.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-diablo',
+    releases: 'https://github.com/rh1tech/frank-diablo/releases',
+    thumbnail: 'images/frank-diablo/screen1.png',
+    screenshots: [
+      'images/frank-diablo/screen1.png',
+      'images/frank-diablo/screen2.png',
+      'images/frank-diablo/screen3.png',
+      'images/frank-diablo/screen4.png',
+    ],
+  },
+  'frank-dk1': {
+    slug: 'frank-dk1',
+    name: 'frank-dk1',
+    category: 'game',
+    excerptEn: 'Dungeon Keeper (KeeperFX) on a single RP2350.',
+    excerptRu: 'Dungeon Keeper (KeeperFX) на одном RP2350.',
+    excerptUk: 'Dungeon Keeper (KeeperFX) на одному RP2350.',
+    excerptBe: 'Dungeon Keeper (KeeperFX) на адным RP2350.',
+    excerptDe: 'Dungeon Keeper (KeeperFX) auf einem einzigen RP2350.',
+    summaryEn:
+      'Dungeon Keeper, Bullfrog’s 1997 classic, for the FRANK RP2350 boards: KeeperFX 1.4.0, the open-source remake of the game’s code, on a single RP2350 with 8 MB of PSRAM. The menus at 640×480, the game at 320×200, on HDMI, with sound over HDMI or the board’s DAC.',
+    summaryRu:
+      'Dungeon Keeper, классика Bullfrog 1997 года, для плат FRANK на RP2350: KeeperFX 1.4.0, открытая переработка кода игры, на одном RP2350 с 8 МБ PSRAM. Меню в 640×480, игра в 320×200 по HDMI, звук по HDMI или через ЦАП платы.',
+    summaryUk:
+      'Dungeon Keeper, класика Bullfrog 1997 року, для плат FRANK на RP2350: KeeperFX 1.4.0, відкрита переробка коду гри, на одному RP2350 з 8 МБ PSRAM. Меню в 640×480, гра в 320×200 через HDMI, звук через HDMI або ЦАП плати.',
+    summaryBe:
+      'Dungeon Keeper, класіка Bullfrog 1997 года, для плат FRANK на RP2350: KeeperFX 1.4.0, адкрытая перапрацоўка кода гульні, на адным RP2350 з 8 МБ PSRAM. Меню ў 640×480, гульня ў 320×200 праз HDMI, гук праз HDMI або ЦАП платы.',
+    summaryDe:
+      'Dungeon Keeper, Bullfrogs Klassiker von 1997, für die FRANK-RP2350-Platinen: KeeperFX 1.4.0, die quelloffene Neufassung des Spielcodes, auf einem RP2350 mit 8 MB PSRAM. Menüs in 640×480, das Spiel in 320×200 über HDMI, Ton über HDMI oder den DAC der Platine.',
+    highlightsEn: [
+      'KeeperFX 1.4.0 with your own game data.',
+      'Menus at 640×480, the game at 320×200 on HDMI.',
+      'USB keyboard and mouse.',
+    ],
+    highlightsRu: [
+      'KeeperFX 1.4.0 с вашими данными игры.',
+      'Меню в 640×480, игра в 320×200 по HDMI.',
+      'USB-клавиатура и мышь.',
+    ],
+    highlightsUk: [
+      'KeeperFX 1.4.0 з вашими даними гри.',
+      'Меню в 640×480, гра в 320×200 через HDMI.',
+      'USB-клавіатура і миша.',
+    ],
+    highlightsBe: [
+      'KeeperFX 1.4.0 з вашымі данымі гульні.',
+      'Меню ў 640×480, гульня ў 320×200 праз HDMI.',
+      'USB-клавіятура і мыш.',
+    ],
+    highlightsDe: [
+      'KeeperFX 1.4.0 mit Ihren eigenen Spieldaten.',
+      'Menüs in 640×480, das Spiel in 320×200 über HDMI.',
+      'USB-Tastatur und -Maus.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-dk1',
+    releases: 'https://github.com/rh1tech/frank-dk1/releases',
+    thumbnail: 'images/frank-dk1/screen1.png',
+    screenshots: [
+      'images/frank-dk1/screen1.png',
+      'images/frank-dk1/screen2.png',
+      'images/frank-dk1/screen3.png',
+      'images/frank-dk1/screen4.png',
+    ],
+  },
+  'frank-quake2': {
+    slug: 'frank-quake2',
+    name: 'frank-quake2',
+    category: 'game',
+    excerptEn: 'Quake II on the RP2350 (work in progress).',
+    excerptRu: 'Quake II на RP2350 (в разработке).',
+    excerptUk: 'Quake II на RP2350 (у розробці).',
+    excerptBe: 'Quake II на RP2350 (у распрацоўцы).',
+    excerptDe: 'Quake II auf dem RP2350 (in Arbeit).',
+    summaryEn:
+      'Quake II for the RP2350 on the FRANK / Murmulator M2 boards (HDMI via HSTX) and the Waveshare RP2350-PiZero (HDMI via PIO): the ESP32-S3 port of id’s engine, rendered in software at 320×240 and shown doubled on 640×480, sound over HDMI or an I2S DAC, a USB keyboard and mouse, the game data on the SD card. Work in progress.',
+    summaryRu:
+      'Quake II для RP2350 на платах FRANK / Murmulator M2 (HDMI через HSTX) и Waveshare RP2350-PiZero (HDMI через PIO): порт движка id для ESP32-S3, программный рендеринг в 320×240 с удвоением до 640×480, звук по HDMI или через I2S ЦАП, USB-клавиатура и мышь, данные игры на SD-карте. В разработке.',
+    summaryUk:
+      'Quake II для RP2350 на платах FRANK / Murmulator M2 (HDMI через HSTX) і Waveshare RP2350-PiZero (HDMI через PIO): порт рушія id для ESP32-S3, програмний рендеринг у 320×240 з подвоєнням до 640×480, звук через HDMI або I2S ЦАП, USB-клавіатура і миша, дані гри на SD-картці. У розробці.',
+    summaryBe:
+      'Quake II для RP2350 на платах FRANK / Murmulator M2 (HDMI праз HSTX) і Waveshare RP2350-PiZero (HDMI праз PIO): порт рухавіка id для ESP32-S3, праграмны рэндэрынг у 320×240 з падваеннем да 640×480, гук праз HDMI або I2S ЦАП, USB-клавіятура і мыш, даныя гульні на SD-картцы. У распрацоўцы.',
+    summaryDe:
+      'Quake II für den RP2350 auf den FRANK-/Murmulator-M2-Platinen (HDMI über HSTX) und dem Waveshare RP2350-PiZero (HDMI über PIO): die ESP32-S3-Portierung von ids Engine, in Software mit 320×240 gerendert und auf 640×480 verdoppelt, Ton über HDMI oder einen I2S-DAC, USB-Tastatur und -Maus, Spieldaten auf der SD-Karte. In Arbeit.',
+    highlightsEn: [
+      'id’s Quake II engine, software-rendered on both cores.',
+      '320×240, shown doubled on 640×480 HDMI.',
+      'USB keyboard and mouse; work in progress.',
+    ],
+    highlightsRu: [
+      'Движок Quake II от id, программный рендеринг на обоих ядрах.',
+      '320×240 с удвоением до 640×480 по HDMI.',
+      'USB-клавиатура и мышь; в разработке.',
+    ],
+    highlightsUk: [
+      'Рушій Quake II від id, програмний рендеринг на обох ядрах.',
+      '320×240 з подвоєнням до 640×480 через HDMI.',
+      'USB-клавіатура і миша; у розробці.',
+    ],
+    highlightsBe: [
+      'Рухавік Quake II ад id, праграмны рэндэрынг на абодвух ядрах.',
+      '320×240 з падваеннем да 640×480 праз HDMI.',
+      'USB-клавіятура і мыш; у распрацоўцы.',
+    ],
+    highlightsDe: [
+      'ids Quake-II-Engine, auf beiden Kernen in Software gerendert.',
+      '320×240, auf 640×480 HDMI verdoppelt.',
+      'USB-Tastatur und -Maus; in Arbeit.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-quake2',
+    releases: 'https://github.com/rh1tech/frank-quake2/releases',
+    thumbnail: 'images/placeholder.svg',
+    screenshots: [],
+  },
+  'frank-redalert': {
+    slug: 'frank-redalert',
+    name: 'frank-redalert',
+    category: 'game',
+    excerptEn: 'Command & Conquer: Red Alert on a single RP2350.',
+    excerptRu: 'Command & Conquer: Red Alert на одном RP2350.',
+    excerptUk: 'Command & Conquer: Red Alert на одному RP2350.',
+    excerptBe: 'Command & Conquer: Red Alert на адным RP2350.',
+    excerptDe: 'Command & Conquer: Red Alert auf einem einzigen RP2350.',
+    summaryEn:
+      'An unofficial port of the GPL source release of Command & Conquer: Red Alert to the RP2350, on the FRANK boards: the full 640×400 hi-res game on HDMI, with sound over HDMI or the board’s DAC, a USB (or PS/2) keyboard and mouse, and your own game data on the SD card.',
+    summaryRu:
+      'Неофициальный порт опубликованных под GPL исходников Command & Conquer: Red Alert на RP2350, на платах FRANK: полная игра в высоком разрешении 640×400 по HDMI, звук по HDMI или через ЦАП платы, USB- (или PS/2-) клавиатура и мышь, ваши данные игры на SD-карте.',
+    summaryUk:
+      'Неофіційний порт опублікованих під GPL вихідних кодів Command & Conquer: Red Alert на RP2350, на платах FRANK: повна гра у високій роздільності 640×400 через HDMI, звук через HDMI або ЦАП плати, USB- (або PS/2-) клавіатура і миша, ваші дані гри на SD-картці.',
+    summaryBe:
+      'Неафіцыйны порт апублікаваных пад GPL зыходнікаў Command & Conquer: Red Alert на RP2350, на платах FRANK: поўная гульня ў высокай раздзяляльнасці 640×400 праз HDMI, гук праз HDMI або ЦАП платы, USB- (або PS/2-) клавіятура і мыш, вашы даныя гульні на SD-картцы.',
+    summaryDe:
+      'Eine inoffizielle Portierung des unter der GPL veröffentlichten Quellcodes von Command & Conquer: Red Alert auf den RP2350, auf den FRANK-Platinen: das ganze Spiel in 640×400 über HDMI, Ton über HDMI oder den DAC der Platine, USB- (oder PS/2-) Tastatur und Maus, Ihre eigenen Spieldaten auf der SD-Karte.',
+    highlightsEn: [
+      'The full 640×400 hi-res game from the GPL source release.',
+      'Sound over HDMI or the board’s DAC.',
+      'USB or PS/2 keyboard and mouse.',
+    ],
+    highlightsRu: [
+      'Полная игра в 640×400 из исходников под GPL.',
+      'Звук по HDMI или через ЦАП платы.',
+      'USB- или PS/2-клавиатура и мышь.',
+    ],
+    highlightsUk: [
+      'Повна гра в 640×400 з вихідних кодів під GPL.',
+      'Звук через HDMI або ЦАП плати.',
+      'USB- або PS/2-клавіатура і миша.',
+    ],
+    highlightsBe: [
+      'Поўная гульня ў 640×400 з зыходнікаў пад GPL.',
+      'Гук праз HDMI або ЦАП платы.',
+      'USB- або PS/2-клавіятура і мыш.',
+    ],
+    highlightsDe: [
+      'Das ganze Spiel in 640×400 aus dem GPL-Quellcode.',
+      'Ton über HDMI oder den DAC der Platine.',
+      'USB- oder PS/2-Tastatur und -Maus.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-redalert',
+    releases: 'https://github.com/rh1tech/frank-redalert/releases',
+    thumbnail: 'images/frank-redalert/screen1.png',
+    screenshots: [
+      'images/frank-redalert/screen1.png',
+      'images/frank-redalert/screen2.png',
+      'images/frank-redalert/screen3.png',
+      'images/frank-redalert/screen4.png',
+    ],
+  },
+  'frank-redneck': {
+    slug: 'frank-redneck',
+    name: 'frank-redneck',
+    category: 'game',
+    excerptEn: 'Redneck Rampage (1997) on a single RP2350.',
+    excerptRu: 'Redneck Rampage (1997) на одном RP2350.',
+    excerptUk: 'Redneck Rampage (1997) на одному RP2350.',
+    excerptBe: 'Redneck Rampage (1997) на адным RP2350.',
+    excerptDe: 'Redneck Rampage (1997) auf einem einzigen RP2350.',
+    summaryEn:
+      'Redneck Rampage, Xatrix Entertainment’s 1997 shooter, on a single RP2350 with 8 MB of PSRAM (Rednukem on JFBuild), on every frank-sdk board with a picture: HDMI, VGA or composite video, sound effects and music on HDMI or the board’s DAC.',
+    summaryRu:
+      'Redneck Rampage, шутер Xatrix Entertainment 1997 года, на одном RP2350 с 8 МБ PSRAM (Rednukem на JFBuild), на любой плате frank-sdk с видеовыходом: HDMI, VGA или композитный сигнал, звук и музыка по HDMI или через ЦАП платы.',
+    summaryUk:
+      'Redneck Rampage, шутер Xatrix Entertainment 1997 року, на одному RP2350 з 8 МБ PSRAM (Rednukem на JFBuild), на будь-якій платі frank-sdk з відеовиходом: HDMI, VGA або композитний сигнал, звук і музика через HDMI або ЦАП плати.',
+    summaryBe:
+      'Redneck Rampage, шутар Xatrix Entertainment 1997 года, на адным RP2350 з 8 МБ PSRAM (Rednukem на JFBuild), на любой плаце frank-sdk з відэавыхадам: HDMI, VGA або кампазітны сігнал, гук і музыка праз HDMI або ЦАП платы.',
+    summaryDe:
+      'Redneck Rampage, der Shooter von Xatrix Entertainment aus 1997, auf einem RP2350 mit 8 MB PSRAM (Rednukem auf JFBuild), auf jeder frank-sdk-Platine mit Bildausgang: HDMI, VGA oder Composite, Soundeffekte und Musik über HDMI oder den DAC der Platine.',
+    highlightsEn: [
+      'Rednukem on JFBuild, on every board frank-sdk drives.',
+      'HDMI, VGA or composite TV.',
+      'USB keyboard, mouse or gamepad.',
+    ],
+    highlightsRu: [
+      'Rednukem на JFBuild — на любой плате frank-sdk.',
+      'HDMI, VGA или композитный выход.',
+      'USB-клавиатура, мышь или геймпад.',
+    ],
+    highlightsUk: [
+      'Rednukem на JFBuild — на будь-якій платі frank-sdk.',
+      'HDMI, VGA або композитний вихід.',
+      'USB-клавіатура, миша чи геймпад.',
+    ],
+    highlightsBe: [
+      'Rednukem на JFBuild — на любой плаце frank-sdk.',
+      'HDMI, VGA або кампазітны выхад.',
+      'USB-клавіятура, мыш ці геймпад.',
+    ],
+    highlightsDe: [
+      'Rednukem auf JFBuild, auf jeder Platine, die frank-sdk unterstützt.',
+      'HDMI, VGA oder Composite-TV.',
+      'USB-Tastatur, -Maus oder -Gamepad.',
+    ],
+    videoOutputs: ['HDMI', 'VGA', 'Composite'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-redneck',
+    releases: 'https://github.com/rh1tech/frank-redneck/releases',
+    thumbnail: 'images/frank-redneck/screen1.png',
+    screenshots: [
+      'images/frank-redneck/screen1.png',
+      'images/frank-redneck/screen2.png',
+      'images/frank-redneck/screen3.png',
+      'images/frank-redneck/screen4.png',
+    ],
+  },
+  'frank-shadowwarrior': {
+    slug: 'frank-shadowwarrior',
+    name: 'frank-shadowwarrior',
+    category: 'game',
+    excerptEn: 'Shadow Warrior (1997) on a single RP2350.',
+    excerptRu: 'Shadow Warrior (1997) на одном RP2350.',
+    excerptUk: 'Shadow Warrior (1997) на одному RP2350.',
+    excerptBe: 'Shadow Warrior (1997) на адным RP2350.',
+    excerptDe: 'Shadow Warrior (1997) auf einem einzigen RP2350.',
+    summaryEn:
+      'Shadow Warrior, 3D Realms’ 1997 shooter, on a single RP2350 with 8 MB of PSRAM, on every frank-sdk board with a picture: HDMI, VGA or composite video, sound and music on HDMI or the board’s DAC, a USB keyboard, mouse or gamepad.',
+    summaryRu:
+      'Shadow Warrior, шутер 3D Realms 1997 года, на одном RP2350 с 8 МБ PSRAM, на любой плате frank-sdk с видеовыходом: HDMI, VGA или композитный сигнал, звук и музыка по HDMI или через ЦАП платы, USB-клавиатура, мышь или геймпад.',
+    summaryUk:
+      'Shadow Warrior, шутер 3D Realms 1997 року, на одному RP2350 з 8 МБ PSRAM, на будь-якій платі frank-sdk з відеовиходом: HDMI, VGA або композитний сигнал, звук і музика через HDMI або ЦАП плати, USB-клавіатура, миша чи геймпад.',
+    summaryBe:
+      'Shadow Warrior, шутар 3D Realms 1997 года, на адным RP2350 з 8 МБ PSRAM, на любой плаце frank-sdk з відэавыхадам: HDMI, VGA або кампазітны сігнал, гук і музыка праз HDMI або ЦАП платы, USB-клавіятура, мыш ці геймпад.',
+    summaryDe:
+      'Shadow Warrior, der Shooter von 3D Realms aus 1997, auf einem RP2350 mit 8 MB PSRAM, auf jeder frank-sdk-Platine mit Bildausgang: HDMI, VGA oder Composite, Ton und Musik über HDMI oder den DAC der Platine, USB-Tastatur, -Maus oder -Gamepad.',
+    highlightsEn: [
+      'The Build-engine shooter from your own game data.',
+      'HDMI, VGA or composite TV, on every board frank-sdk drives.',
+      'USB keyboard, mouse or gamepad.',
+    ],
+    highlightsRu: [
+      'Шутер на движке Build с вашими данными игры.',
+      'HDMI, VGA или композитный выход на любой плате frank-sdk.',
+      'USB-клавиатура, мышь или геймпад.',
+    ],
+    highlightsUk: [
+      'Шутер на рушії Build з вашими даними гри.',
+      'HDMI, VGA або композитний вихід на будь-якій платі frank-sdk.',
+      'USB-клавіатура, миша чи геймпад.',
+    ],
+    highlightsBe: [
+      'Шутар на рухавіку Build з вашымі данымі гульні.',
+      'HDMI, VGA або кампазітны выхад на любой плаце frank-sdk.',
+      'USB-клавіятура, мыш ці геймпад.',
+    ],
+    highlightsDe: [
+      'Der Build-Engine-Shooter aus Ihren eigenen Spieldaten.',
+      'HDMI, VGA oder Composite-TV auf jeder Platine, die frank-sdk unterstützt.',
+      'USB-Tastatur, -Maus oder -Gamepad.',
+    ],
+    videoOutputs: ['HDMI', 'VGA', 'Composite'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-shadowwarrior',
+    releases: 'https://github.com/rh1tech/frank-shadowwarrior/releases',
+    thumbnail: 'images/frank-shadowwarrior/screen1.png',
+    screenshots: [
+      'images/frank-shadowwarrior/screen1.png',
+      'images/frank-shadowwarrior/screen2.png',
+      'images/frank-shadowwarrior/screen3.png',
+    ],
+  },
+  'frank-war1': {
+    slug: 'frank-war1',
+    name: 'frank-war1',
+    category: 'game',
+    excerptEn: 'Warcraft: Orcs & Humans on a single RP2350.',
+    excerptRu: 'Warcraft: Orcs & Humans на одном RP2350.',
+    excerptUk: 'Warcraft: Orcs & Humans на одному RP2350.',
+    excerptBe: 'Warcraft: Orcs & Humans на адным RP2350.',
+    excerptDe: 'Warcraft: Orcs & Humans auf einem einzigen RP2350.',
+    summaryEn:
+      'Warcraft: Orcs & Humans on one RP2350 with PSRAM, on the war1 engine: HDMI video, sound with OPL2 music over HDMI or I2S, USB keyboard, mouse and gamepads, the game data on a microSD card, and a computer opponent that plays like the original game’s.',
+    summaryRu:
+      'Warcraft: Orcs & Humans на одном RP2350 с PSRAM, на движке war1: изображение по HDMI, звук с музыкой OPL2 по HDMI или I2S, USB-клавиатура, мышь и геймпады, данные игры на карте microSD и компьютерный противник, играющий как в оригинале.',
+    summaryUk:
+      'Warcraft: Orcs & Humans на одному RP2350 з PSRAM, на рушії war1: зображення через HDMI, звук із музикою OPL2 через HDMI або I2S, USB-клавіатура, миша й геймпади, дані гри на картці microSD і комп’ютерний супротивник, що грає як в оригіналі.',
+    summaryBe:
+      'Warcraft: Orcs & Humans на адным RP2350 з PSRAM, на рухавіку war1: выява праз HDMI, гук з музыкай OPL2 праз HDMI або I2S, USB-клавіятура, мыш і геймпады, даныя гульні на картцы microSD і камп’ютарны праціўнік, які гуляе як у арыгінале.',
+    summaryDe:
+      'Warcraft: Orcs & Humans auf einem RP2350 mit PSRAM, auf der war1-Engine: Bild über HDMI, Ton mit OPL2-Musik über HDMI oder I2S, USB-Tastatur, -Maus und -Gamepads, Spieldaten auf einer microSD-Karte und ein Computergegner, der wie im Original spielt.',
+    highlightsEn: [
+      'The war1 engine with your own DATA.WAR.',
+      'A computer opponent that makes the original’s decisions.',
+      'OPL2 music over HDMI or I2S.',
+    ],
+    highlightsRu: [
+      'Движок war1 с вашим DATA.WAR.',
+      'Компьютерный противник принимает те же решения, что в оригинале.',
+      'Музыка OPL2 по HDMI или I2S.',
+    ],
+    highlightsUk: [
+      'Рушій war1 з вашим DATA.WAR.',
+      'Комп’ютерний супротивник ухвалює ті самі рішення, що в оригіналі.',
+      'Музика OPL2 через HDMI або I2S.',
+    ],
+    highlightsBe: [
+      'Рухавік war1 з вашым DATA.WAR.',
+      'Камп’ютарны праціўнік прымае тыя самыя рашэнні, што ў арыгінале.',
+      'Музыка OPL2 праз HDMI або I2S.',
+    ],
+    highlightsDe: [
+      'Die war1-Engine mit Ihrer eigenen DATA.WAR.',
+      'Ein Computergegner, der die Entscheidungen des Originals trifft.',
+      'OPL2-Musik über HDMI oder I2S.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-war1',
+    releases: 'https://github.com/rh1tech/frank-war1/releases',
+    thumbnail: 'images/placeholder.svg',
+    screenshots: [],
+  },
+  'frank-war2': {
+    slug: 'frank-war2',
+    name: 'frank-war2',
+    category: 'game',
+    excerptEn: 'Warcraft II, reimplemented from scratch, on the RP2350.',
+    excerptRu: 'Warcraft II, написанный заново, на RP2350.',
+    excerptUk: 'Warcraft II, написаний наново, на RP2350.',
+    excerptBe: 'Warcraft II, напісаны нанова, на RP2350.',
+    excerptDe: 'Warcraft II, von Grund auf neu geschrieben, auf dem RP2350.',
+    summaryEn:
+      'A complete reimplementation of Warcraft II, written from scratch in plain C, with the original game’s AI: the simulation, the campaigns and both of the game’s faces, the PC version and the 1997 PlayStation edition, on a single RP2350 with your own game data.',
+    summaryRu:
+      'Полная реимплементация Warcraft II, написанная с нуля на чистом C, с искусственным интеллектом оригинальной игры: симуляция, кампании и оба облика игры — версия для PC и издание 1997 года для PlayStation, на одном RP2350 с вашими данными игры.',
+    summaryUk:
+      'Повна реімплементація Warcraft II, написана з нуля чистою C, зі штучним інтелектом оригінальної гри: симуляція, кампанії й обидва вигляди гри — версія для PC і видання 1997 року для PlayStation, на одному RP2350 з вашими даними гри.',
+    summaryBe:
+      'Поўная рэімплементацыя Warcraft II, напісаная з нуля на чыстай C, са штучным інтэлектам арыгінальнай гульні: сімуляцыя, кампаніі і абодва аблічча гульні — версія для PC і выданне 1997 года для PlayStation, на адным RP2350 з вашымі данымі гульні.',
+    summaryDe:
+      'Eine vollständige Neuimplementierung von Warcraft II, von Grund auf in reinem C geschrieben, mit der KI des Originals: die Simulation, die Kampagnen und beide Gesichter des Spiels, die PC-Fassung und die PlayStation-Ausgabe von 1997, auf einem RP2350 mit Ihren eigenen Spieldaten.',
+    highlightsEn: [
+      'Written from scratch: the simulation, the AI and the campaigns.',
+      'The PC and the PlayStation look, a build for each.',
+      'USB keyboard, mouse or gamepad.',
+    ],
+    highlightsRu: [
+      'Написано с нуля: симуляция, ИИ и кампании.',
+      'Облик PC и PlayStation — отдельная сборка для каждого.',
+      'USB-клавиатура, мышь или геймпад.',
+    ],
+    highlightsUk: [
+      'Написано з нуля: симуляція, ШІ й кампанії.',
+      'Вигляд PC і PlayStation — окрема збірка для кожного.',
+      'USB-клавіатура, миша чи геймпад.',
+    ],
+    highlightsBe: [
+      'Напісана з нуля: сімуляцыя, ШІ і кампаніі.',
+      'Аблічча PC і PlayStation — асобная зборка для кожнага.',
+      'USB-клавіятура, мыш ці геймпад.',
+    ],
+    highlightsDe: [
+      'Von Grund auf neu: Simulation, KI und Kampagnen.',
+      'PC- und PlayStation-Optik, je ein eigener Build.',
+      'USB-Tastatur, -Maus oder -Gamepad.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-war2',
+    releases: 'https://github.com/rh1tech/frank-war2/releases',
+    thumbnail: 'images/frank-war2/screen1.png',
+    screenshots: [
+      'images/frank-war2/screen1.png',
+      'images/frank-war2/screen2.png',
+      'images/frank-war2/screen3.png',
+      'images/frank-war2/screen4.png',
+    ],
+  },
+  'frank-dev': {
+    slug: 'frank-dev',
+    name: 'frank-dev',
+    category: 'os',
+    excerptEn: 'A programming workstation for FRANK: file manager, IDE and compilers on the board.',
+    excerptRu: 'Рабочее место программиста на FRANK: файловый менеджер, IDE и компиляторы прямо на плате.',
+    excerptUk: 'Робоче місце програміста на FRANK: файловий менеджер, IDE і компілятори просто на платі.',
+    excerptBe: 'Працоўнае месца праграміста на FRANK: файлавы менеджар, IDE і кампілятары проста на плаце.',
+    excerptDe: 'Ein Programmierarbeitsplatz für FRANK: Dateimanager, IDE und Compiler auf der Platine.',
+    summaryEn:
+      'A programming workstation for the FRANK RP2350 boards: a two-panel file manager in the manner of Volkov Commander, a Turbo Pascal–style IDE, two C compilers that run on the board itself (TinyCC and gcc 2.95.3), Lua 5.4 and more languages from the card, with one API to the whole board.',
+    summaryRu:
+      'Рабочее место программиста для плат FRANK на RP2350: двухпанельный файловый менеджер в духе Volkov Commander, IDE в стиле Turbo Pascal, два компилятора C, работающих прямо на плате (TinyCC и gcc 2.95.3), Lua 5.4 и другие языки с карты, единый API ко всей плате.',
+    summaryUk:
+      'Робоче місце програміста для плат FRANK на RP2350: двопанельний файловий менеджер у дусі Volkov Commander, IDE у стилі Turbo Pascal, два компілятори C, що працюють просто на платі (TinyCC і gcc 2.95.3), Lua 5.4 та інші мови з картки, єдиний API до всієї плати.',
+    summaryBe:
+      'Працоўнае месца праграміста для плат FRANK на RP2350: двухпанэльны файлавы менеджар у духу Volkov Commander, IDE у стылі Turbo Pascal, два кампілятары C, якія працуюць проста на плаце (TinyCC і gcc 2.95.3), Lua 5.4 і іншыя мовы з карткі, адзіны API да ўсёй платы.',
+    summaryDe:
+      'Ein Programmierarbeitsplatz für die FRANK-RP2350-Platinen: ein Zwei-Fenster-Dateimanager im Stil des Volkov Commander, eine IDE im Stil von Turbo Pascal, zwei C-Compiler, die auf der Platine selbst laufen (TinyCC und gcc 2.95.3), Lua 5.4 und weitere Sprachen von der Karte, mit einer API für die ganze Platine.',
+    highlightsEn: [
+      'TinyCC and gcc 2.95.3 compiling on the board itself.',
+      'Lua, BASIC, MicroPython, JavaScript, Pascal, Forth and more from the card.',
+      'One API for the screen, sound, input, clock, network and expansion header.',
+    ],
+    highlightsRu: [
+      'TinyCC и gcc 2.95.3 компилируют прямо на плате.',
+      'Lua, BASIC, MicroPython, JavaScript, Pascal, Forth и другие — с карты.',
+      'Единый API к экрану, звуку, вводу, часам, сети и разъёму расширения.',
+    ],
+    highlightsUk: [
+      'TinyCC і gcc 2.95.3 компілюють просто на платі.',
+      'Lua, BASIC, MicroPython, JavaScript, Pascal, Forth та інші — з картки.',
+      'Єдиний API до екрана, звуку, введення, годинника, мережі й роз’єму розширення.',
+    ],
+    highlightsBe: [
+      'TinyCC і gcc 2.95.3 кампілююць проста на плаце.',
+      'Lua, BASIC, MicroPython, JavaScript, Pascal, Forth і іншыя — з карткі.',
+      'Адзіны API да экрана, гуку, уводу, гадзінніка, сеткі і раз’ёма пашырэння.',
+    ],
+    highlightsDe: [
+      'TinyCC und gcc 2.95.3 kompilieren direkt auf der Platine.',
+      'Lua, BASIC, MicroPython, JavaScript, Pascal, Forth und mehr von der Karte.',
+      'Eine API für Bildschirm, Ton, Eingabe, Uhr, Netzwerk und Erweiterungsleiste.',
+    ],
+    videoOutputs: ['HDMI', 'VGA'],
+    audio: ['I2S'],
+    psram: 'required',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-dev',
+    releases: 'https://github.com/rh1tech/frank-dev/releases',
+    thumbnail: 'images/frank-dev/screen1.png',
+    screenshots: [
+      'images/frank-dev/screen1.png',
+      'images/frank-dev/screen2.png',
+      'images/frank-dev/screen3.png',
+      'images/frank-dev/screen4.png',
+    ],
+  },
+  'frank-test': {
+    slug: 'frank-test',
+    name: 'frank-test',
+    category: 'os',
+    excerptEn: 'Hardware test firmware for every FRANK board.',
+    excerptRu: 'Прошивка для проверки железа любой платы FRANK.',
+    excerptUk: 'Прошивка для перевірки заліза будь-якої плати FRANK.',
+    excerptBe: 'Прашыўка для праверкі жалеза любой платы FRANK.',
+    excerptDe: 'Hardware-Testfirmware für jede FRANK-Platine.',
+    summaryEn:
+      'Hardware test firmware for the FRANK family of RP2350 boards. One image works out which board it is running on, figures out what that board actually has, and tests only that: video, sound, PSRAM, the SD card, USB, PS/2, the clock and the rest.',
+    summaryRu:
+      'Прошивка для проверки железа плат FRANK на RP2350. Один образ сам определяет, на какой плате работает, выясняет, что на этой плате есть, и проверяет только это: видео, звук, PSRAM, SD-карту, USB, PS/2, часы и остальное.',
+    summaryUk:
+      'Прошивка для перевірки заліза плат FRANK на RP2350. Один образ сам визначає, на якій платі працює, з’ясовує, що на цій платі є, і перевіряє лише це: відео, звук, PSRAM, SD-картку, USB, PS/2, годинник та решту.',
+    summaryBe:
+      'Прашыўка для праверкі жалеза плат FRANK на RP2350. Адзін вобраз сам вызначае, на якой плаце працуе, высвятляе, што на гэтай плаце ёсць, і правярае толькі гэта: відэа, гук, PSRAM, SD-картку, USB, PS/2, гадзіннік і астатняе.',
+    summaryDe:
+      'Hardware-Testfirmware für die FRANK-Familie von RP2350-Platinen. Ein Image erkennt, auf welcher Platine es läuft, findet heraus, was diese Platine tatsächlich hat, und testet nur das: Video, Ton, PSRAM, SD-Karte, USB, PS/2, Uhr und den Rest.',
+    highlightsEn: [
+      'One image for every board: it finds out which board it is on.',
+      'Tests only what the board actually has.',
+      'Menus for single tests, audio checks and the board choice.',
+    ],
+    highlightsRu: [
+      'Один образ для всех плат: он сам определяет плату.',
+      'Проверяет только то, что на плате есть.',
+      'Меню отдельных тестов, проверки звука и выбора платы.',
+    ],
+    highlightsUk: [
+      'Один образ для всіх плат: він сам визначає плату.',
+      'Перевіряє лише те, що на платі є.',
+      'Меню окремих тестів, перевірки звуку й вибору плати.',
+    ],
+    highlightsBe: [
+      'Адзін вобраз для ўсіх плат: ён сам вызначае плату.',
+      'Правярае толькі тое, што на плаце ёсць.',
+      'Меню асобных тэстаў, праверкі гуку і выбару платы.',
+    ],
+    highlightsDe: [
+      'Ein Image für alle Platinen: es erkennt die Platine selbst.',
+      'Testet nur, was die Platine tatsächlich hat.',
+      'Menüs für Einzeltests, Tonprüfung und Platinenwahl.',
+    ],
+    videoOutputs: ['HDMI', 'VGA'],
+    audio: ['PWM', 'I2S'],
+    psram: 'optional',
+    compatibility: ['M1', 'M2'],
+    repository: 'https://github.com/rh1tech/frank-test',
+    releases: 'https://github.com/rh1tech/frank-test/releases',
+    thumbnail: 'images/frank-test/screen1.png',
+    screenshots: [
+      'images/frank-test/screen1.png',
+      'images/frank-test/screen2.png',
+      'images/frank-test/screen3.png',
+      'images/frank-test/screen4.png',
+    ],
+  },
+  'frank-gamepad': {
+    slug: 'frank-gamepad',
+    name: 'frank-gamepad',
+    category: 'os',
+    excerptEn: 'USB gamepad button-mapping tool for FRANK.',
+    excerptRu: 'Утилита для разметки кнопок USB-геймпада на FRANK.',
+    excerptUk: 'Утиліта для розмітки кнопок USB-геймпада на FRANK.',
+    excerptBe: 'Утыліта для разметкі кнопак USB-геймпада на FRANK.',
+    excerptDe: 'Werkzeug zur Tastenbelegung von USB-Gamepads für FRANK.',
+    summaryEn:
+      'A USB gamepad button-mapping tool for the RP2350 (M2 board layout). Plug in any USB HID gamepad, or an Xbox pad over XInput, press each of the 12 SNES-style buttons when asked, and it writes the pad’s map to the SD card for the firmware that share the FRANK HDMI and USB stack.',
+    summaryRu:
+      'Утилита разметки кнопок USB-геймпада для RP2350 (раскладка платы M2). Подключите любой USB HID геймпад или пульт Xbox по XInput, нажимайте по запросу каждую из 12 кнопок в стиле SNES — и она запишет раскладку пульта на SD-карту для прошивок с общим стеком HDMI и USB FRANK.',
+    summaryUk:
+      'Утиліта розмітки кнопок USB-геймпада для RP2350 (розкладка плати M2). Підключіть будь-який USB HID геймпад або пульт Xbox через XInput, натискайте на запит кожну з 12 кнопок у стилі SNES — і вона запише розкладку пульта на SD-картку для прошивок зі спільним стеком HDMI та USB FRANK.',
+    summaryBe:
+      'Утыліта разметкі кнопак USB-геймпада для RP2350 (раскладка платы M2). Падключыце любы USB HID геймпад або пульт Xbox праз XInput, націскайце па запыце кожную з 12 кнопак у стылі SNES — і яна запіша раскладку пульта на SD-картку для прашывак з агульным стэкам HDMI і USB FRANK.',
+    summaryDe:
+      'Ein Werkzeug zur Tastenbelegung von USB-Gamepads für den RP2350 (M2-Belegung). Schließen Sie ein beliebiges USB-HID-Gamepad oder ein Xbox-Pad über XInput an, drücken Sie nacheinander die 12 SNES-artigen Tasten, und es schreibt die Belegung auf die SD-Karte, für die Firmware mit dem gemeinsamen HDMI- und USB-Stack von FRANK.',
+    highlightsEn: [
+      'Any USB HID pad, or Xbox 360 / One / original Xbox over XInput.',
+      'Walks you through the 12 SNES-style buttons.',
+      'Writes gamepad_VID_PID.txt to the SD card.',
+    ],
+    highlightsRu: [
+      'Любой USB HID геймпад или Xbox 360 / One / первый Xbox по XInput.',
+      'Проводит по всем 12 кнопкам в стиле SNES.',
+      'Записывает gamepad_VID_PID.txt на SD-карту.',
+    ],
+    highlightsUk: [
+      'Будь-який USB HID геймпад або Xbox 360 / One / перший Xbox через XInput.',
+      'Проводить по всіх 12 кнопках у стилі SNES.',
+      'Записує gamepad_VID_PID.txt на SD-картку.',
+    ],
+    highlightsBe: [
+      'Любы USB HID геймпад або Xbox 360 / One / першы Xbox праз XInput.',
+      'Праводзіць па ўсіх 12 кнопках у стылі SNES.',
+      'Запісвае gamepad_VID_PID.txt на SD-картку.',
+    ],
+    highlightsDe: [
+      'Jedes USB-HID-Pad oder Xbox 360 / One / Ur-Xbox über XInput.',
+      'Führt durch alle 12 SNES-artigen Tasten.',
+      'Schreibt gamepad_VID_PID.txt auf die SD-Karte.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: [],
+    psram: 'none',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-gamepad',
+    releases: 'https://github.com/rh1tech/frank-gamepad/releases',
+    thumbnail: 'images/placeholder.svg',
+    screenshots: [],
+  },
+  'frank-manul': {
+    slug: 'frank-manul',
+    name: 'frank-manul',
+    category: 'os',
+    excerptEn: 'Text web browser for FRANK (HTTP/HTTPS over ESP-01 WiFi).',
+    excerptRu: 'Текстовый веб-браузер для FRANK (HTTP/HTTPS через WiFi ESP-01).',
+    excerptUk: 'Текстовий веббраузер для FRANK (HTTP/HTTPS через WiFi ESP-01).',
+    excerptBe: 'Тэкставы вэб-браўзер для FRANK (HTTP/HTTPS праз WiFi ESP-01).',
+    excerptDe: 'Text-Webbrowser für FRANK (HTTP/HTTPS über ESP-01-WLAN).',
+    summaryEn:
+      'A text web browser for the RP2350 with HDMI output, a PS/2 keyboard and WiFi through an ESP-01 module running frank-netcard: HTTP and HTTPS pages rendered as text, with links, forms and bookmarks.',
+    summaryRu:
+      'Текстовый веб-браузер для RP2350 с выходом HDMI, PS/2-клавиатурой и WiFi через модуль ESP-01 с прошивкой frank-netcard: страницы HTTP и HTTPS в текстовом виде, со ссылками, формами и закладками.',
+    summaryUk:
+      'Текстовий веббраузер для RP2350 з виходом HDMI, PS/2-клавіатурою і WiFi через модуль ESP-01 з прошивкою frank-netcard: сторінки HTTP і HTTPS у текстовому вигляді, з посиланнями, формами й закладками.',
+    summaryBe:
+      'Тэкставы вэб-браўзер для RP2350 з выхадам HDMI, PS/2-клавіятурай і WiFi праз модуль ESP-01 з прашыўкай frank-netcard: старонкі HTTP і HTTPS у тэкставым выглядзе, са спасылкамі, формамі і закладкамі.',
+    summaryDe:
+      'Ein Text-Webbrowser für den RP2350 mit HDMI-Ausgang, PS/2-Tastatur und WLAN über ein ESP-01-Modul mit frank-netcard: HTTP- und HTTPS-Seiten als Text, mit Links, Formularen und Lesezeichen.',
+    highlightsEn: [
+      'HTTP and HTTPS over ESP-01 WiFi (frank-netcard).',
+      'Pages rendered as text on HDMI.',
+      'PS/2 keyboard navigation.',
+    ],
+    highlightsRu: [
+      'HTTP и HTTPS через WiFi ESP-01 (frank-netcard).',
+      'Страницы в текстовом виде по HDMI.',
+      'Навигация с PS/2-клавиатуры.',
+    ],
+    highlightsUk: [
+      'HTTP і HTTPS через WiFi ESP-01 (frank-netcard).',
+      'Сторінки в текстовому вигляді через HDMI.',
+      'Навігація з PS/2-клавіатури.',
+    ],
+    highlightsBe: [
+      'HTTP і HTTPS праз WiFi ESP-01 (frank-netcard).',
+      'Старонкі ў тэкставым выглядзе праз HDMI.',
+      'Навігацыя з PS/2-клавіятуры.',
+    ],
+    highlightsDe: [
+      'HTTP und HTTPS über ESP-01-WLAN (frank-netcard).',
+      'Seiten als Text über HDMI.',
+      'Navigation per PS/2-Tastatur.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: [],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/frank-manul',
+    releases: 'https://github.com/rh1tech/frank-manul/releases',
+    thumbnail: 'images/placeholder.svg',
+    screenshots: [],
+  },
+  'frank-netcard': {
+    slug: 'frank-netcard',
+    name: 'frank-netcard',
+    category: 'os',
+    excerptEn: 'AT modem firmware for the ESP-01 WiFi module.',
+    excerptRu: 'Прошивка AT-модема для модуля WiFi ESP-01.',
+    excerptUk: 'Прошивка AT-модема для модуля WiFi ESP-01.',
+    excerptBe: 'Прашыўка AT-мадэма для модуля WiFi ESP-01.',
+    excerptDe: 'AT-Modem-Firmware für das ESP-01-WLAN-Modul.',
+    summaryEn:
+      'AT modem firmware for the ESP-01 (ESP8266). The host MCU, such as the RP2350 on a FRANK board, sends AT commands over UART to manage WiFi and TCP, TLS and UDP sockets; frank-manul and other network firmware talk to it.',
+    summaryRu:
+      'Прошивка AT-модема для ESP-01 (ESP8266). Хост-микроконтроллер, например RP2350 на плате FRANK, по UART отправляет AT-команды для управления WiFi и сокетами TCP, TLS и UDP; с ней работают frank-manul и другие сетевые прошивки.',
+    summaryUk:
+      'Прошивка AT-модема для ESP-01 (ESP8266). Хост-мікроконтролер, наприклад RP2350 на платі FRANK, через UART надсилає AT-команди для керування WiFi і сокетами TCP, TLS та UDP; з нею працюють frank-manul та інші мережеві прошивки.',
+    summaryBe:
+      'Прашыўка AT-мадэма для ESP-01 (ESP8266). Хост-мікракантролер, напрыклад RP2350 на плаце FRANK, праз UART адпраўляе AT-каманды для кіравання WiFi і сокетамі TCP, TLS і UDP; з ёй працуюць frank-manul і іншыя сеткавыя прашыўкі.',
+    summaryDe:
+      'AT-Modem-Firmware für das ESP-01 (ESP8266). Der Host-Mikrocontroller, etwa der RP2350 auf einer FRANK-Platine, steuert über UART mit AT-Befehlen WLAN und TCP-, TLS- und UDP-Sockets; frank-manul und andere Netzwerk-Firmware sprechen mit ihr.',
+    highlightsEn: [
+      'WiFi, TCP, TLS and UDP sockets over a UART.',
+      'AT command set for the host MCU.',
+      'Flash it to the ESP-01 in a FRANK board’s socket.',
+    ],
+    highlightsRu: [
+      'WiFi и сокеты TCP, TLS и UDP через UART.',
+      'Набор AT-команд для хост-микроконтроллера.',
+      'Прошивается в ESP-01 в гнезде платы FRANK.',
+    ],
+    highlightsUk: [
+      'WiFi і сокети TCP, TLS та UDP через UART.',
+      'Набір AT-команд для хост-мікроконтролера.',
+      'Прошивається в ESP-01 у гнізді плати FRANK.',
+    ],
+    highlightsBe: [
+      'WiFi і сокеты TCP, TLS і UDP праз UART.',
+      'Набор AT-каманд для хост-мікракантролера.',
+      'Прашываецца ў ESP-01 у гняздзе платы FRANK.',
+    ],
+    highlightsDe: [
+      'WLAN und TCP-, TLS- und UDP-Sockets über UART.',
+      'AT-Befehlssatz für den Host-Mikrocontroller.',
+      'Wird auf das ESP-01 im Sockel einer FRANK-Platine geflasht.',
+    ],
+    videoOutputs: [],
+    audio: [],
+    psram: 'none',
+    compatibility: [],
+    repository: 'https://github.com/rh1tech/frank-netcard',
+    releases: 'https://github.com/rh1tech/frank-netcard/releases',
+    thumbnail: 'images/placeholder.svg',
+    screenshots: [],
+  },
+  'athena': {
+    slug: 'athena',
+    name: 'athena',
+    category: 'os',
+    excerptEn: 'A small language model on FRANK, in English and Russian.',
+    excerptRu: 'Небольшая языковая модель на FRANK, на английском и русском.',
+    excerptUk: 'Невелика мовна модель на FRANK, англійською та російською.',
+    excerptBe: 'Невялікая моўная мадэль на FRANK, па-англійску і па-руску.',
+    excerptDe: 'Ein kleines Sprachmodell auf FRANK, auf Englisch und Russisch.',
+    summaryEn:
+      'Athena (Афина): a small language model that answers questions and tells stories on an RP2350 board, in English or Russian. You chat with it on a green-phosphor terminal over HDMI with a USB keyboard; the model lives on the microSD card.',
+    summaryRu:
+      'Афина (Athena): небольшая языковая модель, которая отвечает на вопросы и рассказывает истории на плате с RP2350, на английском или русском. С ней общаются на зелёном терминале по HDMI с USB-клавиатуры; модель лежит на карте microSD.',
+    summaryUk:
+      'Афіна (Athena): невелика мовна модель, що відповідає на запитання й розповідає історії на платі з RP2350, англійською або російською. З нею спілкуються на зеленому терміналі через HDMI з USB-клавіатури; модель лежить на картці microSD.',
+    summaryBe:
+      'Афіна (Athena): невялікая моўная мадэль, якая адказвае на пытанні і расказвае гісторыі на плаце з RP2350, па-англійску або па-руску. З ёй размаўляюць на зялёным тэрмінале праз HDMI з USB-клавіятуры; мадэль ляжыць на картцы microSD.',
+    summaryDe:
+      'Athena (Афина): ein kleines Sprachmodell, das auf einer RP2350-Platine Fragen beantwortet und Geschichten erzählt, auf Englisch oder Russisch. Man chattet mit ihm an einem grünen Terminal über HDMI mit einer USB-Tastatur; das Modell liegt auf der microSD-Karte.',
+    highlightsEn: [
+      'A language model running on the RP2350 itself.',
+      'English and Russian models.',
+      'A green-phosphor terminal over HDMI, USB keyboard.',
+    ],
+    highlightsRu: [
+      'Языковая модель работает на самом RP2350.',
+      'Модели на английском и русском.',
+      'Зелёный терминал по HDMI, USB-клавиатура.',
+    ],
+    highlightsUk: [
+      'Мовна модель працює на самому RP2350.',
+      'Моделі англійською та російською.',
+      'Зелений термінал через HDMI, USB-клавіатура.',
+    ],
+    highlightsBe: [
+      'Моўная мадэль працуе на самім RP2350.',
+      'Мадэлі па-англійску і па-руску.',
+      'Зялёны тэрмінал праз HDMI, USB-клавіятура.',
+    ],
+    highlightsDe: [
+      'Ein Sprachmodell, das auf dem RP2350 selbst läuft.',
+      'Modelle auf Englisch und Russisch.',
+      'Grünes Terminal über HDMI, USB-Tastatur.',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: [],
+    psram: 'required',
+    compatibility: ['M2'],
+    repository: 'https://github.com/rh1tech/athena',
+    releases: 'https://github.com/rh1tech/athena/releases',
+    thumbnail: 'images/placeholder.svg',
+    screenshots: [],
+  },
+  'frank-dino': {
+    slug: 'frank-dino',
+    name: 'frank-dino',
+    category: 'computer',
+    excerptEn: 'A ZX Spectrum 128 around a real Z80: firmware for the dino_z80 board.',
+    excerptRu: 'ZX Spectrum 128 вокруг настоящего Z80: прошивка для платы dino_z80.',
+    excerptUk: 'ZX Spectrum 128 навколо справжнього Z80: прошивка для плати dino_z80.',
+    excerptBe: 'ZX Spectrum 128 вакол сапраўднага Z80: прашыўка для платы dino_z80.',
+    excerptDe: 'Ein ZX Spectrum 128 um einen echten Z80: Firmware für die dino_z80-Platine.',
+    summaryEn:
+      'Firmware for the dino_z80 board: an RP2350B plays the whole machine — clock, memory, I/O and video — around a real Zilog Z84C00 in a socket next to it, and runs a ZX Spectrum 128 on it.',
+    summaryRu:
+      'Прошивка для платы dino_z80: RP2350B играет роль всей машины — тактового генератора, памяти, ввода-вывода и видео — вокруг настоящего Zilog Z84C00 в панельке рядом и запускает на нём ZX Spectrum 128.',
+    summaryUk:
+      'Прошивка для плати dino_z80: RP2350B грає роль усієї машини — тактового генератора, пам’яті, введення-виведення й відео — навколо справжнього Zilog Z84C00 у панельці поруч і запускає на ньому ZX Spectrum 128.',
+    summaryBe:
+      'Прашыўка для платы dino_z80: RP2350B грае ролю ўсёй машыны — тактавага генератара, памяці, уводу-вываду і відэа — вакол сапраўднага Zilog Z84C00 у панэльцы побач і запускае на ім ZX Spectrum 128.',
+    summaryDe:
+      'Firmware für die dino_z80-Platine: Ein RP2350B spielt die ganze Maschine — Takt, Speicher, Ein-/Ausgabe und Video — um einen echten Zilog Z84C00 im Sockel daneben und lässt darauf einen ZX Spectrum 128 laufen.',
+    highlightsEn: [
+      'A real Z80 CPU; the RP2350B is the rest of the computer.',
+      'ZX Spectrum 128 on HDMI.',
+      'For the dino_z80 board (frank-lab).',
+    ],
+    highlightsRu: [
+      'Настоящий процессор Z80; RP2350B — весь остальной компьютер.',
+      'ZX Spectrum 128 по HDMI.',
+      'Для платы dino_z80 (frank-lab).',
+    ],
+    highlightsUk: [
+      'Справжній процесор Z80; RP2350B — увесь решта комп’ютера.',
+      'ZX Spectrum 128 через HDMI.',
+      'Для плати dino_z80 (frank-lab).',
+    ],
+    highlightsBe: [
+      'Сапраўдны працэсар Z80; RP2350B — увесь астатні камп’ютар.',
+      'ZX Spectrum 128 праз HDMI.',
+      'Для платы dino_z80 (frank-lab).',
+    ],
+    highlightsDe: [
+      'Eine echte Z80-CPU; der RP2350B ist der Rest des Rechners.',
+      'ZX Spectrum 128 über HDMI.',
+      'Für die dino_z80-Platine (frank-lab).',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: [],
+    psram: 'none',
+    compatibility: [],
+    repository: 'https://github.com/rh1tech/frank-dino',
+    releases: 'https://github.com/rh1tech/frank-dino/releases',
+    thumbnail: 'images/frank-dino/screen1.png',
+    screenshots: [
+      'images/frank-dino/screen1.png',
+      'images/frank-dino/screen2.png',
+    ],
+  },
+  'frank-xt8086': {
+    slug: 'frank-xt8086',
+    name: 'frank-xt8086',
+    category: 'computer',
+    excerptEn: 'An IBM PC/XT around a real 8086: firmware for the xt8086 board.',
+    excerptRu: 'IBM PC/XT вокруг настоящего 8086: прошивка для платы xt8086.',
+    excerptUk: 'IBM PC/XT навколо справжнього 8086: прошивка для плати xt8086.',
+    excerptBe: 'IBM PC/XT вакол сапраўднага 8086: прашыўка для платы xt8086.',
+    excerptDe: 'Ein IBM PC/XT um einen echten 8086: Firmware für die xt8086-Platine.',
+    summaryEn:
+      'Firmware for the xt8086 beta board: an RP2350B plays the entire chipset — memory, video, timer, interrupt controller, DMA, floppy, IDE and serial — for a real Intel 8086 or NEC V20 on the same PCB, and boots DOS.',
+    summaryRu:
+      'Прошивка для платы xt8086 beta: RP2350B играет роль всего чипсета — памяти, видео, таймера, контроллера прерываний, DMA, дисковода, IDE и последовательного порта — для настоящего Intel 8086 или NEC V20 на той же плате и загружает DOS.',
+    summaryUk:
+      'Прошивка для плати xt8086 beta: RP2350B грає роль усього чипсета — пам’яті, відео, таймера, контролера переривань, DMA, дисковода, IDE і послідовного порту — для справжнього Intel 8086 або NEC V20 на тій самій платі й завантажує DOS.',
+    summaryBe:
+      'Прашыўка для платы xt8086 beta: RP2350B грае ролю ўсяго чыпсэта — памяці, відэа, таймера, кантролера перапыненняў, DMA, дыскавода, IDE і паслядоўнага порта — для сапраўднага Intel 8086 або NEC V20 на той самай плаце і загружае DOS.',
+    summaryDe:
+      'Firmware für die xt8086-beta-Platine: Ein RP2350B spielt den ganzen Chipsatz — Speicher, Video, Timer, Interrupt-Controller, DMA, Diskette, IDE und serielle Schnittstelle — für einen echten Intel 8086 oder NEC V20 auf derselben Platine und bootet DOS.',
+    highlightsEn: [
+      'A real 8086 or V20 CPU; the RP2350B is the chipset.',
+      'Boots MS-DOS and DR-DOS from disk images.',
+      'For the xt8086 beta board (frank-lab).',
+    ],
+    highlightsRu: [
+      'Настоящий процессор 8086 или V20; RP2350B — чипсет.',
+      'Загружает MS-DOS и DR-DOS с образов дисков.',
+      'Для платы xt8086 beta (frank-lab).',
+    ],
+    highlightsUk: [
+      'Справжній процесор 8086 або V20; RP2350B — чипсет.',
+      'Завантажує MS-DOS і DR-DOS з образів дисків.',
+      'Для плати xt8086 beta (frank-lab).',
+    ],
+    highlightsBe: [
+      'Сапраўдны працэсар 8086 або V20; RP2350B — чыпсэт.',
+      'Загружае MS-DOS і DR-DOS з вобразаў дыскаў.',
+      'Для платы xt8086 beta (frank-lab).',
+    ],
+    highlightsDe: [
+      'Eine echte 8086- oder V20-CPU; der RP2350B ist der Chipsatz.',
+      'Bootet MS-DOS und DR-DOS von Disk-Images.',
+      'Für die xt8086-beta-Platine (frank-lab).',
+    ],
+    videoOutputs: ['HDMI'],
+    audio: [],
+    psram: 'none',
+    compatibility: [],
+    repository: 'https://github.com/rh1tech/frank-xt8086',
+    releases: 'https://github.com/rh1tech/frank-xt8086/releases',
+    thumbnail: 'images/frank-xt8086/screen1.png',
+    screenshots: [
+      'images/frank-xt8086/screen1.png',
+      'images/frank-xt8086/screen2.png',
+      'images/frank-xt8086/screen3.png',
+      'images/frank-xt8086/screen4.png',
     ],
   },
 };

@@ -1,0 +1,267 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-ecat",
+  "name": "frank-ecat",
+  "category": "computer",
+  "authors": [
+    "Mikhail Matveev",
+    "Mikhail Revzin"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Soviet and Eastern-bloc computers on FRANK (eCat3).",
+      "summary": "Soviet and Eastern-bloc home and office computers on a single RP2350: eCat3, Mikhail Revzin’s universal emulator, compiled for the microcontroller. Each family is one firmware with its configurations and ROMs in flash: Agat, BK, DVK, Elektronika 85, Irisha, Orion-128, Poisk, Pravetz, Radio-86RK, UKNC and Unior.",
+      "highlights": [
+        "Eleven machine families, from the BK-0010 to the UKNC.",
+        "HDMI picture and sound, a USB keyboard.",
+        "Disk and tape images on the microSD card."
+      ]
+    },
+    "ru": {
+      "excerpt": "Советские компьютеры и компьютеры соцлагеря на FRANK (eCat3).",
+      "summary": "Советские домашние и офисные компьютеры и машины соцлагеря на одном RP2350: eCat3, универсальный эмулятор Михаила Ревзина, собранный для микроконтроллера. Каждое семейство — отдельная прошивка с конфигурациями и ПЗУ во флеш-памяти: Агат, БК, ДВК, Электроника 85, Ириша, Орион-128, Поиск, Правец, Радио-86РК, УКНЦ и Юниор.",
+      "highlights": [
+        "Одиннадцать семейств машин — от БК-0010 до УКНЦ.",
+        "Изображение и звук по HDMI, USB-клавиатура.",
+        "Образы дисков и кассет на карте microSD."
+      ]
+    },
+    "uk": {
+      "excerpt": "Радянські комп’ютери й комп’ютери соцтабору на FRANK (eCat3).",
+      "summary": "Радянські домашні й офісні комп’ютери та машини соцтабору на одному RP2350: eCat3, універсальний емулятор Михайла Ревзіна, зібраний для мікроконтролера. Кожна родина — окрема прошивка з конфігураціями й ПЗП у флеш-пам’яті: Агат, БК, ДВК, Електроніка 85, Іриша, Оріон-128, Пошук, Правець, Радіо-86РК, УКНЦ і Юніор.",
+      "highlights": [
+        "Одинадцять родин машин — від БК-0010 до УКНЦ.",
+        "Зображення і звук через HDMI, USB-клавіатура.",
+        "Образи дисків і касет на картці microSD."
+      ]
+    },
+    "be": {
+      "excerpt": "Савецкія камп’ютары і камп’ютары сацлагера на FRANK (eCat3).",
+      "summary": "Савецкія хатнія і офісныя камп’ютары і машыны сацлагера на адным RP2350: eCat3, універсальны эмулятар Міхаіла Рэўзіна, сабраны для мікракантролера. Кожная сям’я — асобная прашыўка з канфігурацыямі і ПЗП у флэш-памяці: Агат, БК, ДВК, Электроніка 85, Ірыша, Арыён-128, Пошук, Правец, Радыё-86РК, УКНЦ і Юніор.",
+      "highlights": [
+        "Адзінаццаць сем’яў машын — ад БК-0010 да УКНЦ.",
+        "Выява і гук праз HDMI, USB-клавіятура.",
+        "Вобразы дыскаў і касет на картцы microSD."
+      ]
+    },
+    "de": {
+      "excerpt": "Sowjetische und Ostblock-Computer auf FRANK (eCat3).",
+      "summary": "Sowjetische und Ostblock-Heim- und Bürocomputer auf einem RP2350: eCat3, der universelle Emulator von Michail Rewsin, für den Mikrocontroller übersetzt. Jede Familie ist eine Firmware mit ihren Konfigurationen und ROMs im Flash: Agat, BK, DWK, Elektronika 85, Irischa, Orion-128, Poisk, Prawez, Radio-86RK, UKNC und Junior.",
+      "highlights": [
+        "Elf Rechnerfamilien, vom BK-0010 bis zum UKNC.",
+        "Bild und Ton über HDMI, USB-Tastatur.",
+        "Disketten- und Kassetten-Images auf der microSD-Karte."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/bench1.png"
+  ],
+  "entries": [
+    {
+      "id": "ecat-bk",
+      "title": "BK-0010/0011M (eCat)",
+      "description": "The BK-0010, BK-0010-01 and BK-0011M, with the KNGMD, A16M or SMK-512 disks. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-bk.png",
+      "coverCredit": {
+        "source": "[File:%D0%91%D0%9A0011%D0%9C_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81.JPG](https://commons.wikimedia.org/wiki/File:%D0%91%D0%9A0011%D0%9C_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81.JPG)",
+        "author": "Nzeemin",
+        "licence": "CC BY 3.0",
+        "notes": "BK-0011M (white case, 1991); GrabCut cut-out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-agat",
+      "title": "Agat (eCat)",
+      "description": "Agat-7 and Agat-9, the Soviet Apple II relatives, with their 140 KB and 840 KB disk drives. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-agat.png",
+      "coverCredit": {
+        "source": "[File:Soviet_microcomputer_AGAT-7.jpg](https://commons.wikimedia.org/wiki/File:Soviet_microcomputer_AGAT-7.jpg)",
+        "author": "Sergei Frolov, Soviet Digital Electronics Museum",
+        "licence": "CC BY-SA 4.0",
+        "notes": "Agat-7 unit + keyboard; GrabCut cut-out (opencv) with hand-masked background bits, red monitor left out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-dvk",
+      "title": "DVK (eCat)",
+      "description": "The DVK-1 to DVK-4 PDP-11 desktop computers, with KGD and KTsGD graphics. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-dvk.png",
+      "coverCredit": {
+        "source": "[File:DVK-3M2.JPG](https://commons.wikimedia.org/wiki/File:DVK-3M2.JPG)",
+        "author": "Sergei Frolov, Soviet Calculators Collection",
+        "licence": "CC BY-SA 3.0",
+        "notes": "DVK-3M2 with monitor and drive unit; only 200x155 on Commons; GrabCut cut-out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-e85",
+      "title": "MS 0585 (eCat)",
+      "description": "The Elektronika MS 0585, a PDP-11 office computer, with the MS 1702 and the hard disk. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-e85.png",
+      "coverCredit": {
+        "source": "[Elektronika_MS_0585_(Elektronika_85)_s_191.html](https://retropc.org/Elektronika_MS_0585_(Elektronika_85)_s_191.html)",
+        "author": "retropc.org collection",
+        "licence": "copyright retropc.org, used for identification (no free photo of the MS 0585 exists on Commons/Wikipedia; ru-wiki El-85.jpg is only a PCB)",
+        "notes": "Elektronika MS 0585 system unit on white, 1280x575; retropc.org watermark painted out; cutout --remove-bg 30"
+      }
+    },
+    {
+      "id": "ecat-irisha",
+      "title": "Irisha (eCat)",
+      "description": "The Irisha school computer, with the Dialog and Kaspiy, and their floppy drives. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-irisha.png",
+      "coverCredit": {
+        "source": "[Файл:Irisha_computer_(Vishnyakov_1987_slide_15).jpg](https://ru.wikipedia.org/wiki/Файл:Irisha_computer_(Vishnyakov_1987_slide_15).jpg)",
+        "author": "authors/publishers of the 1987 slide set (Vishnyakov)",
+        "licence": "fair use (ru.wikipedia 'Добросовестное использование')",
+        "notes": "Only known real photo: 1987 slide, 473x300; cropped to the photo (title and slide number removed) and shown as a floating photo card (cutout mode, opaque)"
+      }
+    },
+    {
+      "id": "ecat-orion",
+      "title": "Orion-128 (eCat)",
+      "description": "The Orion-128 home computer (M1, M3 with disks, Z80 Card II). Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-orion.png",
+      "coverCredit": {
+        "source": "[File:Soviet_computer_Orion-128.JPG](https://commons.wikimedia.org/wiki/File:Soviet_computer_Orion-128.JPG)",
+        "author": "Sergei Frolov, Soviet Digital Electronics Museum",
+        "licence": "CC BY-SA 3.0",
+        "notes": "250x144 only; GrabCut cut-out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-poisk",
+      "title": "Poisk (eCat)",
+      "description": "The Poisk-1, a Soviet IBM PC/XT relative, with its cartridge RAM and floppy drive. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-poisk.png",
+      "coverCredit": {
+        "source": "[File:POISKWIK.JPG](https://commons.wikimedia.org/wiki/File:POISKWIK.JPG)",
+        "author": "Sergei Frolov, Soviet Calculators Collection",
+        "licence": "Public domain",
+        "notes": "Poisk with cartridges, 200x166 only; GrabCut cut-out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-pravetz",
+      "title": "Pravetz (eCat)",
+      "description": "The Bulgarian Pravetz-82, -8M, -8A and -8C (Apple II) and the Pravetz-8D (Oric). Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-pravetz.png",
+      "coverCredit": {
+        "source": "[File:Pravetz-8-82.jpg](https://commons.wikimedia.org/wiki/File:Pravetz-8-82.jpg)",
+        "author": "Scroch",
+        "licence": "CC BY-SA 4.0",
+        "notes": "Pravetz-82 with monitor, Retro museum Varna (clock on top left out); GrabCut cut-out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-rk86",
+      "title": "Radio-86RK (eCat)",
+      "description": "The Radio-86RK, Spektr-001, Mikrosha and Apogey BK-01Ts, the 8080 kit computers. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-rk86.png",
+      "coverCredit": {
+        "source": "[File:Radio86RK.png](https://commons.wikimedia.org/wiki/File:Radio86RK.png)",
+        "author": "Audriusa",
+        "licence": "Public domain",
+        "notes": "A real home-built Radio-86RK board (the kit had no standard case; no free photo of a cased one found); GrabCut cut-out; cutout mode"
+      }
+    },
+    {
+      "id": "ecat-uknc",
+      "title": "UKNC (eCat)",
+      "description": "The UKNC classroom computer, with RT-11 on disk and BASIC. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-uknc.png",
+      "coverCredit": {
+        "source": "[Файл:MC0511.jpg](https://ru.wikipedia.org/wiki/Файл:MC0511.jpg)",
+        "author": "Пользователь ЭВМ (ru.wikipedia)",
+        "licence": "Public domain",
+        "notes": "Elektronika MS 0511 on white, 2048x1448 (chosen over Commons UKNC.jpg, whose grey background did not cut cleanly); cutout --remove-bg 30"
+      }
+    },
+    {
+      "id": "ecat-unior",
+      "title": "Junior (eCat)",
+      "description": "The Junior FV-6506 and Argo FV-6511 computers. Emulated by eCat3; ROMs are built in.",
+      "controls": "USB keyboard. F11: file browser, F12: settings; a key at power-on picks the model.",
+      "cover": "covers/ecat-unior.png",
+      "coverCredit": {
+        "source": "[File:%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80_%D0%AE%D0%BD%D0%B8%D1%82%D0%BE%D1%80_%D0%A4%D0%92-6506.jpg](https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80_%D0%AE%D0%BD%D0%B8%D1%82%D0%BE%D1%80_%D0%A4%D0%92-6506.jpg)",
+        "author": "Alemorf",
+        "licence": "CC BY-SA 4.0",
+        "notes": "Junior FV-6506 on a wooden table; GrabCut cut-out; cutout mode"
+      }
+    }
+  ],
+  "files": [
+    {
+      "match": "*-ecat-agat_*",
+      "entry": "ecat-agat",
+      "variant": "Agat"
+    },
+    {
+      "match": "*-ecat-bk_*",
+      "entry": "ecat-bk",
+      "variant": "BK-0010/0011M"
+    },
+    {
+      "match": "*-ecat-dvk_*",
+      "entry": "ecat-dvk",
+      "variant": "DVK"
+    },
+    {
+      "match": "*-ecat-e85_*",
+      "entry": "ecat-e85",
+      "variant": "MS 0585"
+    },
+    {
+      "match": "*-ecat-irisha_*",
+      "entry": "ecat-irisha",
+      "variant": "Irisha"
+    },
+    {
+      "match": "*-ecat-orion_*",
+      "entry": "ecat-orion",
+      "variant": "Orion-128"
+    },
+    {
+      "match": "*-ecat-poisk_*",
+      "entry": "ecat-poisk",
+      "variant": "Poisk"
+    },
+    {
+      "match": "*-ecat-pravetz_*",
+      "entry": "ecat-pravetz",
+      "variant": "Pravetz"
+    },
+    {
+      "match": "*-ecat-rk86_*",
+      "entry": "ecat-rk86",
+      "variant": "Radio-86RK"
+    },
+    {
+      "match": "*-ecat-uknc_*",
+      "entry": "ecat-uknc",
+      "variant": "UKNC"
+    },
+    {
+      "match": "*-ecat-unior_*",
+      "entry": "ecat-unior",
+      "variant": "Junior"
+    }
+  ]
+}

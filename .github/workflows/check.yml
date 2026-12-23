@@ -1,0 +1,28 @@
+# Tests, and every catalog/ entry a pull request touches, built for real.
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: npm test
+      - name: Changed entries
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          git cat-file -e "$BASE^{commit}" 2>/dev/null || exit 0
+          rc=0
+          for slug in $(git diff --name-only "$BASE...HEAD" -- catalog | cut -d/ -f2 | sort -u); do
+            [ -e "catalog/$slug/entry.json" ] || continue
+            node bin/check.js --entry "$slug" || rc=1
+          done
+          exit $rc

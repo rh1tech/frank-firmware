@@ -1,0 +1,32 @@
+{
+  "repo": "billgilbert7000/SpeccyP",
+  "repoId": 1134925078,
+  "official": false,
+  "release": {
+    "version": "1.8.0",
+    "date": "2026-01-01",
+    "url": "https://github.com/billgilbert7000/SpeccyP/tree/main/release",
+    "files": [
+      {
+        "name": "SpeccyP_1.8.0_m1p2.uf2",
+        "url": "https://raw.githubusercontent.com/billgilbert7000/SpeccyP/main/release/SpeccyP%20v1.8.0/SpeccyP_1.8.0_m1p2.uf2"
+      },
+      {
+        "name": "SpeccyP_1.8.0_m2p2.uf2",
+        "url": "https://raw.githubusercontent.com/billgilbert7000/SpeccyP/main/release/SpeccyP%20v1.8.0/SpeccyP_1.8.0_m2p2.uf2"
+      },
+      {
+        "name": "SpeccyP_1.8.0_m2p2_hdmi_audio.uf2",
+        "url": "https://raw.githubusercontent.com/billgilbert7000/SpeccyP/main/release/SpeccyP%20v1.8.0/SpeccyP_1.8.0_m2p2_hdmi_audio.uf2"
+      },
+      {
+        "name": "SpeccyP_1.8.0_z0p2.uf2",
+        "url": "https://raw.githubusercontent.com/billgilbert7000/SpeccyP/main/release/SpeccyP%20v1.8.0/SpeccyP_1.8.0_z0p2.uf2"
+      },
+      {
+        "name": "SpeccyP_1.8.0_z0p2_pcm5122.uf2",
+        "url": "https://raw.githubusercontent.com/billgilbert7000/SpeccyP/main/release/SpeccyP%20v1.8.0/SpeccyP_1.8.0_z0p2_pcm5122.uf2"
+      }
+    ]
+  }
+}

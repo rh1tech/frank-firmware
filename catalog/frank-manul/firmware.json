@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-manul",
+  "name": "frank-manul",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "required",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "Text web browser for FRANK (HTTP/HTTPS over ESP-01 WiFi).",
+      "summary": "A text web browser for the RP2350 with HDMI output, a PS/2 keyboard and WiFi through an ESP-01 module running frank-netcard: HTTP and HTTPS pages rendered as text, with links, forms and bookmarks.",
+      "highlights": [
+        "HTTP and HTTPS over ESP-01 WiFi (frank-netcard).",
+        "Pages rendered as text on HDMI.",
+        "PS/2 keyboard navigation."
+      ]
+    },
+    "ru": {
+      "excerpt": "Текстовый веб-браузер для FRANK (HTTP/HTTPS через WiFi ESP-01).",
+      "summary": "Текстовый веб-браузер для RP2350 с выходом HDMI, PS/2-клавиатурой и WiFi через модуль ESP-01 с прошивкой frank-netcard: страницы HTTP и HTTPS в текстовом виде, со ссылками, формами и закладками.",
+      "highlights": [
+        "HTTP и HTTPS через WiFi ESP-01 (frank-netcard).",
+        "Страницы в текстовом виде по HDMI.",
+        "Навигация с PS/2-клавиатуры."
+      ]
+    },
+    "uk": {
+      "excerpt": "Текстовий веббраузер для FRANK (HTTP/HTTPS через WiFi ESP-01).",
+      "summary": "Текстовий веббраузер для RP2350 з виходом HDMI, PS/2-клавіатурою і WiFi через модуль ESP-01 з прошивкою frank-netcard: сторінки HTTP і HTTPS у текстовому вигляді, з посиланнями, формами й закладками.",
+      "highlights": [
+        "HTTP і HTTPS через WiFi ESP-01 (frank-netcard).",
+        "Сторінки в текстовому вигляді через HDMI.",
+        "Навігація з PS/2-клавіатури."
+      ]
+    },
+    "be": {
+      "excerpt": "Тэкставы вэб-браўзер для FRANK (HTTP/HTTPS праз WiFi ESP-01).",
+      "summary": "Тэкставы вэб-браўзер для RP2350 з выхадам HDMI, PS/2-клавіятурай і WiFi праз модуль ESP-01 з прашыўкай frank-netcard: старонкі HTTP і HTTPS у тэкставым выглядзе, са спасылкамі, формамі і закладкамі.",
+      "highlights": [
+        "HTTP і HTTPS праз WiFi ESP-01 (frank-netcard).",
+        "Старонкі ў тэкставым выглядзе праз HDMI.",
+        "Навігацыя з PS/2-клавіятуры."
+      ]
+    },
+    "de": {
+      "excerpt": "Text-Webbrowser für FRANK (HTTP/HTTPS über ESP-01-WLAN).",
+      "summary": "Ein Text-Webbrowser für den RP2350 mit HDMI-Ausgang, PS/2-Tastatur und WLAN über ein ESP-01-Modul mit frank-netcard: HTTP- und HTTPS-Seiten als Text, mit Links, Formularen und Lesezeichen.",
+      "highlights": [
+        "HTTP und HTTPS über ESP-01-WLAN (frank-netcard).",
+        "Seiten als Text über HDMI.",
+        "Navigation per PS/2-Tastatur."
+      ]
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "manul",
+      "title": "frank-manul",
+      "description": "Text web browser for FRANK (HTTP/HTTPS over ESP-01 WiFi).",
+      "launcher": false
+    }
+  ]
+}

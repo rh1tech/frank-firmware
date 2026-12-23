@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "emu80v4-lvov",
+  "name": "PK-01 Lvov",
+  "category": "computer",
+  "authors": [
+    "DnCraptor",
+    "Emu80 by V. Pykhonin"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "The Soviet PK-01 Lvov, an 8080 home computer with colour graphics, on Emu80. Loads tape images from the SD card.",
+      "summary": "The Soviet PK-01 Lvov, an 8080 home computer with colour graphics, on Emu80. Loads tape images from the SD card."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "lvov",
+      "title": "PK-01 Lvov",
+      "description": "The Soviet PK-01 Lvov, an 8080 home computer with colour graphics, on Emu80. Loads tape images from the SD card.",
+      "controls": "PS/2 or USB keyboard. Alt: menu, Enter: select, Esc: back, Ctrl+Alt+Del: reset.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:%D0%A1%D0%B5%D1%80%D1%96%D0%B9%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80_%D0%9F%D0%9A-01_%C2%AB%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%C2%BB.jpg](https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D1%96%D0%B9%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80_%D0%9F%D0%9A-01_%C2%AB%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%C2%BB.jpg)",
+        "author": "Пуйда Володимир Якович",
+        "licence": "CC BY-SA 4.0",
+        "notes": "Serial PK-01 Lviv; BiRefNet cutout (includes its own cable); Commons file: Серійний персональний комп'ютер ПК-01 «Львів».jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "codes": {
+    "AF": {
+      "name": "Adafruit Fruit Jam",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "C2": {
+      "name": "FRANK Core 2 / Core 2U (master)",
+      "chip": "RP2350B",
+      "role": "master"
+    },
+    "DV": {
+      "name": "Pimoroni Pico DV Demo Base, Pico Plus 2 (DVp2)",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "FN": {
+      "name": "FRANK Nano",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "FZ": {
+      "name": "FRANK Z0",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "GA": {
+      "name": "Generic RP2350A (board found at run time)",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "GB": {
+      "name": "Generic RP2350B (board found at run time)",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "M1": {
+      "name": "Murmulator 1 pinout, Pico 2 (M1P2)",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "M1P1": {
+      "name": "Murmulator 1 pinout, Pico (M1P1)",
+      "chip": "RP2040",
+      "role": "single"
+    },
+    "M2": {
+      "name": "FRANK M2 (Murmulator 2.0 pinout)",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "M2P1": {
+      "name": "Murmulator 2 pinout, Pico (M2P1)",
+      "chip": "RP2040",
+      "role": "single"
+    },
+    "MC": {
+      "name": "microFRANK",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "MF": {
+      "name": "MegaFRANK",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "MN": {
+      "name": "miniFRANK",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "NA": {
+      "name": "FRANK Next rev A (master)",
+      "chip": "RP2350B",
+      "role": "master"
+    },
+    "NB": {
+      "name": "FRANK Next rev B (master)",
+      "chip": "RP2350B",
+      "role": "master"
+    },
+    "OL": {
+      "name": "Olimex RP2350pc",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "OP": {
+      "name": "Olimex PICO-OP (Pico 2)",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "OPP1": {
+      "name": "Olimex PICO-OP (Pico)",
+      "chip": "RP2040",
+      "role": "single"
+    },
+    "OS": {
+      "name": "FRANK Oldskool",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "PA": {
+      "name": "FRANK PGA rev A (single PGA2350, M2 pinout)",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "PB": {
+      "name": "FRANK PGA rev B (single PGA2350, M2 pinout)",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "SB": {
+      "name": "FRANK Next rev B (slave)",
+      "chip": "RP2350A",
+      "role": "slave"
+    },
+    "SL": {
+      "name": "FRANK Next rev A / Core 2 (slave)",
+      "chip": "RP2350A",
+      "role": "slave"
+    },
+    "TW": {
+      "name": "UKTailwind Pico Computer 3",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "XT": {
+      "name": "xt8086 (board found at run time, no console)",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "Z0": {
+      "name": "Waveshare RP2350-PiZero",
+      "chip": "RP2350B",
+      "role": "single"
+    },
+    "Z0P1": {
+      "name": "Waveshare RP2040-PiZero",
+      "chip": "RP2040",
+      "role": "single"
+    },
+    "ZF": {
+      "name": "zeroFRANK",
+      "chip": "RP2350A",
+      "role": "single"
+    },
+    "ZX": {
+      "name": "FRANK ZX",
+      "chip": "RP2350B",
+      "role": "single"
+    }
+  },
+  "aliases": {
+    "pc": "OP",
+    "z2": "Z0",
+    "core2": "C2",
+    "rp2350a": "GA",
+    "rp2350b": "GB"
+  },
+  "names": {
+    "adafruit-fruit-jam": "AF",
+    "frankcore2": "C2",
+    "frankm2": "M2",
+    "frankmini": "MN",
+    "franknano": "FN",
+    "franknext_a": "NA",
+    "franknext_b": "NB",
+    "frankoldskool": "OS",
+    "frankpga_a": "PA",
+    "frankpga_b": "PB",
+    "frankz0": "FZ",
+    "frankzx": "ZX",
+    "megafrank": "MF",
+    "microfrank": "MC",
+    "murmulator1": "M1",
+    "olimex-pico-pc": "OP",
+    "olimex-pico-op": "OP",
+    "olimex-rp2350pc": "OL",
+    "pimoroni-pico-dv": "DV",
+    "uktailwind": "TW",
+    "waveshare-rp2350-pizero": "Z0",
+    "zerofrank": "ZF",
+    "xt8086": "XT"
+  },
+  "slaves": {
+    "NA": "SL",
+    "NB": "SB",
+    "C2": "SL"
+  },
+  "launcher": [
+    "M1",
+    "M2",
+    "Z0",
+    "NA",
+    "NB",
+    "FZ",
+    "FN",
+    "OP",
+    "AF",
+    "OL",
+    "PB",
+    "TW"
+  ]
+}

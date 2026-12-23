@@ -1,0 +1,11 @@
+{
+  "name": "frank-firmware",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node bin/check.js",
+    "build": "node bin/build.js"
+  }
+}

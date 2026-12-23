@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-redneck",
+  "name": "frank-redneck",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Redneck Rampage (1997) on a single RP2350.",
+      "summary": "Redneck Rampage, Xatrix Entertainment’s 1997 shooter, on a single RP2350 with 8 MB of PSRAM (Rednukem on JFBuild), on every frank-sdk board with a picture: HDMI, VGA or composite video, sound effects and music on HDMI or the board’s DAC.",
+      "highlights": [
+        "Rednukem on JFBuild, on every board frank-sdk drives.",
+        "HDMI, VGA or composite TV.",
+        "USB keyboard, mouse or gamepad."
+      ]
+    },
+    "ru": {
+      "excerpt": "Redneck Rampage (1997) на одном RP2350.",
+      "summary": "Redneck Rampage, шутер Xatrix Entertainment 1997 года, на одном RP2350 с 8 МБ PSRAM (Rednukem на JFBuild), на любой плате frank-sdk с видеовыходом: HDMI, VGA или композитный сигнал, звук и музыка по HDMI или через ЦАП платы.",
+      "highlights": [
+        "Rednukem на JFBuild — на любой плате frank-sdk.",
+        "HDMI, VGA или композитный выход.",
+        "USB-клавиатура, мышь или геймпад."
+      ]
+    },
+    "uk": {
+      "excerpt": "Redneck Rampage (1997) на одному RP2350.",
+      "summary": "Redneck Rampage, шутер Xatrix Entertainment 1997 року, на одному RP2350 з 8 МБ PSRAM (Rednukem на JFBuild), на будь-якій платі frank-sdk з відеовиходом: HDMI, VGA або композитний сигнал, звук і музика через HDMI або ЦАП плати.",
+      "highlights": [
+        "Rednukem на JFBuild — на будь-якій платі frank-sdk.",
+        "HDMI, VGA або композитний вихід.",
+        "USB-клавіатура, миша чи геймпад."
+      ]
+    },
+    "be": {
+      "excerpt": "Redneck Rampage (1997) на адным RP2350.",
+      "summary": "Redneck Rampage, шутар Xatrix Entertainment 1997 года, на адным RP2350 з 8 МБ PSRAM (Rednukem на JFBuild), на любой плаце frank-sdk з відэавыхадам: HDMI, VGA або кампазітны сігнал, гук і музыка праз HDMI або ЦАП платы.",
+      "highlights": [
+        "Rednukem на JFBuild — на любой плаце frank-sdk.",
+        "HDMI, VGA або кампазітны выхад.",
+        "USB-клавіятура, мыш ці геймпад."
+      ]
+    },
+    "de": {
+      "excerpt": "Redneck Rampage (1997) auf einem einzigen RP2350.",
+      "summary": "Redneck Rampage, der Shooter von Xatrix Entertainment aus 1997, auf einem RP2350 mit 8 MB PSRAM (Rednukem auf JFBuild), auf jeder frank-sdk-Platine mit Bildausgang: HDMI, VGA oder Composite, Soundeffekte und Musik über HDMI oder den DAC der Platine.",
+      "highlights": [
+        "Rednukem auf JFBuild, auf jeder Platine, die frank-sdk unterstützt.",
+        "HDMI, VGA oder Composite-TV.",
+        "USB-Tastatur, -Maus oder -Gamepad."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png"
+  ],
+  "entries": [
+    {
+      "id": "redneck",
+      "title": "Redneck Rampage",
+      "description": "The 1997 Build engine shooter. Needs the game in /redneck.",
+      "controls": "USB or PS/2 keyboard and mouse. F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "`frank-redneck/screenshots/game1.png`",
+        "author": "Mikhail Matveev",
+        "licence": "the picture in it: the game's or system's owners, used for identification",
+        "notes": "the firmware's own screen; screenshot mode"
+      }
+    }
+  ]
+}

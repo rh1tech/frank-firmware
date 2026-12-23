@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "pico-alf",
+  "name": "ALF TV Game",
+  "category": "console",
+  "authors": [
+    "DnCraptor"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "The Soviet ALF TV Game, a Spectrum-based cartridge console, cut out of pico-spec. Loads cartridge ROMs from the SD card.",
+      "summary": "The Soviet ALF TV Game, a Spectrum-based cartridge console, cut out of pico-spec. Loads cartridge ROMs from the SD card."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "alf",
+      "title": "ALF TV Game",
+      "description": "The Soviet ALF TV Game, a Spectrum-based cartridge console, cut out of pico-spec. Loads cartridge ROMs from the SD card.",
+      "controls": "PS/2 or USB keyboard, NES pad. F1 or Start+Select: menu and cartridges.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[index.php?id=74](https://zxbyte.org/index.php?id=74)",
+        "author": "Prusak (zxbyte.ru)",
+        "licence": "All rights reserved (no free licence stated; photo is watermarked '(c) Prusak http://zxbyte.ru')",
+        "notes": "ALF TV Game (Elf) console with cartridge 2 and joypad; no photo exists on Wikimedia Commons or Wikipedia. Cropped (PSU and watermark excluded), BiRefNet cutout,"
+      }
+    }
+  ]
+}

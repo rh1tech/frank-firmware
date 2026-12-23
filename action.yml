@@ -1,0 +1,18 @@
+name: FRANK catalogue check
+description: Checks frank/firmware.json and the release's UF2 files the way the FRANK firmware hub will.
+inputs:
+  path:
+    description: The folder with firmware.json
+    default: frank
+  tag:
+    description: The release to check (default - the one that started the workflow, or the latest)
+    default: ''
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+        FRANK_PATH: ${{ inputs.path }}
+        FRANK_TAG: ${{ inputs.tag || github.event.release.tag_name }}
+      run: node "$GITHUB_ACTION_PATH/bin/check.js" "$FRANK_PATH" --repo "$GITHUB_REPOSITORY" --tag "$FRANK_TAG"

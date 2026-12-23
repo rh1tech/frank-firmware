@@ -1,0 +1,107 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-fodder",
+  "name": "frank-fodder",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "Open Fodder"
+  ],
+  "psram": "required",
+  "audio": [
+    "PWM",
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Cannon Fodder (Open Fodder) port for FRANK.",
+      "summary": "An Open Fodder–based Cannon Fodder port for the RP2350. Runs both the Amiga and PC data backends with PAULA / RJP1 sound emulation, HDMI 640×480 video and PS/2 keyboard + mouse on independent PIOs.",
+      "history": "Cannon Fodder was developed by Sensible Software and published by Virgin Interactive in 1993, first on the Amiga and then across most of the 16-bit and PC platforms of the era. The combination of squad-level real-time tactics, dark satire (\"War has never been so much fun\"), and the Hill Street Blues-inspired theme tune made it a defining title of the British games scene. The Royal British Legion famously took issue with the poppy-and-graveyard imagery in the cover art. Open Fodder, by Roman Hargrave and contributors, reverse-engineered both the Amiga and PC data backends into one open-source engine; frank-fodder is that engine on a Pico-class board.",
+      "highlights": [
+        "Cannon Fodder Amiga + PC data backends, mission selector, briefings, MPEG cutscenes, Hill Street Blues theme.",
+        "Per-frame software rendering at 320×240 with palette translation, scaled to HDMI 640×480.",
+        "Full Amiga PAULA / RJP1 sound emulation via I2S DAC or PWM speaker.",
+        "8 MB QSPI PSRAM hosts ROM data, sprite caches, map state and the entire game heap (new/malloc wrapped onto PSRAM).",
+        "PS/2 keyboard and PS/2 mouse on independent PIO state machines, plus optional USB HID host.",
+        "Settings menu with options, briefing, debugger and copy-protection bypass for development."
+      ]
+    },
+    "ru": {
+      "excerpt": "Порт Cannon Fodder (Open Fodder) для FRANK.",
+      "summary": "Порт Cannon Fodder на основе Open Fodder для RP2350. Поддерживаются Amiga- и PC-наборы данных, эмуляция PAULA / RJP1, вывод HDMI 640×480 и одновременная поддержка PS/2-клавиатуры и мыши на независимых PIO.",
+      "history": "Cannon Fodder была разработана студией Sensible Software и издана Virgin Interactive в 1993 году — сначала на Amiga, затем на большинстве 16-битных платформ и PC того времени. Сочетание реального времени и тактики уровня отряда, чёрного юмора («War has never been so much fun») и фирменной темы в духе Hill Street Blues сделало игру одним из узнаваемых тайтлов британской игровой сцены. Британский королевский легион в своё время резко высказался против использования образа красного мака и кладбища на обложке. Open Fodder Романа Харгрейва и сообщества — реверс-инжиниринг Amiga- и PC-бэкендов в один открытый движок; frank-fodder переносит этот движок на плату класса Pico.",
+      "highlights": [
+        "Бэкенды Cannon Fodder для Amiga и PC, селектор миссий, брифинги, MPEG-кат-сцены и тема Hill Street Blues.",
+        "Покадровый программный рендер 320×240 с палитровой трансляцией; вывод масштабируется до HDMI 640×480.",
+        "Полная эмуляция Amiga PAULA / RJP1 через I2S DAC или PWM-динамик.",
+        "8 МБ QSPI PSRAM используются под ROM-данные, кэши спрайтов, состояние карт и всю игровую кучу (new/malloc перенаправлены в PSRAM).",
+        "PS/2-клавиатура и PS/2-мышь на независимых PIO; опциональный USB HID-хост.",
+        "Меню настроек, брифинг, отладчик и обход проверки копии для разработки."
+      ]
+    },
+    "uk": {
+      "excerpt": "Порт Cannon Fodder (Open Fodder) для FRANK.",
+      "summary": "Порт Cannon Fodder на основі Open Fodder для RP2350. Підтримуються Amiga- та PC-набори даних, емуляція PAULA / RJP1, виведення HDMI 640×480 та одночасна підтримка PS/2-клавіатури і миші на незалежних PIO.",
+      "history": "Cannon Fodder було розроблено студією Sensible Software та видано Virgin Interactive 1993 року — спочатку на Amiga, потім на більшості 16-бітних платформ та PC того часу. Поєднання реального часу і тактики рівня загону, чорного гумору («War has never been so much fun») та фірмової теми в дусі Hill Street Blues зробило гру одним з упізнаваних тайтлів британської ігрової сцени. Британський королівський легіон свого часу різко висловився проти використання образу червоного маку та цвинтаря на обкладинці. Open Fodder Романа Харгрейва та спільноти — реверс-інжиніринг Amiga- та PC-бекендів в один відкритий рушій; frank-fodder переносить цей рушій на плату класу Pico.",
+      "highlights": [
+        "Бекенди Cannon Fodder для Amiga та PC, селектор місій, брифінги, MPEG-кат-сцени і тема Hill Street Blues.",
+        "Покадровий програмний рендер 320×240 з палітровою трансляцією; виведення масштабується до HDMI 640×480.",
+        "Повна емуляція Amiga PAULA / RJP1 через I2S DAC або PWM-динамік.",
+        "8 МБ QSPI PSRAM використовуються під ROM-дані, кеші спрайтів, стан карт та всю ігрову купу (new/malloc перенаправлено в PSRAM).",
+        "PS/2-клавіатура та PS/2-миша на незалежних PIO; опціональний USB HID-хост.",
+        "Меню налаштувань, брифінг, відладчик та обхід перевірки копії для розробки."
+      ]
+    },
+    "be": {
+      "excerpt": "Порт Cannon Fodder (Open Fodder) для FRANK.",
+      "summary": "Порт Cannon Fodder на аснове Open Fodder для RP2350. Падтрымліваюцца Amiga- і PC-наборы дадзеных, эмуляцыя PAULA / RJP1, вывад HDMI 640×480 і адначасная падтрымка PS/2-клавіятуры і мышы на незалежных PIO.",
+      "history": "Cannon Fodder была распрацавана студыяй Sensible Software і выдадзена Virgin Interactive у 1993 годзе — спачатку на Amiga, затым на большасці 16-бітных платформ і PC таго часу. Спалучэнне рэальнага часу і тактыкі ўзроўню атрада, чорнага гумару («War has never been so much fun») і фірмовай тэмы ў духу Hill Street Blues зрабіла гульню адным з пазнавальных тайтлаў брытанскай ігравой сцэны. Брытанскі каралеўскі легіён у свой час рэзка выказаўся супраць выкарыстання вобразу чырвонага маку і могілак на вокладцы. Open Fodder Рамана Харгрэйва і супольнасці — рэверс-інжынірынг Amiga- і PC-бэкендаў у адзін адкрыты рухавік; frank-fodder пераносіць гэты рухавік на плату класа Pico.",
+      "highlights": [
+        "Бэкенды Cannon Fodder для Amiga і PC, селектар місій, брыфінгі, MPEG-кат-сцэны і тэма Hill Street Blues.",
+        "Пакадравы праграмны рэндар 320×240 з палітравай трансляцыяй; вывад маштабуецца да HDMI 640×480.",
+        "Поўная эмуляцыя Amiga PAULA / RJP1 праз I2S DAC або PWM-дынамік.",
+        "8 МБ QSPI PSRAM выкарыстоўваюцца пад ROM-дадзеныя, кэшы спрайтаў, стан карт і ўсю ігравую кучу (new/malloc перанакіраваныя ў PSRAM).",
+        "PS/2-клавіятура і PS/2-мыш на незалежных PIO; апцыянальны USB HID-хост.",
+        "Меню наладаў, брыфінг, адладчык і абыход праверкі копіі для распрацоўкі."
+      ]
+    },
+    "de": {
+      "excerpt": "Cannon-Fodder-Port (Open Fodder) für FRANK.",
+      "summary": "Ein auf Open Fodder basierender Cannon-Fodder-Port für den RP2350. Nutzt sowohl die Amiga- als auch die PC-Datenpfade mit PAULA-/RJP1-Sound-Emulation, HDMI-Ausgabe in 640×480 und PS/2-Tastatur + -Maus auf getrennten PIOs.",
+      "history": "Cannon Fodder wurde von Sensible Software entwickelt und 1993 von Virgin Interactive veröffentlicht, zunächst auf dem Amiga und danach auf nahezu allen 16-Bit- und PC-Plattformen der Ära. Die Kombination aus Echtzeit-Squad-Taktik, schwarzem Humor („War has never been so much fun“) und einer an Hill Street Blues angelehnten Titelmusik machte das Spiel zu einem prägenden Vertreter der britischen Spieleszene. Die Royal British Legion stieß sich öffentlichkeitswirksam an dem Mohnblumen-und-Friedhof-Motiv des Covers. Open Fodder von Roman Hargrave und Mitwirkenden setzte sowohl die Amiga- als auch die PC-Datenpfade per Reverse Engineering in eine quelloffene Engine um; frank-fodder bringt diese Engine auf eine Platine der Pico-Klasse.",
+      "highlights": [
+        "Cannon-Fodder-Amiga- und -PC-Datenpfade, Missionsauswahl, Briefings, MPEG-Zwischensequenzen, Hill-Street-Blues-Titelmusik.",
+        "Bildweises Software-Rendering in 320×240 mit Paletten-Übersetzung, skaliert auf HDMI 640×480.",
+        "Vollständige Amiga-PAULA-/RJP1-Sound-Emulation über I2S-DAC oder PWM-Lautsprecher.",
+        "8 MB QSPI-PSRAM beherbergen ROM-Daten, Sprite-Caches, Map-State und den kompletten Spiel-Heap (new/malloc auf PSRAM umgeleitet).",
+        "PS/2-Tastatur und PS/2-Maus auf getrennten PIO-State-Machines, plus optionaler USB-HID-Host.",
+        "Einstellungsmenü mit Optionen, Briefing, Debugger und Kopierschutz-Bypass für die Entwicklung."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen8.png",
+    "screens/screen1.png",
+    "screens/screen3.png",
+    "screens/screen5.png",
+    "screens/screen6.png",
+    "screens/screen7.png",
+    "screens/screen4.png"
+  ],
+  "entries": [
+    {
+      "id": "fodder",
+      "title": "Cannon Fodder",
+      "description": "Cannon Fodder on Open Fodder, from the Amiga or PC data, with Amiga Paula sound. Needs the game data in /fodder.",
+      "controls": "Mouse to move and fire, keyboard for menus. F12: settings, F5/F7: save/load.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Cannon_fodder_box_art.jpg](https://en.wikipedia.org/wiki/File:Cannon_fodder_box_art.jpg)",
+        "author": "Sensible Software / Virgin Interactive",
+        "licence": "box art, copyright Sensible Software / Virgin Interactive, used for identification",
+        "notes": "Box front, 281x354; this is the Amiga release (small AMIGA label), same art as the PC box; MobyGames blocked (403); image mode"
+      }
+    }
+  ]
+}

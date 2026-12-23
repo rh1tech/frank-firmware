@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-idtech1",
+  "name": "frank-idtech1",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "Chocolate Doom"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "DOOM, Heretic, Hexen, Strife — idTech1 in one firmware.",
+      "summary": "A combined idTech1 build that runs DOOM, Heretic, Hexen, and Strife from a single firmware image. Engine selected by the WAD on the SD card. HDMI 320×240 video and I2S audio.",
+      "history": "idTech1 — better known as the \"DOOM engine\" — appeared in 1993 and became the most influential first-person engine of the 1990s. It powered DOOM, Raven's Heretic and Hexen, and Rogue Entertainment's Strife, then fueled an enormous mod and source-port community after John Carmack open-sourced the code in 1997. frank-idtech1 keeps that lineage alive: the same engine, the same WAD format, running on a microcontroller.",
+      "highlights": [
+        "Four classic idTech1 engines linked into a single binary via per-engine symbol prefixes.",
+        "WAD picker at boot reads the SD card.",
+        "HDMI 320×240 video output via PIO.",
+        "OPL2 music via EMU8950; I2S audio output.",
+        "PS/2 keyboard and mouse, USB HID keyboard and mouse."
+      ]
+    },
+    "ru": {
+      "excerpt": "DOOM, Heretic, Hexen и Strife — весь idTech1 в одной прошивке.",
+      "summary": "Объединённая сборка на движке idTech1: одна прошивка обеспечивает запуск DOOM, Heretic, Hexen и Strife. Игра выбирается через WAD-файл на SD-карте. Видео — HDMI 320×240, звук — I2S.",
+      "history": "Движок idTech1, известный как «движок DOOM», был представлен в 1993 году и стал одним из наиболее значимых FPS-движков 1990-х годов. На нём были выпущены DOOM, Heretic и Hexen студии Raven Software, а также Strife от Rogue Entertainment. После публикации исходного кода Джоном Кармаком в 1997 году вокруг движка сформировалось обширное сообщество модов и source-портов. Прошивка frank-idtech1 сохраняет совместимость с оригинальным движком и форматом WAD.",
+      "highlights": [
+        "Четыре движка idTech1, объединённые в одну прошивку с раздельными символьными префиксами.",
+        "Выбор WAD-файла при загрузке выполняется с SD-карты.",
+        "Вывод изображения HDMI 320×240 через PIO.",
+        "Музыка в формате OPL2 (через EMU8950); вывод звука по I2S.",
+        "Поддержка PS/2-клавиатуры и мыши, USB HID-клавиатуры и мыши."
+      ]
+    },
+    "uk": {
+      "excerpt": "DOOM, Heretic, Hexen та Strife — увесь idTech1 в одній прошивці.",
+      "summary": "Об’єднана збірка на рушії idTech1: одна прошивка забезпечує запуск DOOM, Heretic, Hexen та Strife. Гра вибирається через WAD-файл на SD-карті. Відео — HDMI 320×240, звук — I2S.",
+      "history": "Рушій idTech1, відомий як «рушій DOOM», було представлено 1993 року, і він став одним із найбільш значущих FPS-рушіїв 1990-х років. На ньому було випущено DOOM, Heretic та Hexen студії Raven Software, а також Strife від Rogue Entertainment. Після публікації вихідного коду Джоном Кармаком 1997 року навколо рушія сформувалася велика спільнота модів та source-портів. Прошивка frank-idtech1 зберігає сумісність з оригінальним рушієм та форматом WAD.",
+      "highlights": [
+        "Чотири рушії idTech1, об’єднані в одну прошивку з роздільними символьними префіксами.",
+        "Вибір WAD-файлу при завантаженні виконується з SD-карти.",
+        "Виведення зображення HDMI 320×240 через PIO.",
+        "Музика у форматі OPL2 (через EMU8950); виведення звуку по I2S.",
+        "Підтримка PS/2-клавіатури та миші, USB HID-клавіатури та миші."
+      ]
+    },
+    "be": {
+      "excerpt": "DOOM, Heretic, Hexen і Strife — увесь idTech1 у адной прашыўцы.",
+      "summary": "Аб’яднаная зборка на рухавіку idTech1: адна прашыўка забяспечвае запуск DOOM, Heretic, Hexen і Strife. Гульня выбіраецца праз WAD-файл на SD-карце. Відэа — HDMI 320×240, гук — I2S.",
+      "history": "Рухавік idTech1, вядомы як «рухавік DOOM», быў прадстаўлены ў 1993 годзе і стаў адным з найбольш значных FPS-рухавікоў 1990-х гадоў. На ім былі выпушчаны DOOM, Heretic і Hexen студыі Raven Software, а таксама Strife ад Rogue Entertainment. Пасля публікацыі зыходнага кода Джонам Кармакам у 1997 годзе вакол рухавіка сфармавалася вялікая супольнасць модаў і source-партоў. Прашыўка frank-idtech1 захоўвае сумяшчальнасць з арыгінальным рухавіком і фарматам WAD.",
+      "highlights": [
+        "Чатыры рухавікі idTech1, аб’яднаныя ў адну прашыўку з раздзельнымі сімвальнымі прэфіксамі.",
+        "Выбар WAD-файла пры загрузцы выконваецца з SD-карты.",
+        "Вывад выявы HDMI 320×240 праз PIO.",
+        "Музыка ў фармаце OPL2 (праз EMU8950); вывад гуку па I2S.",
+        "Падтрымка PS/2-клавіятуры і мышы, USB HID-клавіятуры і мышы."
+      ]
+    },
+    "de": {
+      "excerpt": "DOOM, Heretic, Hexen, Strife — idTech1 in einer einzigen Firmware.",
+      "summary": "Ein kombinierter idTech1-Build, der DOOM, Heretic, Hexen und Strife aus einem einzigen Firmware-Image lädt. Die Engine wird durch das WAD auf der SD-Karte ausgewählt. HDMI-Video in 320×240 und I2S-Audio.",
+      "history": "idTech1 — besser bekannt als „DOOM-Engine“ — erschien 1993 und wurde zur einflussreichsten First-Person-Engine der 1990er. Sie trieb DOOM, Ravens Heretic und Hexen sowie Rogue Entertainments Strife an und brachte nach der Veröffentlichung des Quellcodes durch John Carmack 1997 eine riesige Mod- und Source-Port-Community hervor. frank-idtech1 hält diese Linie am Leben: dieselbe Engine, dasselbe WAD-Format, lauffähig auf einem Mikrocontroller.",
+      "highlights": [
+        "Vier klassische idTech1-Engines in einem einzigen Binary, getrennt durch Symbolpräfixe pro Engine.",
+        "WAD-Auswahl beim Boot von der SD-Karte.",
+        "HDMI-Video in 320×240 über PIO.",
+        "OPL2-Musik via EMU8950; I2S-Audio.",
+        "PS/2-Tastatur und -Maus, USB-HID-Tastatur und -Maus."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png",
+    "screens/screen4.png"
+  ],
+  "entries": [
+    {
+      "id": "idtech1",
+      "title": "DOOM, Heretic, Hexen, Strife",
+      "description": "Doom, Doom II, Heretic, Hexen and Strife: the engine follows the WAD you pick.",
+      "controls": "PS/2 or USB keyboard and mouse, USB or NES/SNES pad. F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Doom_cover_art.jpg](https://en.wikipedia.org/wiki/File:Doom_cover_art.jpg)",
+        "author": "id Software",
+        "licence": "box art, copyright id Software, used for identification",
+        "notes": "DOOM (1993) PC box front, 256x380; mkcover image mode"
+      }
+    }
+  ]
+}

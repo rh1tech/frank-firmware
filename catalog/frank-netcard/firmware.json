@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-netcard",
+  "name": "frank-netcard",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "none",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "AT modem firmware for the ESP-01 WiFi module.",
+      "summary": "AT modem firmware for the ESP-01 (ESP8266). The host MCU, such as the RP2350 on a FRANK board, sends AT commands over UART to manage WiFi and TCP, TLS and UDP sockets; frank-manul and other network firmware talk to it.",
+      "highlights": [
+        "WiFi, TCP, TLS and UDP sockets over a UART.",
+        "AT command set for the host MCU.",
+        "Flash it to the ESP-01 in a FRANK board’s socket."
+      ]
+    },
+    "ru": {
+      "excerpt": "Прошивка AT-модема для модуля WiFi ESP-01.",
+      "summary": "Прошивка AT-модема для ESP-01 (ESP8266). Хост-микроконтроллер, например RP2350 на плате FRANK, по UART отправляет AT-команды для управления WiFi и сокетами TCP, TLS и UDP; с ней работают frank-manul и другие сетевые прошивки.",
+      "highlights": [
+        "WiFi и сокеты TCP, TLS и UDP через UART.",
+        "Набор AT-команд для хост-микроконтроллера.",
+        "Прошивается в ESP-01 в гнезде платы FRANK."
+      ]
+    },
+    "uk": {
+      "excerpt": "Прошивка AT-модема для модуля WiFi ESP-01.",
+      "summary": "Прошивка AT-модема для ESP-01 (ESP8266). Хост-мікроконтролер, наприклад RP2350 на платі FRANK, через UART надсилає AT-команди для керування WiFi і сокетами TCP, TLS та UDP; з нею працюють frank-manul та інші мережеві прошивки.",
+      "highlights": [
+        "WiFi і сокети TCP, TLS та UDP через UART.",
+        "Набір AT-команд для хост-мікроконтролера.",
+        "Прошивається в ESP-01 у гнізді плати FRANK."
+      ]
+    },
+    "be": {
+      "excerpt": "Прашыўка AT-мадэма для модуля WiFi ESP-01.",
+      "summary": "Прашыўка AT-мадэма для ESP-01 (ESP8266). Хост-мікракантролер, напрыклад RP2350 на плаце FRANK, праз UART адпраўляе AT-каманды для кіравання WiFi і сокетамі TCP, TLS і UDP; з ёй працуюць frank-manul і іншыя сеткавыя прашыўкі.",
+      "highlights": [
+        "WiFi і сокеты TCP, TLS і UDP праз UART.",
+        "Набор AT-каманд для хост-мікракантролера.",
+        "Прашываецца ў ESP-01 у гняздзе платы FRANK."
+      ]
+    },
+    "de": {
+      "excerpt": "AT-Modem-Firmware für das ESP-01-WLAN-Modul.",
+      "summary": "AT-Modem-Firmware für das ESP-01 (ESP8266). Der Host-Mikrocontroller, etwa der RP2350 auf einer FRANK-Platine, steuert über UART mit AT-Befehlen WLAN und TCP-, TLS- und UDP-Sockets; frank-manul und andere Netzwerk-Firmware sprechen mit ihr.",
+      "highlights": [
+        "WLAN und TCP-, TLS- und UDP-Sockets über UART.",
+        "AT-Befehlssatz für den Host-Mikrocontroller.",
+        "Wird auf das ESP-01 im Sockel einer FRANK-Platine geflasht."
+      ]
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "netcard",
+      "title": "frank-netcard",
+      "description": "AT modem firmware for the ESP-01 WiFi module.",
+      "launcher": false
+    }
+  ]
+}

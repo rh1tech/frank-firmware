@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-castle",
+  "name": "frank-castle",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "sotn-decomp"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Castlevania: Symphony of the Night on a single RP2350.",
+      "summary": "Castlevania: Symphony of the Night, Konami’s 1997 PlayStation classic, on a single RP2350 on the FRANK M2 board: HDMI picture and sound (or an I2S DAC), a USB keyboard or gamepad, and the game read straight from your own disc image on the microSD card.",
+      "highlights": [
+        "The PlayStation game from your own disc image.",
+        "HDMI picture and sound, or an I2S DAC.",
+        "USB keyboard or gamepad, with remappable controls."
+      ]
+    },
+    "ru": {
+      "excerpt": "Castlevania: Symphony of the Night на одном RP2350.",
+      "summary": "Castlevania: Symphony of the Night, классика Konami для PlayStation 1997 года, на одном RP2350 на плате FRANK M2: изображение и звук по HDMI (или через I2S ЦАП), USB-клавиатура или геймпад, игра читается прямо с вашего образа диска на карте microSD.",
+      "highlights": [
+        "Игра для PlayStation с вашего образа диска.",
+        "Изображение и звук по HDMI или через I2S ЦАП.",
+        "USB-клавиатура или геймпад, управление настраивается."
+      ]
+    },
+    "uk": {
+      "excerpt": "Castlevania: Symphony of the Night на одному RP2350.",
+      "summary": "Castlevania: Symphony of the Night, класика Konami для PlayStation 1997 року, на одному RP2350 на платі FRANK M2: зображення і звук через HDMI (або I2S ЦАП), USB-клавіатура чи геймпад, гра читається прямо з вашого образу диска на картці microSD.",
+      "highlights": [
+        "Гра для PlayStation з вашого образу диска.",
+        "Зображення і звук через HDMI або I2S ЦАП.",
+        "USB-клавіатура чи геймпад, керування налаштовується."
+      ]
+    },
+    "be": {
+      "excerpt": "Castlevania: Symphony of the Night на адным RP2350.",
+      "summary": "Castlevania: Symphony of the Night, класіка Konami для PlayStation 1997 года, на адным RP2350 на плаце FRANK M2: выява і гук праз HDMI (або I2S ЦАП), USB-клавіятура ці геймпад, гульня чытаецца проста з вашага вобраза дыска на картцы microSD.",
+      "highlights": [
+        "Гульня для PlayStation з вашага вобраза дыска.",
+        "Выява і гук праз HDMI або I2S ЦАП.",
+        "USB-клавіятура ці геймпад, кіраванне наладжваецца."
+      ]
+    },
+    "de": {
+      "excerpt": "Castlevania: Symphony of the Night auf einem einzigen RP2350.",
+      "summary": "Castlevania: Symphony of the Night, Konamis PlayStation-Klassiker von 1997, auf einem RP2350 auf der FRANK-M2-Platine: Bild und Ton über HDMI (oder einen I2S-DAC), USB-Tastatur oder -Gamepad, das Spiel direkt von Ihrem eigenen Disc-Image auf der microSD-Karte.",
+      "highlights": [
+        "Das PlayStation-Spiel von Ihrem eigenen Disc-Image.",
+        "Bild und Ton über HDMI oder einen I2S-DAC.",
+        "USB-Tastatur oder -Gamepad mit frei belegbarer Steuerung."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png"
+  ],
+  "entries": [
+    {
+      "id": "castle",
+      "title": "Castlevania SOTN",
+      "description": "Symphony of the Night from sotn-decomp: the whole castle, the inverted castle and every boss. Plays your own USA disc image.",
+      "controls": "USB keyboard or gamepad, every button rebindable. F12 or Select+Start: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Castlevania_SOTN_PAL.jpg](https://en.wikipedia.org/wiki/File:Castlevania_SOTN_PAL.jpg)",
+        "author": "Konami",
+        "licence": "box art, copyright Konami, used for identification",
+        "notes": "PlayStation PAL cover (the Wikipedia infobox one), 312x319, near-square; cutout mode without bg removal so the whole cover floats instead of being cropped"
+      }
+    }
+  ]
+}

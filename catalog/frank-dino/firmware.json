@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-dino",
+  "name": "frank-dino",
+  "category": "computer",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "none",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "A ZX Spectrum 128 around a real Z80: firmware for the dino_z80 board.",
+      "summary": "Firmware for the dino_z80 board: an RP2350B plays the whole machine — clock, memory, I/O and video — around a real Zilog Z84C00 in a socket next to it, and runs a ZX Spectrum 128 on it.",
+      "highlights": [
+        "A real Z80 CPU; the RP2350B is the rest of the computer.",
+        "ZX Spectrum 128 on HDMI.",
+        "For the dino_z80 board (frank-lab)."
+      ]
+    },
+    "ru": {
+      "excerpt": "ZX Spectrum 128 вокруг настоящего Z80: прошивка для платы dino_z80.",
+      "summary": "Прошивка для платы dino_z80: RP2350B играет роль всей машины — тактового генератора, памяти, ввода-вывода и видео — вокруг настоящего Zilog Z84C00 в панельке рядом и запускает на нём ZX Spectrum 128.",
+      "highlights": [
+        "Настоящий процессор Z80; RP2350B — весь остальной компьютер.",
+        "ZX Spectrum 128 по HDMI.",
+        "Для платы dino_z80 (frank-lab)."
+      ]
+    },
+    "uk": {
+      "excerpt": "ZX Spectrum 128 навколо справжнього Z80: прошивка для плати dino_z80.",
+      "summary": "Прошивка для плати dino_z80: RP2350B грає роль усієї машини — тактового генератора, пам’яті, введення-виведення й відео — навколо справжнього Zilog Z84C00 у панельці поруч і запускає на ньому ZX Spectrum 128.",
+      "highlights": [
+        "Справжній процесор Z80; RP2350B — увесь решта комп’ютера.",
+        "ZX Spectrum 128 через HDMI.",
+        "Для плати dino_z80 (frank-lab)."
+      ]
+    },
+    "be": {
+      "excerpt": "ZX Spectrum 128 вакол сапраўднага Z80: прашыўка для платы dino_z80.",
+      "summary": "Прашыўка для платы dino_z80: RP2350B грае ролю ўсёй машыны — тактавага генератара, памяці, уводу-вываду і відэа — вакол сапраўднага Zilog Z84C00 у панэльцы побач і запускае на ім ZX Spectrum 128.",
+      "highlights": [
+        "Сапраўдны працэсар Z80; RP2350B — увесь астатні камп’ютар.",
+        "ZX Spectrum 128 праз HDMI.",
+        "Для платы dino_z80 (frank-lab)."
+      ]
+    },
+    "de": {
+      "excerpt": "Ein ZX Spectrum 128 um einen echten Z80: Firmware für die dino_z80-Platine.",
+      "summary": "Firmware für die dino_z80-Platine: Ein RP2350B spielt die ganze Maschine — Takt, Speicher, Ein-/Ausgabe und Video — um einen echten Zilog Z84C00 im Sockel daneben und lässt darauf einen ZX Spectrum 128 laufen.",
+      "highlights": [
+        "Eine echte Z80-CPU; der RP2350B ist der Rest des Rechners.",
+        "ZX Spectrum 128 über HDMI.",
+        "Für die dino_z80-Platine (frank-lab)."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png"
+  ],
+  "entries": [
+    {
+      "id": "dino",
+      "title": "frank-dino",
+      "description": "A ZX Spectrum 128 around a real Z80: firmware for the dino_z80 board.",
+      "launcher": false
+    }
+  ]
+}

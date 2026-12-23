@@ -1,60 +1,63 @@
 # frank-firmware
 
-Official page: **[frank2350.com](https://frank2350.com/)** — hub for all FRANK boards and firmware.
+The FRANK firmware hub: which firmware there is for the RP2350 boards of the
+FRANK family, what it is, what it looks like, and which release file fits
+which board. Official page: **[frank.rh1.tech](https://frank.rh1.tech/)**.
 
-Single source of truth for FRANK firmware metadata and screenshots, consumed by
-[rh1.tech](https://github.com/rh1tech/rh1.tech) and other public-facing sites.
+A firmware's texts and pictures live in its own repository, in `frank/`. Its
+files stay in its GitHub releases: **the hub links to them and never hosts or
+republishes a UF2**. Publish a release and the catalogue has it within 15
+minutes.
 
-## Layout
+**To list your firmware, see [CONTRIBUTING.md](CONTRIBUTING.md).**
 
-```
-.
-├── data.ts          ← canonical metadata for every firmware
-├── images/
-│   ├── frank-nes/   ← screenshots per firmware
-│   ├── frank-snes/
-│   └── ...
-└── images/placeholder.svg  ← fallback when a firmware has no screenshots yet
-```
+## The catalogue
 
-`data.ts` is a TypeScript module that exports:
-
-- `FIRMWARE` — a record keyed by firmware slug
-- `FIRMWARE_ORDER` — display order for the index page
-- `CATEGORY_LABELS_EN` / `CATEGORY_LABELS_RU` / `CATEGORY_LABELS_UK` /
-  `CATEGORY_LABELS_BE` / `CATEGORY_LABELS_DE` — localised category headers
-- `CATEGORY_ORDER` — display order for the categories
-
-Image paths inside `data.ts` are **repo-relative** (`images/<slug>/<file>.png`).
-Consumers are expected to rewrite them to whatever URL prefix they need.
-
-## Localisation
-
-Each firmware entry carries copy in five languages:
-
-- `excerpt*`, `summary*`, `history*`, `highlights*` — `En`, `Ru`, `Uk`, `Be`,
-  `De`
-- `En` and `Ru` are **required**; `Uk`, `Be` and `De` are optional but should be
-  kept populated for every public firmware. Consumers are expected to fall back
-  from `Uk`/`Be` to `Ru` (or `En`) and from `De` to `En` when a translation is
-  missing.
-
-## Editing rules
-
-1. Edit `data.ts` directly. Keep the EN, RU, UK, BE and DE fields in sync.
-2. Place screenshots under `images/<slug>/`, with stable filenames so the data
-   file does not need to be rewritten when you re-shoot.
-3. Commit and push. Consumers will pick the change up on their next sync.
-
-## Consumers
-
-| Repo | Sync command |
+| URL | What |
 |---|---|
-| rh1.tech | `npm run sync-firmware` |
+| `https://data.frank2350.com/v2/catalog.json` | Every firmware: texts, pictures, and its release's files with board, video, clock, chip, flash range, SHA-256 and GitHub address |
+| `https://data.frank2350.com/v2/status.json` | Every firmware's last check: version, warnings, and why a release was refused |
+| `https://data.frank2350.com/v1/catalog.json` | The first format, rh1tech firmware only, for older FRANK Boot copies |
 
-The sync script clones this repo, copies `data.ts` into the consumer's source
-tree (rewriting image paths to the consumer's preferred URL prefix) and copies
-`images/` into the consumer's static directory.
+In v2, `firmware.<slug>.entries[]` has two maps from board to file name:
+`defaults` (the file to flash when nobody chooses) and `launcher` (the file for
+frank-kickstart: HDMI, and clear of the launcher's flash).
+
+Used by FRANK Boot, frank-kickstart's releases, frank.rh1.tech and rh1.tech.
+
+## This repository
+
+| Path | What |
+|---|---|
+| `catalog/<slug>/entry.json` | A registered repository |
+| `catalog/<slug>/firmware.json`, pictures | Its manifest, kept here **until the repository has its own `frank/`, which then wins** |
+| `catalog/<slug>/i18n.json` | Translations the repository does not have: `{ "ru": { "excerpt": "", "summary": "" } }` |
+| `hub.json` | Category names, the order of the list |
+| `boards.json` | The boards, made from frank-sdk by `bin/boards.js` |
+| `schema/` | The two JSON formats |
+| `lib/`, `bin/` | The builder and the checker (Node 20+, no dependencies) |
+| `action.yml`, `template/` | The check a firmware repository runs |
+| `server/` | data.frank2350.com: cron script, vhost, `install.sh` |
+| `data.ts`, `images/` | The old format, until the websites read the catalogue |
+
+```sh
+npm test
+node bin/check.js --entry frank-nes         # one entry, as the hub sees it
+node bin/build.js /tmp/hub/work /tmp/hub/public   # everything (GITHUB_TOKEN set)
+```
+
+## How a build works
+
+For each entry the hub reads the manifest and the latest release from the
+GitHub API. A UF2 it has not seen is downloaded once to read its chip and
+flash range and to check its SHA-256; only those values are kept. When
+anything is wrong, the last good version stays in the catalogue and the reason
+goes to `status.json`. Nothing from a repository is ever run.
+
+`entry.json` can also hold `pin` (stay on a tag), `hidden` (not built),
+`unlisted` (built, only in `status.json`), `tagPattern` (a repository with a
+tag series per firmware) and `release` (files kept by hand, for a repository
+without usable releases).
 
 ## License
 

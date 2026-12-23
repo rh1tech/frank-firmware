@@ -1,0 +1,106 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-war2",
+  "name": "frank-war2",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Warcraft II, reimplemented from scratch, on the RP2350.",
+      "summary": "A complete reimplementation of Warcraft II, written from scratch in plain C, with the original game’s AI: the simulation, the campaigns and both of the game’s faces, the PC version and the 1997 PlayStation edition, on a single RP2350 with your own game data.",
+      "highlights": [
+        "Written from scratch: the simulation, the AI and the campaigns.",
+        "The PC and the PlayStation look, a build for each.",
+        "USB keyboard, mouse or gamepad."
+      ]
+    },
+    "ru": {
+      "excerpt": "Warcraft II, написанный заново, на RP2350.",
+      "summary": "Полная реимплементация Warcraft II, написанная с нуля на чистом C, с искусственным интеллектом оригинальной игры: симуляция, кампании и оба облика игры — версия для PC и издание 1997 года для PlayStation, на одном RP2350 с вашими данными игры.",
+      "highlights": [
+        "Написано с нуля: симуляция, ИИ и кампании.",
+        "Облик PC и PlayStation — отдельная сборка для каждого.",
+        "USB-клавиатура, мышь или геймпад."
+      ]
+    },
+    "uk": {
+      "excerpt": "Warcraft II, написаний наново, на RP2350.",
+      "summary": "Повна реімплементація Warcraft II, написана з нуля чистою C, зі штучним інтелектом оригінальної гри: симуляція, кампанії й обидва вигляди гри — версія для PC і видання 1997 року для PlayStation, на одному RP2350 з вашими даними гри.",
+      "highlights": [
+        "Написано з нуля: симуляція, ШІ й кампанії.",
+        "Вигляд PC і PlayStation — окрема збірка для кожного.",
+        "USB-клавіатура, миша чи геймпад."
+      ]
+    },
+    "be": {
+      "excerpt": "Warcraft II, напісаны нанова, на RP2350.",
+      "summary": "Поўная рэімплементацыя Warcraft II, напісаная з нуля на чыстай C, са штучным інтэлектам арыгінальнай гульні: сімуляцыя, кампаніі і абодва аблічча гульні — версія для PC і выданне 1997 года для PlayStation, на адным RP2350 з вашымі данымі гульні.",
+      "highlights": [
+        "Напісана з нуля: сімуляцыя, ШІ і кампаніі.",
+        "Аблічча PC і PlayStation — асобная зборка для кожнага.",
+        "USB-клавіятура, мыш ці геймпад."
+      ]
+    },
+    "de": {
+      "excerpt": "Warcraft II, von Grund auf neu geschrieben, auf dem RP2350.",
+      "summary": "Eine vollständige Neuimplementierung von Warcraft II, von Grund auf in reinem C geschrieben, mit der KI des Originals: die Simulation, die Kampagnen und beide Gesichter des Spiels, die PC-Fassung und die PlayStation-Ausgabe von 1997, auf einem RP2350 mit Ihren eigenen Spieldaten.",
+      "highlights": [
+        "Von Grund auf neu: Simulation, KI und Kampagnen.",
+        "PC- und PlayStation-Optik, je ein eigener Build.",
+        "USB-Tastatur, -Maus oder -Gamepad."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png",
+    "screens/screen4.png"
+  ],
+  "entries": [
+    {
+      "id": "war2",
+      "title": "Warcraft II (PSX)",
+      "description": "Warcraft II: The Dark Saga as the 1997 PlayStation game, from your own disc's files in /war2/disc. HDMI or I2S sound, PSRAM.",
+      "controls": "Mouse and keyboard: left select, right cancel, Space commands, F10 pause, F12 settings.",
+      "cover": "covers/war2.png",
+      "coverCredit": {
+        "source": "[Warcraft-2-Tides-Of-Darkness-Pc.jpg](https://en.wikipedia.org/wiki/File:Warcraft-2-Tides-Of-Darkness-Pc.jpg)",
+        "author": "Blizzard Entertainment",
+        "licence": "box art, copyright publisher, used for identification",
+        "notes": "PC box (no PSX cover found); also used for war2pc"
+      }
+    },
+    {
+      "id": "war2pc",
+      "title": "Warcraft II (PC)",
+      "description": "Warcraft II: Tides of Darkness, the DOS edition at 640x480, from the PC CD's files in /war2/dos with the PSX disc's music.",
+      "controls": "Mouse and keyboard as in the DOS game. F12: settings.",
+      "cover": "covers/war2pc.png",
+      "coverCredit": {
+        "source": "(same as war2)",
+        "author": "Blizzard Entertainment",
+        "licence": "box art, copyright publisher, used for identification"
+      }
+    }
+  ],
+  "files": [
+    {
+      "match": "frank-war2_{board}_pc_*",
+      "entry": "war2pc",
+      "variant": "PC"
+    },
+    {
+      "match": "*-pc_*",
+      "entry": "war2pc",
+      "variant": "PC"
+    }
+  ]
+}

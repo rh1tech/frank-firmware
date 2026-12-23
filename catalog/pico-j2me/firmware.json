@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "pico-j2me",
+  "name": "J2ME",
+  "category": "console",
+  "authors": [
+    "DnCraptor",
+    "Nano Java"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Java ME phone games and apps (MIDP 2.0, Nokia UI) on a Java VM in C. Runs JAR files from /j2me. Needs PSRAM for most games.",
+      "summary": "Java ME phone games and apps (MIDP 2.0, Nokia UI) on a Java VM in C. Runs JAR files from /j2me. Needs PSRAM for most games."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "j2me",
+      "title": "J2ME",
+      "description": "Java ME phone games and apps (MIDP 2.0, Nokia UI) on a Java VM in C. Runs JAR files from /j2me. Needs PSRAM for most games.",
+      "controls": "PS/2 or USB keyboard, NES/SNES pad. In the list, Left/Right: phone screen size.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Nokia_6600_transparent.png](https://commons.wikimedia.org/wiki/File:Nokia_6600_transparent.png)",
+        "author": "Drummyfish",
+        "licence": "CC0",
+        "notes": "mkcover cutout (PNG alpha); Nokia 6600 (MIDP 2.0 Java phone)"
+      }
+    }
+  ],
+  "files": [
+    {
+      "match": "*-HDMI-I2S-378MHz-*",
+      "prefer": true
+    }
+  ]
+}

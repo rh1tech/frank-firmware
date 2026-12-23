@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-blood",
+  "name": "frank-blood",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "NBlood"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Blood (1997) on a single RP2350.",
+      "summary": "Blood, Monolith’s 1997 shooter, on a single RP2350 with 8 MB of PSRAM, on every frank-sdk board with a picture: HDMI, VGA or composite video, sound and music on HDMI or the board’s DAC, a USB keyboard, mouse or gamepad.",
+      "highlights": [
+        "The full game from your own data on the microSD card.",
+        "HDMI, VGA or composite TV, on every board frank-sdk drives.",
+        "Settings menu for display, sound and controls."
+      ]
+    },
+    "ru": {
+      "excerpt": "Blood (1997) на одном RP2350.",
+      "summary": "Blood, шутер Monolith 1997 года, на одном RP2350 с 8 МБ PSRAM, на любой плате frank-sdk с видеовыходом: HDMI, VGA или композитный сигнал, звук и музыка по HDMI или через ЦАП платы, USB-клавиатура, мышь или геймпад.",
+      "highlights": [
+        "Полная игра с ваших данных на карте microSD.",
+        "HDMI, VGA или композитный выход на любой плате frank-sdk.",
+        "Меню настроек изображения, звука и управления."
+      ]
+    },
+    "uk": {
+      "excerpt": "Blood (1997) на одному RP2350.",
+      "summary": "Blood, шутер Monolith 1997 року, на одному RP2350 з 8 МБ PSRAM, на будь-якій платі frank-sdk з відеовиходом: HDMI, VGA або композитний сигнал, звук і музика через HDMI або ЦАП плати, USB-клавіатура, миша чи геймпад.",
+      "highlights": [
+        "Повна гра з ваших даних на картці microSD.",
+        "HDMI, VGA або композитний вихід на будь-якій платі frank-sdk.",
+        "Меню налаштувань зображення, звуку й керування."
+      ]
+    },
+    "be": {
+      "excerpt": "Blood (1997) на адным RP2350.",
+      "summary": "Blood, шутар Monolith 1997 года, на адным RP2350 з 8 МБ PSRAM, на любой плаце frank-sdk з відэавыхадам: HDMI, VGA або кампазітны сігнал, гук і музыка праз HDMI або ЦАП платы, USB-клавіятура, мыш ці геймпад.",
+      "highlights": [
+        "Поўная гульня з вашых даных на картцы microSD.",
+        "HDMI, VGA або кампазітны выхад на любой плаце frank-sdk.",
+        "Меню наладаў выявы, гуку і кіравання."
+      ]
+    },
+    "de": {
+      "excerpt": "Blood (1997) auf einem einzigen RP2350.",
+      "summary": "Blood, Monoliths Shooter von 1997, auf einem RP2350 mit 8 MB PSRAM, auf jeder frank-sdk-Platine mit Bildausgang: HDMI, VGA oder Composite, Ton und Musik über HDMI oder den DAC der Platine, USB-Tastatur, -Maus oder -Gamepad.",
+      "highlights": [
+        "Das ganze Spiel aus Ihren eigenen Daten auf der microSD-Karte.",
+        "HDMI, VGA oder Composite-TV auf jeder Platine, die frank-sdk unterstützt.",
+        "Einstellungsmenü für Bild, Ton und Steuerung."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/bench1.png",
+    "screens/bench2.png",
+    "screens/bench3.png",
+    "screens/screen2.png"
+  ],
+  "entries": [
+    {
+      "id": "blood",
+      "title": "Blood",
+      "description": "Blood, Monolith's 1997 Build-engine shooter, on NBlood with OPL2 FM music. Single player; needs your own Blood 1.21 data in /blood.",
+      "controls": "USB keyboard, mouse or gamepad. Standard Blood keys.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Blood_logo.jpg](https://en.wikipedia.org/wiki/File:Blood_logo.jpg)",
+        "author": "Monolith Productions / GT Interactive",
+        "licence": "box art, copyright Monolith Productions / GT Interactive, used for identification",
+        "notes": "Wikipedia infobox cover (hand print on black), 267x373; padded with black to 2:3 so the BLOOD text is not cropped; image mode"
+      }
+    }
+  ]
+}

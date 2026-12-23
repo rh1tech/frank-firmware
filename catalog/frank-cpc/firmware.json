@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-cpc",
+  "name": "frank-cpc",
+  "category": "console",
+  "authors": [
+    "Mikhail Matveev",
+    "Caprice32"
+  ],
+  "psram": "required",
+  "audio": [
+    "PWM",
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Amstrad CPC 464/664/6128 emulator for FRANK (Caprice32 core).",
+      "summary": "A Caprice32-based Amstrad CPC emulator for RP2350. Supports CPC 464/664/6128, SD-card loading for .DSK/.IPF/.CDT/.CPR media, HDMI/VGA/composite output, and configurable HDMI/I2S/PWM audio paths.",
+      "highlights": [
+        "CPC 464, CPC 664, and CPC 6128 models with switchable RAM profiles.",
+        "Disk, tape, and cartridge loading: .DSK, .IPF, .CDT/.CAS, .CPR.",
+        "HDMI (PIO), VGA via HSTX (M2), and software composite PAL/NTSC video.",
+        "PS/2 keyboard, NES/SNES pads, and optional USB HID/XInput input stack.",
+        "8 MB PSRAM-backed runtime with SD browser and persistent settings."
+      ]
+    },
+    "ru": {
+      "excerpt": "Эмулятор Amstrad CPC 464/664/6128 для FRANK (ядро Caprice32).",
+      "summary": "Эмулятор Amstrad CPC на базе Caprice32 для RP2350. Поддерживает CPC 464/664/6128, загрузку .DSK/.IPF/.CDT/.CPR с SD-карты, вывод HDMI/VGA/композит и настраиваемые аудиовыходы HDMI/I2S/PWM.",
+      "highlights": [
+        "Модели CPC 464, CPC 664 и CPC 6128 с переключаемыми профилями памяти.",
+        "Загрузка дисков, кассет и картриджей: .DSK, .IPF, .CDT/.CAS, .CPR.",
+        "Видеовыход HDMI (PIO), VGA через HSTX (M2) и программный композит PAL/NTSC.",
+        "Поддержка PS/2-клавиатуры, NES/SNES-геймпадов и опционального USB HID/XInput.",
+        "Работа с 8 МБ PSRAM, SD-браузером и сохранением настроек."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen3.jpg",
+    "screens/screen1.jpg",
+    "screens/screen2.jpg",
+    "screens/screen4.jpg"
+  ],
+  "entries": [
+    {
+      "id": "cpc",
+      "title": "Amstrad CPC",
+      "description": "An Amstrad CPC 464, 664 and 6128 on Caprice32 with AY sound. Loads DSK and IPF disks, CDT tapes and CPR cartridges.",
+      "controls": "PS/2 or USB keyboard, NES/SNES/USB pad. F11: loader, F12 or Select+Start: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:CPC464.jpg](https://commons.wikimedia.org/wiki/File:CPC464.jpg)",
+        "author": "MBlairMartin",
+        "licence": "CC BY-SA 4.0",
+        "notes": "Amstrad CPC 464 with GT64 green monitor; BiRefNet cutout (bottom 5% cropped); Commons file: CPC464.jpg"
+      }
+    }
+  ]
+}

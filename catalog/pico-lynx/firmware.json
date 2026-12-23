@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "pico-lynx",
+  "name": "Atari Lynx",
+  "category": "console",
+  "authors": [
+    "xrip",
+    "DnCraptor",
+    "Handy core"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "The Atari Lynx handheld on the Handy core. Loads LNX cartridges from the SD card.",
+      "summary": "The Atari Lynx handheld on the Handy core. Loads LNX cartridges from the SD card."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "lynx",
+      "title": "Atari Lynx",
+      "description": "The Atari Lynx handheld on the Handy core. Loads LNX cartridges from the SD card.",
+      "controls": "PS/2 keyboard or NES pad. Start+Select: menu.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Atari-Lynx-I-Handheld.png](https://commons.wikimedia.org/wiki/File:Atari-Lynx-I-Handheld.png)",
+        "author": "Evan-Amos",
+        "licence": "Public domain",
+        "notes": "mkcover cutout (PNG alpha)"
+      }
+    }
+  ]
+}

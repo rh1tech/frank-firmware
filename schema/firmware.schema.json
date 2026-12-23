@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.frank2350.com/schema/firmware.schema.json",
+  "title": "FRANK firmware manifest (frank/firmware.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "slug", "name", "category", "authors", "text", "entries"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema": { "const": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,48}$", "description": "The name of the firmware's folder in the hub's catalog/." },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "category": { "enum": ["console", "computer", "game", "os"] },
+    "authors": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "type": "string", "minLength": 1, "maxLength": 80 } },
+    "psram": { "enum": ["required", "optional", "none"] },
+    "audio": { "type": "array", "items": { "enum": ["PWM", "I2S", "HDMI"] } },
+    "video": { "type": "array", "items": { "enum": ["HDMI", "VGA", "Composite", "TFT"] }, "description": "Only when the release file names do not tell." },
+    "boards": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z0-9]{2,4}$" }, "description": "Only when the release file names do not tell." },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en"],
+      "properties": {
+        "en": { "$ref": "#/$defs/text" }, "ru": { "$ref": "#/$defs/text" }, "uk": { "$ref": "#/$defs/text" },
+        "be": { "$ref": "#/$defs/text" }, "de": { "$ref": "#/$defs/text" }
+      }
+    },
+    "screenshots": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/picture" }, "description": "The first one is the thumbnail." },
+    "entries": { "type": "array", "minItems": 1, "maxItems": 24, "items": { "$ref": "#/$defs/entry" } },
+    "files": { "type": "array", "maxItems": 64, "items": { "$ref": "#/$defs/rule" } }
+  },
+  "$defs": {
+    "picture": { "type": "string", "pattern": "^([A-Za-z0-9_-][A-Za-z0-9._-]*/)?[A-Za-z0-9_-][A-Za-z0-9._-]*\\.(png|jpg|jpeg)$", "maxLength": 120 },
+    "text": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["excerpt", "summary"],
+      "properties": {
+        "excerpt": { "type": "string", "minLength": 1, "maxLength": 300, "description": "One line, for the list." },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 3000 },
+        "history": { "type": "string", "maxLength": 5000 },
+        "highlights": { "type": "array", "maxItems": 20, "items": { "type": "string", "maxLength": 500 } }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "description"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "maxLength": 59, "description": "The file name on the launcher's SD card. Unique in the hub." },
+        "title": { "type": "string", "minLength": 1, "maxLength": 63 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 1023, "description": "The launcher shows about 130 characters." },
+        "controls": { "type": "string", "maxLength": 255, "description": "The launcher shows about 90 characters." },
+        "cover": { "$ref": "#/$defs/picture" },
+        "coverCredit": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "source": { "type": "string", "maxLength": 1000 },
+            "author": { "type": "string", "maxLength": 300 },
+            "licence": { "type": "string", "maxLength": 300 },
+            "notes": { "type": "string", "maxLength": 1000 }
+          }
+        },
+        "launcher": {
+          "description": "false: the firmware writes the launcher's flash (0x10FBF000 and up) or cannot run from it. since: the first version that does not.",
+          "anyOf": [
+            { "type": "boolean" },
+            { "type": "object", "additionalProperties": false, "required": ["since"], "properties": { "since": { "type": "string", "pattern": "^\\d+(\\.\\d+)*$" } } }
+          ]
+        }
+      }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["match"],
+      "properties": {
+        "match": { "type": "string", "minLength": 1, "maxLength": 120, "description": "* is any text; {board} {version} {video} {clock} {variant} name a part. Every rule that matches applies, in order." },
+        "skip": { "type": "boolean" },
+        "entry": { "type": "string" },
+        "boards": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[A-Z0-9]{2,4}$" }, "description": "Several for one image that runs on all of them." },
+        "role": { "enum": ["master", "slave"] },
+        "video": { "type": "string", "maxLength": 40 },
+        "audio": { "type": "string", "maxLength": 20 },
+        "clock": { "type": "integer" },
+        "variant": { "type": "string", "maxLength": 60 },
+        "prefer": { "type": "boolean", "description": "Take this file by default." },
+        "launcher": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "pico-speccy",
+  "name": "pico-speccy",
+  "category": "computer",
+  "authors": [
+    "drewpo28",
+    "DnCraptor"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "An extended ZX Spectrum on ESPectrum: 48K to +3, Pentagon, Profi and more, with AY, TurboSound, MIDI and Betadisk.",
+      "summary": "An extended ZX Spectrum on ESPectrum: 48K to +3, Pentagon, Profi and more, with AY, TurboSound, MIDI and Betadisk."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "speccy",
+      "title": "pico-speccy",
+      "description": "An extended ZX Spectrum on ESPectrum: 48K to +3, Pentagon, Profi and more, with AY, TurboSound, MIDI and Betadisk.",
+      "controls": "PS/2 or USB keyboard and mouse, NES/USB pad as Kempston. F1: menu, F2-F12: shortcuts.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:ZXSpectrum48k.jpg](https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg)",
+        "author": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "notes": "ZX Spectrum 48K rubber-key; BiRefNet cutout; Commons file: ZXSpectrum48k.jpg"
+      }
+    }
+  ],
+  "files": [
+    {
+      "match": "UVp2-*",
+      "boards": [
+        "M1",
+        "M2",
+        "Z0",
+        "OP",
+        "DV",
+        "OL"
+      ],
+      "variant": ""
+    },
+    {
+      "match": "UVp2w-*",
+      "boards": [
+        "M1",
+        "M2",
+        "OP",
+        "DV"
+      ],
+      "variant": "Pico W module"
+    },
+    {
+      "match": "*-16MB-*",
+      "launcher": false
+    }
+  ]
+}

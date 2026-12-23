@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "pico-bk",
+  "name": "BK-0010/0011M",
+  "category": "computer",
+  "authors": [
+    "DnCraptor",
+    "konst-st and others"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "The Soviet BK-0010, BK-0010-01 and BK-0011M, PDP-11 home computers. AY and Covox sound, disk images and save states.",
+      "summary": "The Soviet BK-0010, BK-0010-01 and BK-0011M, PDP-11 home computers. AY and Covox sound, disk images and save states."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "bk",
+      "title": "BK-0010/0011M",
+      "description": "The Soviet BK-0010, BK-0010-01 and BK-0011M, PDP-11 home computers. AY and Covox sound, disk images and save states.",
+      "controls": "PS/2 or USB keyboard, NES gamepad. Ctrl+F1-F8: save, Alt+F1-F8: load.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Bk0010-01-sideview.jpg](https://commons.wikimedia.org/wiki/File:Bk0010-01-sideview.jpg)",
+        "author": "Viacheslav Slavinsky",
+        "licence": "CC BY-SA 3.0",
+        "notes": "Elektronika BK-0010-01; BiRefNet cutout; Commons file: Bk0010-01-sideview.jpg"
+      }
+    }
+  ]
+}

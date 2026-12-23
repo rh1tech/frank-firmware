@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-kickstart",
+  "name": "frank-kickstart",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "optional",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "UF2 launcher / bootloader with an SD card browser.",
+      "summary": "A graphical launcher that reflashes FRANK with any UF2 firmware from the SD card without holding BOOTSEL or attaching a host computer. Reboot is handed off via a watchdog scratch register and a vector-table swap.",
+      "history": "The Pico's stock workflow asks you to hold a BOOTSEL button while plugging in USB and drag a UF2 file across to a USB mass-storage device. That is fine on the bench, awkward on a finished product. frank-kickstart borrows the spirit of the Amiga's Kickstart ROM — a tiny on-device bootstrap that hands control to whatever you actually want to run — and turns FRANK into something closer to a console: pick a UF2 from the SD card on screen, reboot into it, repeat.",
+      "highlights": [
+        "Reflashes any UF2 from the SD card without BOOTSEL.",
+        "On-screen browser with thumbnails and metadata.",
+        "HDMI output via libdvi/PicoDVI (800×600 with 400×300 doubled internal mode).",
+        "PS/2 keyboard, USB HID keyboard / gamepad, NES/SNES gamepad.",
+        "Up to 128 firmware entries with PSRAM, 16 without."
+      ]
+    },
+    "ru": {
+      "excerpt": "Загрузчик / лаунчер UF2 с обозревателем SD-карты.",
+      "summary": "Графический лаунчер, перепрошивающий FRANK любой прошивкой в формате UF2 непосредственно с SD-карты — без удержания BOOTSEL и без подключения к компьютеру. Перезагрузка управляется через scratch-регистр watchdog и подмену таблицы векторов.",
+      "history": "Стандартный рабочий процесс Pico — зажать BOOTSEL, вставить USB, перетащить UF2-файл на появившийся USB-диск. На столе это нормально, на готовом устройстве — неудобно. frank-kickstart заимствует идею у Kickstart ROM от Amiga — маленький bootstrap внутри устройства, который передаёт управление тому, что реально нужно запустить, — и превращает FRANK во что-то похожее на консоль: выбираете UF2 на SD прямо на экране, перезагружаетесь в неё и повторяете.",
+      "highlights": [
+        "Перепрошивка любой UF2 с SD-карты без BOOTSEL.",
+        "Экранный браузер с миниатюрами и метаданными.",
+        "Вывод изображения по HDMI на основе libdvi/PicoDVI (800×600 с внутренним удвоенным режимом 400×300).",
+        "Поддержка PS/2-клавиатуры, USB HID-клавиатуры и геймпадов, NES- и SNES-геймпадов.",
+        "До 128 записей прошивок при наличии PSRAM, 16 — без него."
+      ]
+    },
+    "uk": {
+      "excerpt": "Завантажувач / лаунчер UF2 з оглядачем SD-карти.",
+      "summary": "Графічний лаунчер, що перепрошиває FRANK будь-якою прошивкою у форматі UF2 безпосередньо з SD-карти — без утримання BOOTSEL та без підключення до комп’ютера. Перезавантаження керується через scratch-регістр watchdog і підміну таблиці векторів.",
+      "history": "Стандартний робочий процес Pico — затиснути BOOTSEL, увімкнути USB, перетягти UF2-файл на USB-диск, що з’явився. На столі це нормально, на готовому пристрої — незручно. frank-kickstart запозичує ідею з Kickstart ROM від Amiga — маленький bootstrap усередині пристрою, що передає керування тому, що справді потрібно запустити, — і перетворює FRANK на щось схоже на консоль: вибираєте UF2 на SD прямо на екрані, перезавантажуєтеся в нього і повторюєте.",
+      "highlights": [
+        "Перепрошивка будь-якого UF2 з SD-карти без BOOTSEL.",
+        "Екранний браузер з мініатюрами і метаданими.",
+        "Виведення зображення по HDMI на основі libdvi/PicoDVI (800×600 з внутрішнім подвоєним режимом 400×300).",
+        "Підтримка PS/2-клавіатури, USB HID-клавіатури та геймпадів, NES- і SNES-геймпадів.",
+        "До 128 записів прошивок за наявності PSRAM, 16 — без нього."
+      ]
+    },
+    "be": {
+      "excerpt": "Загрузчык / лаўнчар UF2 з аглядальнікам SD-карты.",
+      "summary": "Графічны лаўнчар, які перапрошывае FRANK любой прашыўкай у фармаце UF2 непасрэдна з SD-карты — без утрымання BOOTSEL і без падключэння да кампутара. Перазагрузка кіруецца праз scratch-рэгістр watchdog і падмену табліцы вектараў.",
+      "history": "Стандартны рабочы працэс Pico — заціснуць BOOTSEL, уставіць USB, перацягнуць UF2-файл на USB-дыск, які з’явіўся. На стале гэта нармальна, на гатовай прыладзе — нязручна. frank-kickstart запазычвае ідэю з Kickstart ROM ад Amiga — маленькі bootstrap унутры прылады, які перадае кіраванне таму, што сапраўды трэба запусціць, — і ператварае FRANK у нешта падобнае на кансоль: выбіраеце UF2 на SD прама на экране, перазагружаецеся ў яе і паўтараеце.",
+      "highlights": [
+        "Перапрашыўка любога UF2 з SD-карты без BOOTSEL.",
+        "Экранны браўзер з мініяцюрамі і метададзенымі.",
+        "Вывад выявы па HDMI на аснове libdvi/PicoDVI (800×600 з унутраным падвоеным рэжымам 400×300).",
+        "Падтрымка PS/2-клавіятуры, USB HID-клавіятуры і геймпадаў, NES- і SNES-геймпадаў.",
+        "Да 128 запісаў прашывак пры наяўнасці PSRAM, 16 — без яе."
+      ]
+    },
+    "de": {
+      "excerpt": "UF2-Launcher / -Bootloader mit SD-Karten-Browser.",
+      "summary": "Ein grafischer Launcher, der FRANK mit beliebiger UF2-Firmware direkt von der SD-Karte neu flasht — ohne BOOTSEL gedrückt zu halten oder einen Host-Rechner anzuschließen. Der Neustart wird über ein Watchdog-Scratch-Register und einen Vektor-Tabellen-Tausch übergeben.",
+      "history": "Der Standard-Workflow des Pico verlangt, BOOTSEL zu drücken, während USB angeschlossen wird, und eine UF2-Datei auf ein USB-Massenspeichergerät zu ziehen. Auf der Werkbank ist das in Ordnung, in einem fertigen Produkt umständlich. frank-kickstart greift den Geist des Amiga-Kickstart-ROMs auf — ein kleines On-Device-Bootstrap, das die Kontrolle an das übergibt, was tatsächlich laufen soll — und macht aus FRANK etwas, das eher einer Konsole ähnelt: UF2 von der SD-Karte am Bildschirm auswählen, hineinbooten, wiederholen.",
+      "highlights": [
+        "Flasht jede UF2 von der SD-Karte ohne BOOTSEL.",
+        "On-Screen-Browser mit Vorschaubildern und Metadaten.",
+        "HDMI-Ausgabe via libdvi/PicoDVI (800×600 mit intern verdoppeltem 400×300-Modus).",
+        "PS/2-Tastatur, USB-HID-Tastatur / -Gamepad, NES-/SNES-Gamepads.",
+        "Bis zu 128 Firmware-Einträge mit PSRAM, 16 ohne."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen2.png",
+    "screens/screen3.png"
+  ],
+  "entries": [
+    {
+      "id": "kickstart",
+      "title": "frank-kickstart",
+      "description": "UF2 launcher / bootloader with an SD card browser.",
+      "launcher": false
+    }
+  ]
+}

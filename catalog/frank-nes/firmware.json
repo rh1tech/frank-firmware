@@ -1,0 +1,98 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-nes",
+  "name": "frank-nes",
+  "category": "console",
+  "authors": [
+    "Mikhail Matveev",
+    "QuickNES"
+  ],
+  "psram": "required",
+  "audio": [
+    "PWM",
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "NES, Famicom, Dendy on FRANK — QuickNES port for RP2350.",
+      "summary": "A QuickNES port for the RP2350. Plays NES / Famicom / Dendy ROMs from an SD card with HDMI, VGA, or composite TV output, and audio over I2S, PWM, or HDMI data-island channels.",
+      "history": "The Nintendo Entertainment System launched in Japan in 1983 as the Famicom and reached the West two years later. It defined the third console generation, sold roughly 62 million units worldwide, and built the foundation for franchises like Super Mario Bros., The Legend of Zelda and Metroid. In the post-Soviet space the same hardware lived on as the Dendy clone — the first console many households ever owned. The frank-nes firmware brings all three lineages — NES, Famicom and Dendy — to a single Pico-class board.",
+      "highlights": [
+        "QuickNES core ported to the RP2350.",
+        "PSRAM-backed PPU with broad mapper coverage and VRC6/VRC7/FME-7/Namco 163 expansion audio.",
+        "HDMI (PIO and HSTX), VGA, and composite TV video outputs.",
+        "NES and SNES gamepads direct, USB HID gamepad and PS/2 keyboard.",
+        "Six-slot save states with thumbnails, runtime palette tweaks, CRT scanlines."
+      ]
+    },
+    "ru": {
+      "excerpt": "NES, Famicom, Dendy на FRANK — порт QuickNES для RP2350.",
+      "summary": "Порт QuickNES для RP2350. Поддерживает запуск ROM-образов NES, Famicom и Dendy с SD-карты. Реализован вывод изображения по HDMI, VGA или композитному ТВ; вывод звука — I2S, PWM или каналы данных HDMI.",
+      "history": "Nintendo Entertainment System была выпущена в Японии в 1983 году под названием Famicom; в страны Запада платформа пришла два года спустя. Она определила третье поколение игровых консолей, общий тираж составил около 62 миллионов экземпляров, а её библиотека сформировала такие франшизы, как Super Mario Bros., The Legend of Zelda и Metroid. На постсоветском пространстве аналогичная аппаратура распространялась под маркой Dendy и для многих семей стала первой домашней игровой консолью. Прошивка frank-nes объединяет поддержку всех трёх вариантов — NES, Famicom и Dendy — в одной сборке для платы класса Pico.",
+      "highlights": [
+        "Ядро QuickNES, портированное на RP2350.",
+        "PPU с использованием PSRAM; поддержка большого набора мапперов и расширительной звуковой части (VRC6, VRC7, FME-7, Namco 163).",
+        "Вывод изображения по HDMI (PIO и HSTX), VGA и композитному ТВ.",
+        "Поддержка NES- и SNES-геймпадов напрямую, USB-геймпадов и PS/2-клавиатуры.",
+        "Шесть слотов сохранений с миниатюрами, настройка палитры и режим CRT-скан-линий."
+      ]
+    },
+    "uk": {
+      "excerpt": "NES, Famicom, Dendy на FRANK — порт QuickNES для RP2350.",
+      "summary": "Порт QuickNES для RP2350. Підтримує запуск ROM-образів NES, Famicom та Dendy з SD-карти. Реалізовано виведення зображення HDMI, VGA або композитним ТВ; виведення звуку — I2S, PWM або каналами даних HDMI.",
+      "history": "Nintendo Entertainment System була випущена в Японії 1983 року під назвою Famicom; у країни Заходу платформа прийшла двома роками пізніше. Вона визначила третє покоління ігрових консолей, загальний наклад склав близько 62 мільйонів екземплярів, а її бібліотека сформувала такі франшизи, як Super Mario Bros., The Legend of Zelda та Metroid. На пострадянському просторі аналогічна апаратура поширювалася під маркою Dendy і для багатьох родин стала першою домашньою ігровою консоллю. Прошивка frank-nes об’єднує підтримку всіх трьох варіантів — NES, Famicom та Dendy — в одній збірці для плати класу Pico.",
+      "highlights": [
+        "Ядро QuickNES, портоване на RP2350.",
+        "PPU з використанням PSRAM; підтримка великого набору мапперів та розширювальної звукової частини (VRC6, VRC7, FME-7, Namco 163).",
+        "Виведення зображення HDMI (PIO та HSTX), VGA та композитним ТВ.",
+        "Підтримка NES- та SNES-геймпадів напряму, USB-геймпадів і PS/2-клавіатури.",
+        "Шість слотів збережень з мініатюрами, налаштування палітри та режим CRT-скан-ліній."
+      ]
+    },
+    "be": {
+      "excerpt": "NES, Famicom, Dendy на FRANK — порт QuickNES для RP2350.",
+      "summary": "Порт QuickNES для RP2350. Падтрымлівае запуск ROM-вобразаў NES, Famicom і Dendy з SD-карты. Рэалізаваны вывад выявы па HDMI, VGA або кампазітным ТБ; вывад гуку — I2S, PWM або каналы дадзеных HDMI.",
+      "history": "Nintendo Entertainment System была выпушчана ў Японіі ў 1983 годзе пад назвай Famicom; у краіны Захаду платформа прыйшла двума гадамі пазней. Яна вызначыла трэцяе пакаленне ігравых кансоляў, агульны наклад склаў каля 62 мільёнаў экзэмпляраў, а яе бібліятэка сфармавала такія франшызы, як Super Mario Bros., The Legend of Zelda і Metroid. На постсавецкай прасторы аналагічная апаратура распаўсюджвалася пад маркай Dendy і для многіх сем’яў стала першай хатняй ігравой кансоллю. Прашыўка frank-nes аб’ядноўвае падтрымку ўсіх трох варыянтаў — NES, Famicom і Dendy — у адной зборцы для платы класа Pico.",
+      "highlights": [
+        "Ядро QuickNES, портаванае на RP2350.",
+        "PPU з выкарыстаннем PSRAM; падтрымка вялікага набору мапераў і пашыральнай гукавой часткі (VRC6, VRC7, FME-7, Namco 163).",
+        "Вывад выявы па HDMI (PIO і HSTX), VGA і кампазітным ТБ.",
+        "Падтрымка NES- і SNES-геймпадаў напрамую, USB-геймпадаў і PS/2-клавіятуры.",
+        "Шэсць слотаў захаванняў з мініяцюрамі, налада палітры і рэжым CRT-скан-ліній."
+      ]
+    },
+    "de": {
+      "excerpt": "NES, Famicom, Dendy auf FRANK — QuickNES-Port für RP2350.",
+      "summary": "Ein QuickNES-Port für den RP2350. Spielt NES-, Famicom- und Dendy-ROMs von der SD-Karte ab und liefert Bild über HDMI, VGA oder Composite-TV sowie Audio über I2S, PWM oder die HDMI-Data-Island-Kanäle.",
+      "history": "Das Nintendo Entertainment System erschien 1983 in Japan unter dem Namen Famicom und kam zwei Jahre später in den Westen. Es prägte die dritte Konsolengeneration, verkaufte sich weltweit rund 62 Millionen Mal und legte das Fundament für Reihen wie Super Mario Bros., The Legend of Zelda und Metroid. Im postsowjetischen Raum lebte dieselbe Hardware als Dendy-Klon weiter — für viele Haushalte die erste eigene Konsole. Die frank-nes-Firmware bringt alle drei Linien — NES, Famicom und Dendy — auf eine einzige Platine der Pico-Klasse.",
+      "highlights": [
+        "QuickNES-Kern auf den RP2350 portiert.",
+        "PPU mit PSRAM; breite Mapper-Abdeckung und Erweiterungs-Audio (VRC6, VRC7, FME-7, Namco 163).",
+        "Bildausgabe über HDMI (PIO und HSTX), VGA und Composite-TV.",
+        "NES- und SNES-Gamepads direkt, USB-HID-Gamepads und PS/2-Tastatur.",
+        "Sechs Speicherstand-Slots mit Vorschaubildern, Paletten-Anpassung zur Laufzeit, CRT-Scanlines."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen2.png",
+    "screens/screen1.png",
+    "screens/screen3.png"
+  ],
+  "entries": [
+    {
+      "id": "nes",
+      "title": "NES",
+      "description": "A NES / Famicom / Dendy on QuickNES, with expansion audio and save states. A ROM browser with cover art on the SD card.",
+      "controls": "NES/SNES/USB pad or keyboard (arrows, Z, X, Enter, Space). Select+Start or F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:NES-Console-Set.png](https://commons.wikimedia.org/wiki/File:NES-Console-Set.png)",
+        "author": "Evan-Amos",
+        "licence": "Public domain",
+        "notes": "mkcover cutout (PNG alpha); cable removed and controller moved in front/below the console (stack.py) to fit the portrait card"
+      }
+    }
+  ]
+}

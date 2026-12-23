@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-diablo",
+  "name": "frank-diablo",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "DevilutionX"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Diablo (DevilutionX) on a single RP2350.",
+      "summary": "Diablo for the RP2350: DevilutionX 1.5.5 at 640×480 on HDMI (HSTX, or PIO on the boards whose HDMI pins HSTX cannot reach), with sound over HDMI or the board’s I2S DAC, a USB keyboard and mouse, and your own game data on the SD card.",
+      "highlights": [
+        "DevilutionX 1.5.5 at 640×480.",
+        "HDMI over HSTX or PIO, sound over HDMI or I2S.",
+        "USB keyboard and mouse."
+      ]
+    },
+    "ru": {
+      "excerpt": "Diablo (DevilutionX) на одном RP2350.",
+      "summary": "Diablo для RP2350: DevilutionX 1.5.5 в 640×480 по HDMI (HSTX или PIO на платах, где выводы HDMI недоступны HSTX), звук по HDMI или через I2S ЦАП платы, USB-клавиатура и мышь, ваши данные игры на SD-карте.",
+      "highlights": [
+        "DevilutionX 1.5.5 в разрешении 640×480.",
+        "HDMI через HSTX или PIO, звук по HDMI или I2S.",
+        "USB-клавиатура и мышь."
+      ]
+    },
+    "uk": {
+      "excerpt": "Diablo (DevilutionX) на одному RP2350.",
+      "summary": "Diablo для RP2350: DevilutionX 1.5.5 у 640×480 через HDMI (HSTX або PIO на платах, де виводи HDMI недосяжні для HSTX), звук через HDMI або I2S ЦАП плати, USB-клавіатура і миша, ваші дані гри на SD-картці.",
+      "highlights": [
+        "DevilutionX 1.5.5 у роздільності 640×480.",
+        "HDMI через HSTX або PIO, звук через HDMI або I2S.",
+        "USB-клавіатура і миша."
+      ]
+    },
+    "be": {
+      "excerpt": "Diablo (DevilutionX) на адным RP2350.",
+      "summary": "Diablo для RP2350: DevilutionX 1.5.5 у 640×480 праз HDMI (HSTX або PIO на платах, дзе вывады HDMI недасяжныя для HSTX), гук праз HDMI або I2S ЦАП платы, USB-клавіятура і мыш, вашы даныя гульні на SD-картцы.",
+      "highlights": [
+        "DevilutionX 1.5.5 у раздзяляльнасці 640×480.",
+        "HDMI праз HSTX або PIO, гук праз HDMI або I2S.",
+        "USB-клавіятура і мыш."
+      ]
+    },
+    "de": {
+      "excerpt": "Diablo (DevilutionX) auf einem einzigen RP2350.",
+      "summary": "Diablo für den RP2350: DevilutionX 1.5.5 in 640×480 über HDMI (HSTX, oder PIO auf Platinen, deren HDMI-Pins HSTX nicht erreicht), Ton über HDMI oder den I2S-DAC der Platine, USB-Tastatur und -Maus, Ihre eigenen Spieldaten auf der SD-Karte.",
+      "highlights": [
+        "DevilutionX 1.5.5 in 640×480.",
+        "HDMI über HSTX oder PIO, Ton über HDMI oder I2S.",
+        "USB-Tastatur und -Maus."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png",
+    "screens/screen4.png"
+  ],
+  "entries": [
+    {
+      "id": "diablo",
+      "title": "Diablo",
+      "description": "Blizzard's 1996 action RPG on DevilutionX 1.5.5 at 640x480, HDMI sound, 504 MHz. Needs DIABDAT.MPQ or spawn.mpq in /diablo.",
+      "controls": "USB mouse and keyboard as on the PC: click to walk and attack, Esc: menu.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[Diablo_Coverart.png](https://en.wikipedia.org/wiki/File:Diablo_Coverart.png)",
+        "author": "Blizzard Entertainment",
+        "licence": "box art, copyright publisher, used for identification"
+      }
+    }
+  ]
+}

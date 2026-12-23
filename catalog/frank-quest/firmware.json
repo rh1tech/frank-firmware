@@ -1,0 +1,103 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-quest",
+  "name": "frank-quest",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "ScummVM team"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "ScummVM (Cabal) port — King’s Quest, Monkey Island, Day of the Tentacle, Full Throttle and more.",
+      "summary": "A ScummVM port (Cabal branch) for FRANK. Plays adventure classics across AGI, SCI, SCUMM v1–v8, GOB and KYRA engines. Runs its entire heap out of PSRAM via a custom dlmalloc.",
+      "history": "Point-and-click adventures defined PC gaming through the late 1980s and 1990s: Sierra On-Line's AGI and SCI engines powered King's Quest, Space Quest, Police Quest and Leisure Suit Larry; LucasArts' SCUMM ran Maniac Mansion, Monkey Island, Day of the Tentacle and Full Throttle; Coktel Vision shipped Gobliiins on GOB; Westwood put Kyrandia on its KYRA engine. ScummVM, founded in 2001, reverse-engineered all of those interpreters into a single open-source runtime. frank-quest is that runtime, on a microcontroller.",
+      "highlights": [
+        "AGI, SCI, SCUMM v1–v8, GOB, KYRA engines compiled in.",
+        "Custom dlmalloc redirects newlib heap to PSRAM (8 MB).",
+        "HDMI output (320×200 game surface, 320×240 scanout).",
+        "I2S audio output.",
+        "PS/2 keyboard and mouse, USB HID keyboard and mouse.",
+        "Original game data required (bring your own files on the SD card)."
+      ]
+    },
+    "ru": {
+      "excerpt": "Порт ScummVM (Cabal) — King’s Quest, Monkey Island, Day of the Tentacle, Full Throttle и другие.",
+      "summary": "Порт ScummVM (ветка Cabal) для FRANK. Поддерживается запуск классических квестов на движках AGI, SCI, SCUMM v1–v8, GOB и KYRA. Куча программы целиком размещена в PSRAM через собственную реализацию dlmalloc.",
+      "history": "Point-and-click-квесты определили облик PC-гейминга в конце 1980-х и в 1990-х годах. Движки AGI и SCI компании Sierra On-Line использовались в сериях King's Quest, Space Quest, Police Quest и Leisure Suit Larry; SCUMM от LucasArts — в Maniac Mansion, Monkey Island, Day of the Tentacle и Full Throttle; GOB от Coktel Vision — в Gobliiins; KYRA от Westwood — в Kyrandia. Проект ScummVM, начатый в 2001 году, реализовал открытую среду исполнения всех этих интерпретаторов в едином виде. Прошивка frank-quest переносит этот рантайм на микроконтроллер.",
+      "highlights": [
+        "Включены движки AGI, SCI, SCUMM v1–v8, GOB и KYRA.",
+        "Собственная реализация dlmalloc перенаправляет кучу newlib в PSRAM (8 МБ).",
+        "Вывод HDMI (игровая поверхность 320×200, развёртка 320×240).",
+        "Вывод звука по I2S.",
+        "Поддержка PS/2- и USB HID-клавиатур и мышей.",
+        "Требуются оригинальные файлы игр на SD-карте."
+      ]
+    },
+    "uk": {
+      "excerpt": "Порт ScummVM (Cabal) — King’s Quest, Monkey Island, Day of the Tentacle, Full Throttle та інші.",
+      "summary": "Порт ScummVM (гілка Cabal) для FRANK. Підтримується запуск класичних квестів на рушіях AGI, SCI, SCUMM v1–v8, GOB та KYRA. Купа програми повністю розміщена в PSRAM через власну реалізацію dlmalloc.",
+      "history": "Point-and-click-квести визначили обличчя PC-гейминга наприкінці 1980-х та в 1990-х роках. Рушії AGI та SCI компанії Sierra On-Line використовувалися в серіях King's Quest, Space Quest, Police Quest та Leisure Suit Larry; SCUMM від LucasArts — у Maniac Mansion, Monkey Island, Day of the Tentacle та Full Throttle; GOB від Coktel Vision — у Gobliiins; KYRA від Westwood — у Kyrandia. Проєкт ScummVM, започаткований 2001 року, реалізував відкрите середовище виконання всіх цих інтерпретаторів в єдиному вигляді. Прошивка frank-quest переносить цей рантайм на мікроконтролер.",
+      "highlights": [
+        "Увімкнено рушії AGI, SCI, SCUMM v1–v8, GOB та KYRA.",
+        "Власна реалізація dlmalloc перенаправляє купу newlib у PSRAM (8 МБ).",
+        "Виведення HDMI (ігрова поверхня 320×200, розгортка 320×240).",
+        "Виведення звуку по I2S.",
+        "Підтримка PS/2- та USB HID-клавіатур і мишей.",
+        "Потрібні оригінальні файли ігор на SD-карті."
+      ]
+    },
+    "be": {
+      "excerpt": "Порт ScummVM (Cabal) — King’s Quest, Monkey Island, Day of the Tentacle, Full Throttle і іншыя.",
+      "summary": "Порт ScummVM (галіна Cabal) для FRANK. Падтрымліваецца запуск класічных квэстаў на рухавіках AGI, SCI, SCUMM v1–v8, GOB і KYRA. Куча праграмы цалкам размешчана ў PSRAM праз уласную рэалізацыю dlmalloc.",
+      "history": "Point-and-click-квэсты вызначылі аблічча PC-гейминга ў канцы 1980-х і ў 1990-х гадах. Рухавікі AGI і SCI кампаніі Sierra On-Line выкарыстоўваліся ў серыях King's Quest, Space Quest, Police Quest і Leisure Suit Larry; SCUMM ад LucasArts — у Maniac Mansion, Monkey Island, Day of the Tentacle і Full Throttle; GOB ад Coktel Vision — у Gobliiins; KYRA ад Westwood — у Kyrandia. Праект ScummVM, пачаты ў 2001 годзе, рэалізаваў адкрытае асяроддзе выканання ўсіх гэтых інтэрпрэтатараў у адзіным выглядзе. Прашыўка frank-quest пераносіць гэты рантайм на мікракантролер.",
+      "highlights": [
+        "Уключаны рухавікі AGI, SCI, SCUMM v1–v8, GOB і KYRA.",
+        "Уласная рэалізацыя dlmalloc перанакіроўвае кучу newlib у PSRAM (8 МБ).",
+        "Вывад HDMI (ігравая паверхня 320×200, разгортка 320×240).",
+        "Вывад гуку па I2S.",
+        "Падтрымка PS/2- і USB HID-клавіятур і мышэй.",
+        "Патрабуюцца арыгінальныя файлы гульняў на SD-карце."
+      ]
+    },
+    "de": {
+      "excerpt": "ScummVM-Port (Cabal) — King’s Quest, Monkey Island, Day of the Tentacle, Full Throttle und mehr.",
+      "summary": "Ein ScummVM-Port (Cabal-Branch) für FRANK. Spielt Adventure-Klassiker über die Engines AGI, SCI, SCUMM v1–v8, GOB und KYRA und legt seinen gesamten Heap über ein eigenes dlmalloc ins PSRAM.",
+      "history": "Point-and-Click-Adventures prägten das PC-Gaming der späten 1980er und der 1990er: Sierra On-Lines AGI- und SCI-Engines trieben King’s Quest, Space Quest, Police Quest und Leisure Suit Larry an; LucasArts’ SCUMM lief unter Maniac Mansion, Monkey Island, Day of the Tentacle und Full Throttle; Coktel Vision veröffentlichte Gobliiins auf GOB; Westwood setzte Kyrandia auf seine KYRA-Engine. Das 2001 gegründete ScummVM-Projekt bündelte all diese Interpreter durch Reverse Engineering in einer einzigen quelloffenen Laufzeitumgebung. frank-quest ist genau diese Laufzeit, auf einem Mikrocontroller.",
+      "highlights": [
+        "AGI, SCI, SCUMM v1–v8, GOB und KYRA als Engines einkompiliert.",
+        "Eigenes dlmalloc leitet den newlib-Heap auf PSRAM (8 MB) um.",
+        "HDMI-Ausgabe (Spielfläche 320×200, Scanout 320×240).",
+        "I2S-Audio.",
+        "PS/2-Tastatur und -Maus, USB-HID-Tastatur und -Maus.",
+        "Originale Spieldaten erforderlich (eigene Dateien auf der SD-Karte mitbringen)."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png",
+    "screens/screen4.png"
+  ],
+  "entries": [
+    {
+      "id": "quest",
+      "title": "FRANK Quest",
+      "description": "Adventure games on Cabal, a ScummVM fork: SCUMM, Sierra AGI and SCI, Gobliiins and Kyrandia. Bring your own game files.",
+      "controls": "PS/2 or USB keyboard and mouse. Esc: skip a scene, Space: pause, Ctrl+Alt+Del: game list.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Scummvm_icon.svg](https://commons.wikimedia.org/wiki/File:ScummVM_%22Modern_Remastered%22_Logo.svg ; https://commons.wikimedia.org/wiki/File:Scummvm_icon.svg)",
+        "author": "The ScummVM Team (logo); Matan Bareket 'mataniko' for the ScummVM project (icon)",
+        "licence": "GPL (logo); CC BY-SA 3.0 (icon)",
+        "notes": "Both SVGs rendered with rsvg-convert, icon stacked above the wordmark on transparency; cutout mode (alpha)"
+      }
+    }
+  ]
+}

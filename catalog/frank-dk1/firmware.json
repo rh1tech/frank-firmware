@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-dk1",
+  "name": "frank-dk1",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "KeeperFX"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Dungeon Keeper (KeeperFX) on a single RP2350.",
+      "summary": "Dungeon Keeper, Bullfrog’s 1997 classic, for the FRANK RP2350 boards: KeeperFX 1.4.0, the open-source remake of the game’s code, on a single RP2350 with 8 MB of PSRAM. The menus at 640×480, the game at 320×200, on HDMI, with sound over HDMI or the board’s DAC.",
+      "highlights": [
+        "KeeperFX 1.4.0 with your own game data.",
+        "Menus at 640×480, the game at 320×200 on HDMI.",
+        "USB keyboard and mouse."
+      ]
+    },
+    "ru": {
+      "excerpt": "Dungeon Keeper (KeeperFX) на одном RP2350.",
+      "summary": "Dungeon Keeper, классика Bullfrog 1997 года, для плат FRANK на RP2350: KeeperFX 1.4.0, открытая переработка кода игры, на одном RP2350 с 8 МБ PSRAM. Меню в 640×480, игра в 320×200 по HDMI, звук по HDMI или через ЦАП платы.",
+      "highlights": [
+        "KeeperFX 1.4.0 с вашими данными игры.",
+        "Меню в 640×480, игра в 320×200 по HDMI.",
+        "USB-клавиатура и мышь."
+      ]
+    },
+    "uk": {
+      "excerpt": "Dungeon Keeper (KeeperFX) на одному RP2350.",
+      "summary": "Dungeon Keeper, класика Bullfrog 1997 року, для плат FRANK на RP2350: KeeperFX 1.4.0, відкрита переробка коду гри, на одному RP2350 з 8 МБ PSRAM. Меню в 640×480, гра в 320×200 через HDMI, звук через HDMI або ЦАП плати.",
+      "highlights": [
+        "KeeperFX 1.4.0 з вашими даними гри.",
+        "Меню в 640×480, гра в 320×200 через HDMI.",
+        "USB-клавіатура і миша."
+      ]
+    },
+    "be": {
+      "excerpt": "Dungeon Keeper (KeeperFX) на адным RP2350.",
+      "summary": "Dungeon Keeper, класіка Bullfrog 1997 года, для плат FRANK на RP2350: KeeperFX 1.4.0, адкрытая перапрацоўка кода гульні, на адным RP2350 з 8 МБ PSRAM. Меню ў 640×480, гульня ў 320×200 праз HDMI, гук праз HDMI або ЦАП платы.",
+      "highlights": [
+        "KeeperFX 1.4.0 з вашымі данымі гульні.",
+        "Меню ў 640×480, гульня ў 320×200 праз HDMI.",
+        "USB-клавіятура і мыш."
+      ]
+    },
+    "de": {
+      "excerpt": "Dungeon Keeper (KeeperFX) auf einem einzigen RP2350.",
+      "summary": "Dungeon Keeper, Bullfrogs Klassiker von 1997, für die FRANK-RP2350-Platinen: KeeperFX 1.4.0, die quelloffene Neufassung des Spielcodes, auf einem RP2350 mit 8 MB PSRAM. Menüs in 640×480, das Spiel in 320×200 über HDMI, Ton über HDMI oder den DAC der Platine.",
+      "highlights": [
+        "KeeperFX 1.4.0 mit Ihren eigenen Spieldaten.",
+        "Menüs in 640×480, das Spiel in 320×200 über HDMI.",
+        "USB-Tastatur und -Maus."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png"
+  ],
+  "entries": [
+    {
+      "id": "dk1",
+      "title": "Dungeon Keeper",
+      "description": "The 1997 dungeon game on KeeperFX. Needs a KeeperFX installation with your CD's files in /keeper.",
+      "controls": "USB or PS/2 keyboard and mouse. F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "`frank-dk1/screenshots/level.png`",
+        "author": "Mikhail Matveev",
+        "licence": "the picture in it: the game's or system's owners, used for identification",
+        "notes": "the firmware's own screen; screenshot mode"
+      }
+    }
+  ]
+}

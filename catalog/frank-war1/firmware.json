@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-war1",
+  "name": "frank-war1",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "Alejandro Coto"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Warcraft: Orcs & Humans on a single RP2350.",
+      "summary": "Warcraft: Orcs & Humans on one RP2350 with PSRAM, on the war1 engine: HDMI video, sound with OPL2 music over HDMI or I2S, USB keyboard, mouse and gamepads, the game data on a microSD card, and a computer opponent that plays like the original game’s.",
+      "highlights": [
+        "The war1 engine with your own DATA.WAR.",
+        "A computer opponent that makes the original’s decisions.",
+        "OPL2 music over HDMI or I2S."
+      ]
+    },
+    "ru": {
+      "excerpt": "Warcraft: Orcs & Humans на одном RP2350.",
+      "summary": "Warcraft: Orcs & Humans на одном RP2350 с PSRAM, на движке war1: изображение по HDMI, звук с музыкой OPL2 по HDMI или I2S, USB-клавиатура, мышь и геймпады, данные игры на карте microSD и компьютерный противник, играющий как в оригинале.",
+      "highlights": [
+        "Движок war1 с вашим DATA.WAR.",
+        "Компьютерный противник принимает те же решения, что в оригинале.",
+        "Музыка OPL2 по HDMI или I2S."
+      ]
+    },
+    "uk": {
+      "excerpt": "Warcraft: Orcs & Humans на одному RP2350.",
+      "summary": "Warcraft: Orcs & Humans на одному RP2350 з PSRAM, на рушії war1: зображення через HDMI, звук із музикою OPL2 через HDMI або I2S, USB-клавіатура, миша й геймпади, дані гри на картці microSD і комп’ютерний супротивник, що грає як в оригіналі.",
+      "highlights": [
+        "Рушій war1 з вашим DATA.WAR.",
+        "Комп’ютерний супротивник ухвалює ті самі рішення, що в оригіналі.",
+        "Музика OPL2 через HDMI або I2S."
+      ]
+    },
+    "be": {
+      "excerpt": "Warcraft: Orcs & Humans на адным RP2350.",
+      "summary": "Warcraft: Orcs & Humans на адным RP2350 з PSRAM, на рухавіку war1: выява праз HDMI, гук з музыкай OPL2 праз HDMI або I2S, USB-клавіятура, мыш і геймпады, даныя гульні на картцы microSD і камп’ютарны праціўнік, які гуляе як у арыгінале.",
+      "highlights": [
+        "Рухавік war1 з вашым DATA.WAR.",
+        "Камп’ютарны праціўнік прымае тыя самыя рашэнні, што ў арыгінале.",
+        "Музыка OPL2 праз HDMI або I2S."
+      ]
+    },
+    "de": {
+      "excerpt": "Warcraft: Orcs & Humans auf einem einzigen RP2350.",
+      "summary": "Warcraft: Orcs & Humans auf einem RP2350 mit PSRAM, auf der war1-Engine: Bild über HDMI, Ton mit OPL2-Musik über HDMI oder I2S, USB-Tastatur, -Maus und -Gamepads, Spieldaten auf einer microSD-Karte und ein Computergegner, der wie im Original spielt.",
+      "highlights": [
+        "Die war1-Engine mit Ihrer eigenen DATA.WAR.",
+        "Ein Computergegner, der die Entscheidungen des Originals trifft.",
+        "OPL2-Musik über HDMI oder I2S."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/bench1.png",
+    "screens/bench2.png",
+    "screens/bench3.png"
+  ],
+  "entries": [
+    {
+      "id": "war1",
+      "title": "Warcraft",
+      "description": "Warcraft: Orcs and Humans on war1, with the original game's computer player. Needs your own DATA.WAR in /war1.",
+      "controls": "USB keyboard and mouse, USB gamepad. F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Warcraft_-_Orcs_%26_Humans_Coverart.png](https://en.wikipedia.org/wiki/File:Warcraft_-_Orcs_%26_Humans_Coverart.png)",
+        "author": "Blizzard Entertainment",
+        "licence": "box art, copyright Blizzard Entertainment, used for identification",
+        "notes": "MS-DOS CD-ROM box front, 252x320; image mode"
+      }
+    }
+  ]
+}

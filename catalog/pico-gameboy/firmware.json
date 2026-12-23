@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "pico-gameboy",
+  "name": "Game Boy Color",
+  "category": "console",
+  "authors": [
+    "DnCraptor",
+    "xrip",
+    "Peanut-GB core"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "The Game Boy and Game Boy Color on Peanut-GB. Loads GB and GBC cartridges, with palettes and save states.",
+      "summary": "The Game Boy and Game Boy Color on Peanut-GB. Loads GB and GBC cartridges, with palettes and save states."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "gameboy",
+      "title": "Game Boy Color",
+      "description": "The Game Boy and Game Boy Color on Peanut-GB. Loads GB and GBC cartridges, with palettes and save states.",
+      "controls": "Arrows, Z/X: A/B, Enter: Start, Esc: Select; Start+Select: menu. NES/USB pad.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:Nintendo-Game-Boy-Color-FL.png](https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png)",
+        "author": "Evan-Amos, modified by Gunnar.offel",
+        "licence": "Public domain",
+        "notes": "mkcover cutout (PNG alpha)"
+      }
+    }
+  ],
+  "files": [
+    {
+      "match": "*-HDMI-378-I2S-*",
+      "prefer": true
+    }
+  ]
+}

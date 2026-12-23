@@ -1,0 +1,78 @@
+{
+  "categories": [
+    {
+      "id": "console",
+      "en": "Game consoles",
+      "ru": "Игровые приставки",
+      "uk": "Ігрові консолі",
+      "be": "Ігравыя кансолі",
+      "de": "Spielkonsolen"
+    },
+    {
+      "id": "computer",
+      "en": "Computers",
+      "ru": "Компьютеры",
+      "uk": "Комп’ютери",
+      "be": "Кампутары",
+      "de": "Computer"
+    },
+    {
+      "id": "game",
+      "en": "Game ports",
+      "ru": "Порты игр",
+      "uk": "Порти ігор",
+      "be": "Порты гульняў",
+      "de": "Spielportierungen"
+    },
+    {
+      "id": "os",
+      "en": "OS & utilities",
+      "ru": "ОС и утилиты",
+      "uk": "ОС та утиліти",
+      "be": "АС і ўтыліты",
+      "de": "OS & Werkzeuge"
+    }
+  ],
+  "order": [
+    "frank-nes",
+    "frank-snes",
+    "frank-genesis",
+    "frank-msx",
+    "frank-cpc",
+    "frank-micro",
+    "frank-c64",
+    "frank-apple",
+    "frank-amiga",
+    "frank-ecat",
+    "frank-dino",
+    "frank-386",
+    "frank-xt8086",
+    "frank-idtech1",
+    "frank-wolf3d",
+    "frank-duke3d",
+    "frank-prince",
+    "frank-digger",
+    "frank-quest",
+    "frank-fodder",
+    "frank-blood",
+    "frank-carma",
+    "frank-castle",
+    "frank-diablo",
+    "frank-dk1",
+    "frank-quake2",
+    "frank-redalert",
+    "frank-redneck",
+    "frank-shadowwarrior",
+    "frank-war1",
+    "frank-war2",
+    "frank-os",
+    "frank-video",
+    "frank-kickstart",
+    "frank-dev",
+    "frank-test",
+    "frank-gamepad",
+    "frank-manul",
+    "frank-netcard",
+    "athena"
+  ]
+}

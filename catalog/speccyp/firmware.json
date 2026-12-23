@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "speccyp",
+  "name": "SpeccyP",
+  "category": "computer",
+  "authors": [
+    "billgilbert7000",
+    "AlexEkb"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "A ZX Spectrum 48K, Pentagon 128/512/1024, Scorpion and Navigator with AY, TurboSound and Betadisk. Loads TAP, TZX, TRD.",
+      "summary": "A ZX Spectrum 48K, Pentagon 128/512/1024, Scorpion and Navigator with AY, TurboSound and Betadisk. Loads TAP, TZX, TRD."
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "speccyp",
+      "title": "SpeccyP",
+      "description": "A ZX Spectrum 48K, Pentagon 128/512/1024, Scorpion and Navigator with AY, TurboSound and Betadisk. Loads TAP, TZX, TRD.",
+      "controls": "PS/2 or USB keyboard, gamepad as Kempston. F11: files, F12: settings, F1: help.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "[File:ZX_Spectrum%2B.jpg](https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg)",
+        "author": "?",
+        "licence": "CC BY-SA 2.5",
+        "notes": "ZX Spectrum+ (black, hard keys); BiRefNet cutout; Commons file: ZX Spectrum+.jpg"
+      }
+    }
+  ]
+}

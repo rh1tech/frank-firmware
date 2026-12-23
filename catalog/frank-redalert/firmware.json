@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-redalert",
+  "name": "frank-redalert",
+  "category": "game",
+  "authors": [
+    "Mikhail Matveev",
+    "Electronic Arts"
+  ],
+  "psram": "required",
+  "audio": [
+    "I2S"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "Command & Conquer: Red Alert on a single RP2350.",
+      "summary": "An unofficial port of the GPL source release of Command & Conquer: Red Alert to the RP2350, on the FRANK boards: the full 640×400 hi-res game on HDMI, with sound over HDMI or the board’s DAC, a USB (or PS/2) keyboard and mouse, and your own game data on the SD card.",
+      "highlights": [
+        "The full 640×400 hi-res game from the GPL source release.",
+        "Sound over HDMI or the board’s DAC.",
+        "USB or PS/2 keyboard and mouse."
+      ]
+    },
+    "ru": {
+      "excerpt": "Command & Conquer: Red Alert на одном RP2350.",
+      "summary": "Неофициальный порт опубликованных под GPL исходников Command & Conquer: Red Alert на RP2350, на платах FRANK: полная игра в высоком разрешении 640×400 по HDMI, звук по HDMI или через ЦАП платы, USB- (или PS/2-) клавиатура и мышь, ваши данные игры на SD-карте.",
+      "highlights": [
+        "Полная игра в 640×400 из исходников под GPL.",
+        "Звук по HDMI или через ЦАП платы.",
+        "USB- или PS/2-клавиатура и мышь."
+      ]
+    },
+    "uk": {
+      "excerpt": "Command & Conquer: Red Alert на одному RP2350.",
+      "summary": "Неофіційний порт опублікованих під GPL вихідних кодів Command & Conquer: Red Alert на RP2350, на платах FRANK: повна гра у високій роздільності 640×400 через HDMI, звук через HDMI або ЦАП плати, USB- (або PS/2-) клавіатура і миша, ваші дані гри на SD-картці.",
+      "highlights": [
+        "Повна гра в 640×400 з вихідних кодів під GPL.",
+        "Звук через HDMI або ЦАП плати.",
+        "USB- або PS/2-клавіатура і миша."
+      ]
+    },
+    "be": {
+      "excerpt": "Command & Conquer: Red Alert на адным RP2350.",
+      "summary": "Неафіцыйны порт апублікаваных пад GPL зыходнікаў Command & Conquer: Red Alert на RP2350, на платах FRANK: поўная гульня ў высокай раздзяляльнасці 640×400 праз HDMI, гук праз HDMI або ЦАП платы, USB- (або PS/2-) клавіятура і мыш, вашы даныя гульні на SD-картцы.",
+      "highlights": [
+        "Поўная гульня ў 640×400 з зыходнікаў пад GPL.",
+        "Гук праз HDMI або ЦАП платы.",
+        "USB- або PS/2-клавіятура і мыш."
+      ]
+    },
+    "de": {
+      "excerpt": "Command & Conquer: Red Alert auf einem einzigen RP2350.",
+      "summary": "Eine inoffizielle Portierung des unter der GPL veröffentlichten Quellcodes von Command & Conquer: Red Alert auf den RP2350, auf den FRANK-Platinen: das ganze Spiel in 640×400 über HDMI, Ton über HDMI oder den DAC der Platine, USB- (oder PS/2-) Tastatur und Maus, Ihre eigenen Spieldaten auf der SD-Karte.",
+      "highlights": [
+        "Das ganze Spiel in 640×400 aus dem GPL-Quellcode.",
+        "Ton über HDMI oder den DAC der Platine.",
+        "USB- oder PS/2-Tastatur und -Maus."
+      ]
+    }
+  },
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png",
+    "screens/screen4.png"
+  ],
+  "entries": [
+    {
+      "id": "redalert",
+      "title": "Red Alert",
+      "description": "Command and Conquer: Red Alert from the released source. Needs your own MIX files in /CnCRA.",
+      "controls": "USB or PS/2 keyboard and mouse. F12: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "`frank-redalert/screenshots/battle.png`",
+        "author": "Mikhail Matveev",
+        "licence": "the picture in it: the game's or system's owners, used for identification",
+        "notes": "the firmware's own screen; screenshot mode"
+      }
+    }
+  ]
+}

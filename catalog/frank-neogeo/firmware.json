@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-neogeo",
+  "name": "frank-neogeo",
+  "category": "console",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "optional",
+  "audio": [
+    "I2S",
+    "PWM"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "The arcade and home console of SNK. Games in the .neo format and the BIOS (bios/neogeo.zip) go in /neogeo.",
+      "summary": "The arcade and home console of SNK. Games in the .neo format and the BIOS (bios/neogeo.zip) go in /neogeo."
+    }
+  },
+  "screenshots": [
+    "screens/mslug.png",
+    "screens/browser.png",
+    "screens/ingame.png",
+    "screens/settings.png"
+  ],
+  "entries": [
+    {
+      "id": "neogeo",
+      "title": "Neo Geo",
+      "description": "The arcade and home console of SNK. Games in the .neo format and the BIOS (bios/neogeo.zip) go in /neogeo.",
+      "controls": "USB or PS/2 keyboard, gamepads. Select+Start: settings.",
+      "cover": "cover.png",
+      "coverCredit": {
+        "source": "`frank-neogeo/screenshots/mslug.png`",
+        "author": "Mikhail Matveev",
+        "licence": "the picture in it: the game's or system's owners, used for identification",
+        "notes": "the firmware's own screen; screenshot mode"
+      },
+      "launcher": {
+        "since": "1.01"
+      }
+    }
+  ]
+}

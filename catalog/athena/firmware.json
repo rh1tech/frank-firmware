@@ -1,0 +1,67 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "athena",
+  "name": "athena",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "required",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "A small language model on FRANK, in English and Russian.",
+      "summary": "Athena (Афина): a small language model that answers questions and tells stories on an RP2350 board, in English or Russian. You chat with it on a green-phosphor terminal over HDMI with a USB keyboard; the model lives on the microSD card.",
+      "highlights": [
+        "A language model running on the RP2350 itself.",
+        "English and Russian models.",
+        "A green-phosphor terminal over HDMI, USB keyboard."
+      ]
+    },
+    "ru": {
+      "excerpt": "Небольшая языковая модель на FRANK, на английском и русском.",
+      "summary": "Афина (Athena): небольшая языковая модель, которая отвечает на вопросы и рассказывает истории на плате с RP2350, на английском или русском. С ней общаются на зелёном терминале по HDMI с USB-клавиатуры; модель лежит на карте microSD.",
+      "highlights": [
+        "Языковая модель работает на самом RP2350.",
+        "Модели на английском и русском.",
+        "Зелёный терминал по HDMI, USB-клавиатура."
+      ]
+    },
+    "uk": {
+      "excerpt": "Невелика мовна модель на FRANK, англійською та російською.",
+      "summary": "Афіна (Athena): невелика мовна модель, що відповідає на запитання й розповідає історії на платі з RP2350, англійською або російською. З нею спілкуються на зеленому терміналі через HDMI з USB-клавіатури; модель лежить на картці microSD.",
+      "highlights": [
+        "Мовна модель працює на самому RP2350.",
+        "Моделі англійською та російською.",
+        "Зелений термінал через HDMI, USB-клавіатура."
+      ]
+    },
+    "be": {
+      "excerpt": "Невялікая моўная мадэль на FRANK, па-англійску і па-руску.",
+      "summary": "Афіна (Athena): невялікая моўная мадэль, якая адказвае на пытанні і расказвае гісторыі на плаце з RP2350, па-англійску або па-руску. З ёй размаўляюць на зялёным тэрмінале праз HDMI з USB-клавіятуры; мадэль ляжыць на картцы microSD.",
+      "highlights": [
+        "Моўная мадэль працуе на самім RP2350.",
+        "Мадэлі па-англійску і па-руску.",
+        "Зялёны тэрмінал праз HDMI, USB-клавіятура."
+      ]
+    },
+    "de": {
+      "excerpt": "Ein kleines Sprachmodell auf FRANK, auf Englisch und Russisch.",
+      "summary": "Athena (Афина): ein kleines Sprachmodell, das auf einer RP2350-Platine Fragen beantwortet und Geschichten erzählt, auf Englisch oder Russisch. Man chattet mit ihm an einem grünen Terminal über HDMI mit einer USB-Tastatur; das Modell liegt auf der microSD-Karte.",
+      "highlights": [
+        "Ein Sprachmodell, das auf dem RP2350 selbst läuft.",
+        "Modelle auf Englisch und Russisch.",
+        "Grünes Terminal über HDMI, USB-Tastatur."
+      ]
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "athena",
+      "title": "Athena",
+      "description": "A small language model on FRANK, in English and Russian."
+    }
+  ]
+}

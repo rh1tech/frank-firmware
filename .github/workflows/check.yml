@@ -20,9 +20,6 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
           git cat-file -e "$BASE^{commit}" 2>/dev/null || exit 0
-          rc=0
-          for slug in $(git diff --name-only "$BASE...HEAD" -- catalog | cut -d/ -f2 | sort -u); do
-            [ -e "catalog/$slug/entry.json" ] || continue
-            node bin/check.js --entry "$slug" || rc=1
-          done
-          exit $rc
+          git diff --name-only "$BASE...HEAD" -- catalog | cut -d/ -f2 | sort -u |
+            while read -r slug; do if [ -e "catalog/$slug/entry.json" ]; then echo "$slug"; fi; done |
+            xargs -r -P 6 -I{} sh -c 'out=$(node bin/check.js --entry "$1" 2>&1); rc=$?; printf "== %s\n%s\n" "$1" "$out"; exit $rc' _ {}

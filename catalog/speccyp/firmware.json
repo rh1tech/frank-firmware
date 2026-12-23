@@ -16,23 +16,48 @@
   "text": {
     "en": {
       "excerpt": "A ZX Spectrum 48K, a Pentagon with up to 1024K, a Scorpion or a Navigator.",
-      "summary": "A ZX Spectrum 48K, a Pentagon with up to 1024K, a Scorpion or a Navigator. Loads TAP, TZX and TRD files."
+      "summary": "A ZX Spectrum 48K, a Pentagon with up to 1024K, a Scorpion or a Navigator. Loads TAP, TZX and TRD files.",
+      "highlights": [
+        "AY and TurboSound music, also with real AY chips.",
+        "HDMI, VGA or a small TFT screen.",
+        "PS/2 or USB keyboard, USB mouse, NES gamepad."
+      ]
     },
     "ru": {
       "excerpt": "ZX Spectrum 48K, «Пентагон» до 1024K, «Скорпион» или «Навигатор».",
-      "summary": "ZX Spectrum 48K, «Пентагон» до 1024K, «Скорпион» или «Навигатор». Читает файлы TAP, TZX и TRD."
+      "summary": "ZX Spectrum 48K, «Пентагон» до 1024K, «Скорпион» или «Навигатор». Читает файлы TAP, TZX и TRD.",
+      "highlights": [
+        "Музыка AY и TurboSound, в том числе на настоящих чипах AY.",
+        "HDMI, VGA или маленький TFT-экран.",
+        "Клавиатура PS/2 или USB, мышь USB, геймпад NES."
+      ]
     },
     "uk": {
       "excerpt": "ZX Spectrum 48K, Pentagon до 1024K, Scorpion або Navigator.",
-      "summary": "ZX Spectrum 48K, Pentagon до 1024K, Scorpion або Navigator. Читає файли TAP, TZX і TRD."
+      "summary": "ZX Spectrum 48K, Pentagon до 1024K, Scorpion або Navigator. Читає файли TAP, TZX і TRD.",
+      "highlights": [
+        "Музика AY і TurboSound, зокрема на справжніх чипах AY.",
+        "HDMI, VGA або маленький TFT-екран.",
+        "Клавіатура PS/2 або USB, миша USB, геймпад NES."
+      ]
     },
     "be": {
       "excerpt": "ZX Spectrum 48K, Pentagon да 1024K, Scorpion або Navigator.",
-      "summary": "ZX Spectrum 48K, Pentagon да 1024K, Scorpion або Navigator. Чытае файлы TAP, TZX і TRD."
+      "summary": "ZX Spectrum 48K, Pentagon да 1024K, Scorpion або Navigator. Чытае файлы TAP, TZX і TRD.",
+      "highlights": [
+        "Музыка AY і TurboSound, у тым ліку на сапраўдных чыпах AY.",
+        "HDMI, VGA або маленькі TFT-экран.",
+        "Клавіятура PS/2 або USB, мыш USB, геймпад NES."
+      ]
     },
     "de": {
       "excerpt": "Ein ZX Spectrum 48K, ein Pentagon mit bis zu 1024K, ein Scorpion oder ein Navigator.",
-      "summary": "Ein ZX Spectrum 48K, ein Pentagon mit bis zu 1024K, ein Scorpion oder ein Navigator. Lädt TAP, TZX und TRD."
+      "summary": "Ein ZX Spectrum 48K, ein Pentagon mit bis zu 1024K, ein Scorpion oder ein Navigator. Lädt TAP, TZX und TRD.",
+      "highlights": [
+        "Musik mit AY und TurboSound, auch über echte AY-Chips.",
+        "HDMI, VGA oder ein kleines TFT-Display.",
+        "Tastatur über PS/2 oder USB, USB-Maus, NES-Gamepad."
+      ]
     }
   },
   "screenshots": [],

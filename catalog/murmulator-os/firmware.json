@@ -21,23 +21,43 @@
   "text": {
     "en": {
       "excerpt": "For boards with a Raspberry Pi Pico (RP2040): a DOS-like command line, a two-panel file manager and programs on the SD card.",
-      "summary": "For boards with a Raspberry Pi Pico (RP2040): a DOS-like command line, a two-panel file manager and programs on the SD card."
+      "summary": "For boards with a Raspberry Pi Pico (RP2040): a DOS-like command line, a two-panel file manager and programs on the SD card.",
+      "highlights": [
+        "VGA, HDMI or a TV.",
+        "Copy its MOS folder to the SD card."
+      ]
     },
     "ru": {
       "excerpt": "Для плат с Raspberry Pi Pico (RP2040): командная строка, как в DOS, двухпанельный файловый менеджер и программы на SD-карте.",
-      "summary": "Для плат с Raspberry Pi Pico (RP2040): командная строка, как в DOS, двухпанельный файловый менеджер и программы на SD-карте."
+      "summary": "Для плат с Raspberry Pi Pico (RP2040): командная строка, как в DOS, двухпанельный файловый менеджер и программы на SD-карте.",
+      "highlights": [
+        "VGA, HDMI или телевизор.",
+        "Папку MOS нужно скопировать на SD-карту."
+      ]
     },
     "uk": {
       "excerpt": "Для плат із Raspberry Pi Pico (RP2040): командний рядок, як у DOS, двопанельний файловий менеджер і програми на SD-картці.",
-      "summary": "Для плат із Raspberry Pi Pico (RP2040): командний рядок, як у DOS, двопанельний файловий менеджер і програми на SD-картці."
+      "summary": "Для плат із Raspberry Pi Pico (RP2040): командний рядок, як у DOS, двопанельний файловий менеджер і програми на SD-картці.",
+      "highlights": [
+        "VGA, HDMI або телевізор.",
+        "Теку MOS треба скопіювати на SD-картку."
+      ]
     },
     "be": {
       "excerpt": "Для плат з Raspberry Pi Pico (RP2040): камандны радок, як у DOS, двухпанэльны файлавы менеджар і праграмы на SD-картцы.",
-      "summary": "Для плат з Raspberry Pi Pico (RP2040): камандны радок, як у DOS, двухпанэльны файлавы менеджар і праграмы на SD-картцы."
+      "summary": "Для плат з Raspberry Pi Pico (RP2040): камандны радок, як у DOS, двухпанэльны файлавы менеджар і праграмы на SD-картцы.",
+      "highlights": [
+        "VGA, HDMI або тэлевізар.",
+        "Папку MOS трэба скапіраваць на SD-картку."
+      ]
     },
     "de": {
       "excerpt": "Für Platinen mit Raspberry Pi Pico (RP2040): Kommandozeile wie in DOS, Dateimanager mit zwei Fenstern und Programme auf der SD-Karte.",
-      "summary": "Für Platinen mit Raspberry Pi Pico (RP2040): Kommandozeile wie in DOS, Dateimanager mit zwei Fenstern und Programme auf der SD-Karte."
+      "summary": "Für Platinen mit Raspberry Pi Pico (RP2040): Kommandozeile wie in DOS, Dateimanager mit zwei Fenstern und Programme auf der SD-Karte.",
+      "highlights": [
+        "VGA, HDMI oder Fernseher.",
+        "Kopiere den Ordner MOS auf die SD-Karte."
+      ]
     }
   },
   "screenshots": [

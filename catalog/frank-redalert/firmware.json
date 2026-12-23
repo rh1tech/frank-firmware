@@ -17,8 +17,9 @@
       "excerpt": "The full Command & Conquer: Red Alert at 640×400.",
       "summary": "The full Command & Conquer: Red Alert at 640×400. You need the original game files.",
       "highlights": [
-        "The full 640×400 hi-res game from the GPL source release.",
-        "Sound over HDMI or the board’s DAC.",
+        "Works with the CD that Electronic Arts gave away for free.",
+        "The intro and briefing films play too.",
+        "Sound over HDMI or from the board's own output.",
         "USB or PS/2 keyboard and mouse."
       ]
     },
@@ -26,36 +27,40 @@
       "excerpt": "Command & Conquer: Red Alert целиком, в 640×400.",
       "summary": "Command & Conquer: Red Alert целиком, в 640×400. Нужны файлы оригинальной игры.",
       "highlights": [
-        "Полная игра в 640×400 из исходников под GPL.",
-        "Звук по HDMI или через ЦАП платы.",
-        "USB- или PS/2-клавиатура и мышь."
+        "Подойдёт и диск, который Electronic Arts раздавала бесплатно.",
+        "Заставка и ролики брифингов тоже показываются.",
+        "Звук по HDMI или с аудиовыхода платы.",
+        "Клавиатура и мышь USB или PS/2."
       ]
     },
     "uk": {
       "excerpt": "Command & Conquer: Red Alert повністю, у 640×400.",
       "summary": "Command & Conquer: Red Alert повністю, у 640×400. Потрібні файли оригінальної гри.",
       "highlights": [
-        "Повна гра в 640×400 з вихідних кодів під GPL.",
-        "Звук через HDMI або ЦАП плати.",
-        "USB- або PS/2-клавіатура і миша."
+        "Підійде й диск, який Electronic Arts роздавала безплатно.",
+        "Заставка й ролики брифінгів теж показуються.",
+        "Звук через HDMI або з аудіовиходу плати.",
+        "Клавіатура й миша USB або PS/2."
       ]
     },
     "be": {
       "excerpt": "Command & Conquer: Red Alert цалкам, у 640×400.",
       "summary": "Command & Conquer: Red Alert цалкам, у 640×400. Патрэбны файлы арыгінальнай гульні.",
       "highlights": [
-        "Поўная гульня ў 640×400 з зыходнікаў пад GPL.",
-        "Гук праз HDMI або ЦАП платы.",
-        "USB- або PS/2-клавіятура і мыш."
+        "Падыдзе і дыск, які Electronic Arts раздавала бясплатна.",
+        "Застаўка і ролікі брыфінгаў таксама паказваюцца.",
+        "Гук праз HDMI або з аўдыявыхаду платы.",
+        "Клавіятура і мыш USB або PS/2."
       ]
     },
     "de": {
       "excerpt": "Command & Conquer: Alarmstufe Rot, komplett und in 640×400.",
       "summary": "Command & Conquer: Alarmstufe Rot, komplett und in 640×400. Du brauchst die originalen Spieldateien.",
       "highlights": [
-        "Das ganze Spiel in 640×400 aus dem GPL-Quellcode.",
-        "Ton über HDMI oder den DAC der Platine.",
-        "USB- oder PS/2-Tastatur und -Maus."
+        "Läuft auch mit der CD, die Electronic Arts verschenkt hat.",
+        "Auch Intro und Einsatzfilme laufen.",
+        "Ton über HDMI oder den Audioausgang der Platine.",
+        "Tastatur und Maus über USB oder PS/2."
       ]
     }
   },

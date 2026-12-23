@@ -15,23 +15,48 @@
   "text": {
     "en": {
       "excerpt": "Murmulator OS for the RP2350, with more video modes and a USB keyboard.",
-      "summary": "Murmulator OS for the RP2350, with more video modes and a USB keyboard. Copy its MOS2 folder to the SD card."
+      "summary": "Murmulator OS for the RP2350, with more video modes and a USB keyboard. Copy its MOS2 folder to the SD card.",
+      "highlights": [
+        "Nine video modes on VGA, from text to 640×480 in 16 colours.",
+        "A file manager with a viewer and an editor (mc).",
+        "BASIC is built in, and the SD card can appear on your computer as a USB drive."
+      ]
     },
     "ru": {
       "excerpt": "Murmulator OS для RP2350: больше видеорежимов и USB-клавиатура.",
-      "summary": "Murmulator OS для RP2350: больше видеорежимов и USB-клавиатура. Папку MOS2 скопируйте на SD-карту."
+      "summary": "Murmulator OS для RP2350: больше видеорежимов и USB-клавиатура. Папку MOS2 скопируйте на SD-карту.",
+      "highlights": [
+        "Девять видеорежимов на VGA: от текстовых до 640×480 в 16 цветах.",
+        "Файловый менеджер mc с просмотром и редактором.",
+        "Есть BASIC, а SD-карта может открыться на компьютере как USB-диск."
+      ]
     },
     "uk": {
       "excerpt": "Murmulator OS для RP2350: більше відеорежимів і USB-клавіатура.",
-      "summary": "Murmulator OS для RP2350: більше відеорежимів і USB-клавіатура. Теку MOS2 скопіюйте на SD-картку."
+      "summary": "Murmulator OS для RP2350: більше відеорежимів і USB-клавіатура. Теку MOS2 скопіюйте на SD-картку.",
+      "highlights": [
+        "Дев’ять відеорежимів на VGA: від текстових до 640×480 у 16 кольорах.",
+        "Файловий менеджер mc з переглядом і редактором.",
+        "Є BASIC, а SD-картка може відкритися на комп’ютері як USB-диск."
+      ]
     },
     "be": {
       "excerpt": "Murmulator OS для RP2350: больш відэарэжымаў і USB-клавіятура.",
-      "summary": "Murmulator OS для RP2350: больш відэарэжымаў і USB-клавіятура. Папку MOS2 скапіюйце на SD-картку."
+      "summary": "Murmulator OS для RP2350: больш відэарэжымаў і USB-клавіятура. Папку MOS2 скапіюйце на SD-картку.",
+      "highlights": [
+        "Дзевяць відэарэжымаў на VGA: ад тэкставых да 640×480 у 16 колерах.",
+        "Файлавы менеджар mc з праглядам і рэдактарам.",
+        "Ёсць BASIC, а SD-картка можа адкрыцца на камп’ютары як USB-дыск."
+      ]
     },
     "de": {
       "excerpt": "Murmulator OS für den RP2350, mit mehr Grafikmodi und USB-Tastatur.",
-      "summary": "Murmulator OS für den RP2350, mit mehr Grafikmodi und USB-Tastatur. Den Ordner MOS2 auf die SD-Karte kopieren."
+      "summary": "Murmulator OS für den RP2350, mit mehr Grafikmodi und USB-Tastatur. Den Ordner MOS2 auf die SD-Karte kopieren.",
+      "highlights": [
+        "Neun VGA-Modi, vom Text bis 640×480 in 16 Farben.",
+        "Ein Dateimanager mit Betrachter und Editor (mc).",
+        "BASIC ist eingebaut, und die SD-Karte kann am Computer als USB-Laufwerk erscheinen."
+      ]
     }
   },
   "screenshots": [],

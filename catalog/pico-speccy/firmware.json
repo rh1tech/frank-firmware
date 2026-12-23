@@ -16,23 +16,53 @@
   "text": {
     "en": {
       "excerpt": "A ZX Spectrum, from a 48K to a +3, Pentagon or Profi, with AY, TurboSound, MIDI and Beta Disk.",
-      "summary": "A ZX Spectrum, from a 48K to a +3, Pentagon or Profi, with AY, TurboSound, MIDI and Beta Disk. Based on ESPectrum."
+      "summary": "A ZX Spectrum, from a 48K to a +3, Pentagon or Profi, with AY, TurboSound, MIDI and Beta Disk. Based on ESPectrum.",
+      "highlights": [
+        "Dozens of models and clones, up to the ZX Evolution and the ZX Spectrum Next.",
+        "Exact timing: multicolour and border effects look right.",
+        "HDMI, VGA or a TV, depending on the board.",
+        "Can imitate a CRT screen."
+      ]
     },
     "ru": {
       "excerpt": "ZX Spectrum от 48K до +3, а также «Пентагон» и Profi, с AY, TurboSound, MIDI и Beta Disk.",
-      "summary": "ZX Spectrum от 48K до +3, а также «Пентагон» и Profi, с AY, TurboSound, MIDI и Beta Disk. В основе ESPectrum."
+      "summary": "ZX Spectrum от 48K до +3, а также «Пентагон» и Profi, с AY, TurboSound, MIDI и Beta Disk. В основе ESPectrum.",
+      "highlights": [
+        "Десятки моделей и клонов, вплоть до ZX Evolution и ZX Spectrum Next.",
+        "Точные тайминги: мультиколор и эффекты на бордюре выглядят как надо.",
+        "HDMI, VGA или телевизор — смотря какая плата.",
+        "Может имитировать ЭЛТ-экран."
+      ]
     },
     "uk": {
       "excerpt": "ZX Spectrum від 48K до +3, а також Pentagon і Profi, з AY, TurboSound, MIDI та Beta Disk.",
-      "summary": "ZX Spectrum від 48K до +3, а також Pentagon і Profi, з AY, TurboSound, MIDI та Beta Disk. В основі ESPectrum."
+      "summary": "ZX Spectrum від 48K до +3, а також Pentagon і Profi, з AY, TurboSound, MIDI та Beta Disk. В основі ESPectrum.",
+      "highlights": [
+        "Десятки моделей і клонів, аж до ZX Evolution і ZX Spectrum Next.",
+        "Точні таймінги: мультиколор і ефекти на бордюрі виглядають як слід.",
+        "HDMI, VGA або телевізор — залежно від плати.",
+        "Може імітувати ЕПТ-екран."
+      ]
     },
     "be": {
       "excerpt": "ZX Spectrum ад 48K да +3, а таксама Pentagon і Profi, з AY, TurboSound, MIDI і Beta Disk.",
-      "summary": "ZX Spectrum ад 48K да +3, а таксама Pentagon і Profi, з AY, TurboSound, MIDI і Beta Disk. У аснове ESPectrum."
+      "summary": "ZX Spectrum ад 48K да +3, а таксама Pentagon і Profi, з AY, TurboSound, MIDI і Beta Disk. У аснове ESPectrum.",
+      "highlights": [
+        "Дзясяткі мадэляў і клонаў, аж да ZX Evolution і ZX Spectrum Next.",
+        "Дакладныя таймінгі: мультыколер і эфекты на бардзюры выглядаюць як трэба.",
+        "HDMI, VGA або тэлевізар — у залежнасці ад платы.",
+        "Можа імітаваць ЭПТ-экран."
+      ]
     },
     "de": {
       "excerpt": "Ein ZX Spectrum vom 48K bis zum +3, dazu Pentagon und Profi, mit AY, TurboSound, MIDI und Beta Disk.",
-      "summary": "Ein ZX Spectrum vom 48K bis zum +3, dazu Pentagon und Profi, mit AY, TurboSound, MIDI und Beta Disk. Basiert auf ESPectrum."
+      "summary": "Ein ZX Spectrum vom 48K bis zum +3, dazu Pentagon und Profi, mit AY, TurboSound, MIDI und Beta Disk. Basiert auf ESPectrum.",
+      "highlights": [
+        "Dutzende Modelle und Klone bis zum ZX Evolution und ZX Spectrum Next.",
+        "Exaktes Timing: Multicolour und Rahmeneffekte sehen richtig aus.",
+        "HDMI, VGA oder Fernseher, je nach Platine.",
+        "Kann einen Röhrenbildschirm nachahmen."
+      ]
     }
   },
   "screenshots": [],

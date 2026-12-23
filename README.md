@@ -30,7 +30,7 @@ Used by FRANK Boot, frank-kickstart's releases, frank.rh1.tech and rh1.tech.
 | Path | What |
 |---|---|
 | `catalog/<slug>/entry.json` | A registered repository |
-| `catalog/<slug>/firmware.json`, pictures | Its manifest, kept here **until the repository has its own `frank/`, which then wins** |
+| `catalog/<slug>/firmware.json`, pictures | Its manifest, for a repository that has no `frank/` of its own (**the repository's own wins**) |
 | `catalog/<slug>/i18n.json` | Translations the repository does not have: `{ "ru": { "excerpt": "", "summary": "" } }` |
 | `hub.json` | Category names, the order of the list |
 | `boards.json` | The boards, made from frank-sdk by `bin/boards.js` |
@@ -38,7 +38,6 @@ Used by FRANK Boot, frank-kickstart's releases, frank.rh1.tech and rh1.tech.
 | `lib/`, `bin/` | The builder and the checker (Node 20+, no dependencies) |
 | `action.yml`, `template/` | The check a firmware repository runs |
 | `server/` | data.frank2350.com: cron script, vhost, `install.sh` |
-| `data.ts`, `images/` | The old format, until the websites read the catalogue |
 
 ```sh
 npm test

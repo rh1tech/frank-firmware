@@ -15,8 +15,24 @@
   ],
   "text": {
     "en": {
-      "excerpt": "A ZX Spectrum 48K, Pentagon 128/512/1024, Scorpion and Navigator with AY, TurboSound and Betadisk. Loads TAP, TZX, TRD.",
-      "summary": "A ZX Spectrum 48K, Pentagon 128/512/1024, Scorpion and Navigator with AY, TurboSound and Betadisk. Loads TAP, TZX, TRD."
+      "excerpt": "A ZX Spectrum 48K, a Pentagon with up to 1024K, a Scorpion or a Navigator.",
+      "summary": "A ZX Spectrum 48K, a Pentagon with up to 1024K, a Scorpion or a Navigator. Loads TAP, TZX and TRD files."
+    },
+    "ru": {
+      "excerpt": "ZX Spectrum 48K, «Пентагон» до 1024K, «Скорпион» или «Навигатор».",
+      "summary": "ZX Spectrum 48K, «Пентагон» до 1024K, «Скорпион» или «Навигатор». Читает файлы TAP, TZX и TRD."
+    },
+    "uk": {
+      "excerpt": "ZX Spectrum 48K, Pentagon до 1024K, Scorpion або Navigator.",
+      "summary": "ZX Spectrum 48K, Pentagon до 1024K, Scorpion або Navigator. Читає файли TAP, TZX і TRD."
+    },
+    "be": {
+      "excerpt": "ZX Spectrum 48K, Pentagon да 1024K, Scorpion або Navigator.",
+      "summary": "ZX Spectrum 48K, Pentagon да 1024K, Scorpion або Navigator. Чытае файлы TAP, TZX і TRD."
+    },
+    "de": {
+      "excerpt": "Ein ZX Spectrum 48K, ein Pentagon mit bis zu 1024K, ein Scorpion oder ein Navigator.",
+      "summary": "Ein ZX Spectrum 48K, ein Pentagon mit bis zu 1024K, ein Scorpion oder ein Navigator. Lädt TAP, TZX und TRD."
     }
   },
   "screenshots": [],

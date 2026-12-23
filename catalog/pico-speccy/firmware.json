@@ -15,8 +15,24 @@
   ],
   "text": {
     "en": {
-      "excerpt": "An extended ZX Spectrum on ESPectrum: 48K to +3, Pentagon, Profi and more, with AY, TurboSound, MIDI and Betadisk.",
-      "summary": "An extended ZX Spectrum on ESPectrum: 48K to +3, Pentagon, Profi and more, with AY, TurboSound, MIDI and Betadisk."
+      "excerpt": "A ZX Spectrum, from a 48K to a +3, Pentagon or Profi, with AY, TurboSound, MIDI and Beta Disk.",
+      "summary": "A ZX Spectrum, from a 48K to a +3, Pentagon or Profi, with AY, TurboSound, MIDI and Beta Disk. Based on ESPectrum."
+    },
+    "ru": {
+      "excerpt": "ZX Spectrum от 48K до +3, а также «Пентагон» и Profi, с AY, TurboSound, MIDI и Beta Disk.",
+      "summary": "ZX Spectrum от 48K до +3, а также «Пентагон» и Profi, с AY, TurboSound, MIDI и Beta Disk. В основе ESPectrum."
+    },
+    "uk": {
+      "excerpt": "ZX Spectrum від 48K до +3, а також Pentagon і Profi, з AY, TurboSound, MIDI та Beta Disk.",
+      "summary": "ZX Spectrum від 48K до +3, а також Pentagon і Profi, з AY, TurboSound, MIDI та Beta Disk. В основі ESPectrum."
+    },
+    "be": {
+      "excerpt": "ZX Spectrum ад 48K да +3, а таксама Pentagon і Profi, з AY, TurboSound, MIDI і Beta Disk.",
+      "summary": "ZX Spectrum ад 48K да +3, а таксама Pentagon і Profi, з AY, TurboSound, MIDI і Beta Disk. У аснове ESPectrum."
+    },
+    "de": {
+      "excerpt": "Ein ZX Spectrum vom 48K bis zum +3, dazu Pentagon und Profi, mit AY, TurboSound, MIDI und Beta Disk.",
+      "summary": "Ein ZX Spectrum vom 48K bis zum +3, dazu Pentagon und Profi, mit AY, TurboSound, MIDI und Beta Disk. Basiert auf ESPectrum."
     }
   },
   "screenshots": [],

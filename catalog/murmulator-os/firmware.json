@@ -20,24 +20,24 @@
   ],
   "text": {
     "en": {
-      "excerpt": "An operating system with a file manager for Murmulator boards with the RP2040.",
-      "summary": "FreeRTOS-based OS for the Murmulator board with Norton Commander-style file manager (Murmulator Commander). Select and flash firmware images, run native apps, edit configs, browse files, play WAV."
+      "excerpt": "For boards with a Raspberry Pi Pico (RP2040): a DOS-like command line, a two-panel file manager and programs on the SD card.",
+      "summary": "For boards with a Raspberry Pi Pico (RP2040): a DOS-like command line, a two-panel file manager and programs on the SD card."
     },
     "ru": {
-      "excerpt": "Операционная система с файловым менеджером для плат Murmulator на RP2040.",
-      "summary": "ОС на базе FreeRTOS для платы Murmulator с файловым менеджером Murmulator Commander в стиле Norton Commander. Выбор и прошивка образов, запуск нативных приложений, редактирование конфигов, просмотр файлов, проигрыватель WAV."
+      "excerpt": "Для плат с Raspberry Pi Pico (RP2040): командная строка, как в DOS, двухпанельный файловый менеджер и программы на SD-карте.",
+      "summary": "Для плат с Raspberry Pi Pico (RP2040): командная строка, как в DOS, двухпанельный файловый менеджер и программы на SD-карте."
     },
     "uk": {
-      "excerpt": "Операційна система з файловим менеджером для плат Murmulator на RP2040.",
-      "summary": "ОС на базі FreeRTOS для плати Murmulator з файловим менеджером Murmulator Commander у стилі Norton Commander. Вибір і прошивка образів, запуск нативних застосунків, редагування конфігів, перегляд файлів, програвач WAV."
+      "excerpt": "Для плат із Raspberry Pi Pico (RP2040): командний рядок, як у DOS, двопанельний файловий менеджер і програми на SD-картці.",
+      "summary": "Для плат із Raspberry Pi Pico (RP2040): командний рядок, як у DOS, двопанельний файловий менеджер і програми на SD-картці."
     },
     "be": {
-      "excerpt": "Аперацыйная сістэма з файлавым менеджарам для плат Murmulator на RP2040.",
-      "summary": "АС на базе FreeRTOS для платы Murmulator з файлавым менеджарам Murmulator Commander у стылі Norton Commander. Выбар і прашыўка вобразаў, запуск натыўных прыкладанняў, рэдагаванне канфігаў, прагляд файлаў, прайгравальнік WAV."
+      "excerpt": "Для плат з Raspberry Pi Pico (RP2040): камандны радок, як у DOS, двухпанэльны файлавы менеджар і праграмы на SD-картцы.",
+      "summary": "Для плат з Raspberry Pi Pico (RP2040): камандны радок, як у DOS, двухпанэльны файлавы менеджар і праграмы на SD-картцы."
     },
     "de": {
-      "excerpt": "Ein Betriebssystem mit Dateimanager für Murmulator-Platinen mit dem RP2040.",
-      "summary": "Auf FreeRTOS basierendes Betriebssystem für die Murmulator-Platine mit einem Dateimanager im Norton-Commander-Stil (Murmulator Commander). Firmware-Images auswählen und flashen, native Anwendungen starten, Konfigurationen bearbeiten, Dateien durchsuchen, WAV-Dateien abspielen."
+      "excerpt": "Für Platinen mit Raspberry Pi Pico (RP2040): Kommandozeile wie in DOS, Dateimanager mit zwei Fenstern und Programme auf der SD-Karte.",
+      "summary": "Für Platinen mit Raspberry Pi Pico (RP2040): Kommandozeile wie in DOS, Dateimanager mit zwei Fenstern und Programme auf der SD-Karte."
     }
   },
   "screenshots": [

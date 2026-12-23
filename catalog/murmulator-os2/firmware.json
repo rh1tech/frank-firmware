@@ -14,24 +14,24 @@
   ],
   "text": {
     "en": {
-      "excerpt": "An operating system with a file manager for Murmulator boards with the RP2350.",
-      "summary": "FreeRTOS-based OS for the Murmulator board with Norton Commander-style file manager (Murmulator Commander). Select and flash firmware images, run native apps, edit configs, browse files, play WAV."
+      "excerpt": "Murmulator OS for the RP2350, with more video modes and a USB keyboard.",
+      "summary": "Murmulator OS for the RP2350, with more video modes and a USB keyboard. Copy its MOS2 folder to the SD card."
     },
     "ru": {
-      "excerpt": "Операционная система с файловым менеджером для плат Murmulator на RP2350.",
-      "summary": "ОС на базе FreeRTOS для платы Murmulator с файловым менеджером Murmulator Commander в стиле Norton Commander. Выбор и прошивка образов, запуск нативных приложений, редактирование конфигов, просмотр файлов, проигрыватель WAV."
+      "excerpt": "Murmulator OS для RP2350: больше видеорежимов и USB-клавиатура.",
+      "summary": "Murmulator OS для RP2350: больше видеорежимов и USB-клавиатура. Папку MOS2 скопируйте на SD-карту."
     },
     "uk": {
-      "excerpt": "Операційна система з файловим менеджером для плат Murmulator на RP2350.",
-      "summary": "ОС на базі FreeRTOS для плати Murmulator з файловим менеджером Murmulator Commander у стилі Norton Commander. Вибір і прошивка образів, запуск нативних застосунків, редагування конфігів, перегляд файлів, програвач WAV."
+      "excerpt": "Murmulator OS для RP2350: більше відеорежимів і USB-клавіатура.",
+      "summary": "Murmulator OS для RP2350: більше відеорежимів і USB-клавіатура. Теку MOS2 скопіюйте на SD-картку."
     },
     "be": {
-      "excerpt": "Аперацыйная сістэма з файлавым менеджарам для плат Murmulator на RP2350.",
-      "summary": "АС на базе FreeRTOS для платы Murmulator з файлавым менеджарам Murmulator Commander у стылі Norton Commander. Выбар і прашыўка вобразаў, запуск натыўных прыкладанняў, рэдагаванне канфігаў, прагляд файлаў, прайгравальнік WAV."
+      "excerpt": "Murmulator OS для RP2350: больш відэарэжымаў і USB-клавіятура.",
+      "summary": "Murmulator OS для RP2350: больш відэарэжымаў і USB-клавіятура. Папку MOS2 скапіюйце на SD-картку."
     },
     "de": {
-      "excerpt": "Ein Betriebssystem mit Dateimanager für Murmulator-Platinen mit dem RP2350.",
-      "summary": "Auf FreeRTOS basierendes Betriebssystem für die Murmulator-Platine mit einem Dateimanager im Norton-Commander-Stil (Murmulator Commander). Firmware-Images auswählen und flashen, native Anwendungen starten, Konfigurationen bearbeiten, Dateien durchsuchen, WAV-Dateien abspielen."
+      "excerpt": "Murmulator OS für den RP2350, mit mehr Grafikmodi und USB-Tastatur.",
+      "summary": "Murmulator OS für den RP2350, mit mehr Grafikmodi und USB-Tastatur. Den Ordner MOS2 auf die SD-Karte kopieren."
     }
   },
   "screenshots": [],

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "murmulator-os",
+  "name": "Murmulator OS",
+  "category": "os",
+  "authors": [
+    "DnCraptor"
+  ],
+  "psram": "optional",
+  "audio": [
+    "PWM",
+    "I2S"
+  ],
+  "video": [
+    "VGA",
+    "HDMI",
+    "TFT",
+    "Composite"
+  ],
+  "text": {
+    "en": {
+      "excerpt": "An operating system with a file manager for Murmulator boards with the RP2040.",
+      "summary": "FreeRTOS-based OS for the Murmulator board with Norton Commander-style file manager (Murmulator Commander). Select and flash firmware images, run native apps, edit configs, browse files, play WAV."
+    },
+    "ru": {
+      "excerpt": "Операционная система с файловым менеджером для плат Murmulator на RP2040.",
+      "summary": "ОС на базе FreeRTOS для платы Murmulator с файловым менеджером Murmulator Commander в стиле Norton Commander. Выбор и прошивка образов, запуск нативных приложений, редактирование конфигов, просмотр файлов, проигрыватель WAV."
+    },
+    "uk": {
+      "excerpt": "Операційна система з файловим менеджером для плат Murmulator на RP2040.",
+      "summary": "ОС на базі FreeRTOS для плати Murmulator з файловим менеджером Murmulator Commander у стилі Norton Commander. Вибір і прошивка образів, запуск нативних застосунків, редагування конфігів, перегляд файлів, програвач WAV."
+    },
+    "be": {
+      "excerpt": "Аперацыйная сістэма з файлавым менеджарам для плат Murmulator на RP2040.",
+      "summary": "АС на базе FreeRTOS для платы Murmulator з файлавым менеджарам Murmulator Commander у стылі Norton Commander. Выбар і прашыўка вобразаў, запуск натыўных прыкладанняў, рэдагаванне канфігаў, прагляд файлаў, прайгравальнік WAV."
+    },
+    "de": {
+      "excerpt": "Ein Betriebssystem mit Dateimanager für Murmulator-Platinen mit dem RP2040.",
+      "summary": "Auf FreeRTOS basierendes Betriebssystem für die Murmulator-Platine mit einem Dateimanager im Norton-Commander-Stil (Murmulator Commander). Firmware-Images auswählen und flashen, native Anwendungen starten, Konfigurationen bearbeiten, Dateien durchsuchen, WAV-Dateien abspielen."
+    }
+  },
+  "screenshots": [
+    "screens/screen1.jpg",
+    "screens/screen2.jpg",
+    "screens/screen3.jpg"
+  ],
+  "entries": [
+    {
+      "id": "murmulator-os",
+      "title": "Murmulator OS",
+      "description": "FreeRTOS-based OS for the Murmulator board with Norton Commander-style file manager (Murmulator Commander). Select and flash firmware images, run native apps, edit configs, browse files, play WAV.",
+      "launcher": false
+    }
+  ],
+  "files": [
+    {
+      "match": "*",
+      "boards": [
+        "M1P1"
+      ],
+      "variant": ""
+    },
+    {
+      "match": "*-VGA-HDMI-RGB.uf2",
+      "video": "VGA + HDMI + RGB TV"
+    },
+    {
+      "match": "*-HDMI-VGA-RGB.uf2",
+      "video": "HDMI + VGA + RGB TV"
+    }
+  ]
+}

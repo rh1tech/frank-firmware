@@ -1,0 +1,32 @@
+{
+  "repo": "DnCraptor/murmulator-os",
+  "repoId": 789884427,
+  "official": false,
+  "release": {
+    "version": "0.3.5",
+    "date": "2025-03-19",
+    "url": "https://github.com/DnCraptor/murmulator-os/releases/tag/v.0.3.5",
+    "files": [
+      {
+        "name": "murmulator-os-0.3.5-VGA-HDMI-RGB.uf2",
+        "url": "https://github.com/DnCraptor/murmulator-os/releases/download/v.0.3.5/murmulator-os-0.3.5.zip",
+        "zip": true
+      },
+      {
+        "name": "murmulator-os-0.3.5-i2s-VGA-HDMI-RGB.uf2",
+        "url": "https://github.com/DnCraptor/murmulator-os/releases/download/v.0.3.5/murmulator-os-0.3.5.zip",
+        "zip": true
+      },
+      {
+        "name": "murmulator-os-0.3.5-HDMI-VGA-RGB.uf2",
+        "url": "https://github.com/DnCraptor/murmulator-os/releases/download/v.0.3.5/murmulator-os-0.3.5.zip",
+        "zip": true
+      },
+      {
+        "name": "murmulator-os-0.3.5-i2s-HDMI-VGA-RGB.uf2",
+        "url": "https://github.com/DnCraptor/murmulator-os/releases/download/v.0.3.5/murmulator-os-0.3.5.zip",
+        "zip": true
+      }
+    ]
+  }
+}

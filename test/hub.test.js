@@ -105,8 +105,9 @@ function world() {
   cpSync(new URL('../hub.json', import.meta.url), join(root, 'hub.json'));
   writeFileSync(join(root, 'catalog/demo/entry.json'), JSON.stringify({ repo: 'a/demo', repoId: 7, official: true }));
   writeFileSync(join(root, 'catalog/demo/firmware.json'), JSON.stringify(manifest()));
-  w.build = async () => {
-    const r = await buildHub({ root, work: join(root, 'work'), pub: join(root, 'public'), base: 'https://x', gh: new GitHub({ fetch: w.fetch, token: 't' }) });
+  w.root = root;
+  w.build = async (opts = {}) => {
+    const r = await buildHub({ root, work: join(root, 'work'), pub: join(root, 'public'), base: 'https://x', gh: new GitHub({ fetch: w.fetch, token: 't' }), ...opts });
     return { fw: r.firmware.demo, st: r.status.demo, v1: JSON.parse(readFileSync(join(root, 'public/v1/catalog.json'))) };
   };
   return w;
@@ -119,7 +120,20 @@ test('a release arrives, and is downloaded once', async () => {
   assert.deepEqual(a.fw.entries[0].launcher, { M2: 'm2_demo_1_00.uf2' });
   assert.equal(a.v1.firmware.demo.release.assets[0].url, 'https://github.com/dl');
   await w.build();
-  assert.equal(w.downloads, 1);
+  assert.equal(w.downloads, 2); // once to look into, once for the mirror
+});
+
+test('our own files are mirrored under their hash; a failing mirror holds nothing up', async () => {
+  const w = world();
+  const sum = createHash('sha256').update(w.image).digest('hex');
+  const { fw } = await w.build();
+  assert.equal(fw.release.files[0].mirror, `https://x/v2/uf2/${sum}.uf2`);
+  assert.deepEqual(readFileSync(join(w.root, 'public/v2/uf2', `${sum}.uf2`)), w.image);
+  const late = world();
+  const r = await late.build({ mirrorMs: -1 });
+  assert.equal(r.fw.release.version, '1.00');
+  assert.equal(r.fw.release.files[0].mirror, undefined);
+  assert.equal((await late.build()).fw.release.files[0].mirror, `https://x/v2/uf2/${sum}.uf2`);
 });
 
 test('the repository\'s manifest wins over the hub\'s', async () => {

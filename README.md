@@ -53,7 +53,10 @@ node bin/build.js /tmp/hub/work /tmp/hub/public   # everything (GITHUB_TOKEN set
 
 For each entry the hub reads the manifest and the latest release from the
 GitHub API. A UF2 it has not seen is downloaded once to read its chip and
-flash range and to check its SHA-256; only those values are kept. When
+flash range and to check its SHA-256; only those values are kept in the
+catalogue. The files of our own firmware are also copied to
+`v2/uf2/<sha256>.uf2` (`mirror` in the catalogue), where the installer on
+frank2350.com can read them. When
 anything is wrong, the last good version stays in the catalogue and the reason
 goes to `status.json`. Nothing from a repository is ever run.
 

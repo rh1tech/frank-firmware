@@ -1,8 +1,12 @@
+<a href="https://frank2350.com/"><img src="https://raw.githubusercontent.com/rh1tech/frank/master/.github/frank-banner.svg" alt="FRANK: small boards that run old computers and consoles. frank2350.com, rh1.tech, by Mikhail Matveev" width="100%"></a>
+
+<p align="center"><a href="https://frank2350.com/"><b>frank2350.com</b></a> · <a href="https://frank2350.com/firmware">All firmware</a> · <a href="https://rh1.tech/">rh1.tech</a></p>
+
 # frank-firmware
 
 The FRANK firmware hub: which firmware there is for the RP2350 boards of the
 FRANK family, what it is, what it looks like, and which release file fits
-which board. Official page: **[frank.rh1.tech](https://frank.rh1.tech/)**.
+which board. Official page: **[frank2350.com](https://frank2350.com/)**.
 
 A firmware's texts and pictures live in its own repository, in `frank/`. Its
 files stay in its GitHub releases: **the hub links to them and never hosts or
@@ -23,7 +27,7 @@ In v2, `firmware.<slug>.entries[]` has two maps from board to file name:
 `defaults` (the file to flash when nobody chooses) and `launcher` (the file for
 frank-kickstart: HDMI, and clear of the launcher's flash).
 
-Used by FRANK Boot, frank-kickstart's releases, frank.rh1.tech and rh1.tech.
+Used by FRANK Boot, frank-kickstart's releases, frank2350.com and rh1.tech.
 
 ## This repository
 

@@ -60,7 +60,12 @@
       ]
     }
   },
-  "screenshots": [],
+  "screenshots": [
+    "screens/screen1.png",
+    "screens/screen2.png",
+    "screens/screen3.png",
+    "screens/screen4.png"
+  ],
   "entries": [
     {
       "id": "speccyp",

@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-video",
   "repoId": 1240857796,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/film.png",
+    "frank/screens/screen2.png",
+    "screenshots/*"
+  ]
 }

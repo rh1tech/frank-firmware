@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-msx",
   "repoId": 1218813294,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screenshot5.png",
+    "screenshots/*"
+  ]
 }

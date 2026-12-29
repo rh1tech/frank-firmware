@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-nes",
   "repoId": 1176820380,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "frank/screens/screen2.png",
+    "screenshots/*"
+  ]
 }

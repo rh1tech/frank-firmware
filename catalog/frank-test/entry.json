@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-test",
   "repoId": 1322811795,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/board-tests.png",
+    "screenshots/*"
+  ]
 }

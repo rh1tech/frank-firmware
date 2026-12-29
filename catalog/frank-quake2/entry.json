@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-quake2",
   "repoId": 1432634605,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "frank/screens/screen*",
+    "screenshots/*"
+  ]
 }

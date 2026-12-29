@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-fodder",
   "repoId": 1235648830,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screen8.png",
+    "screenshots/screen3.png",
+    "screenshots/screen7.png",
+    "screenshots/*"
+  ]
 }

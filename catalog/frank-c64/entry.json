@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-c64",
   "repoId": 1134929090,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screen3.png",
+    "screenshots/screen4.png",
+    "screenshots/*"
+  ]
 }

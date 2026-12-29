@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-digger",
   "repoId": 1168893198,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "images/screenshot2.png",
+    "images/screenshot*"
+  ]
 }

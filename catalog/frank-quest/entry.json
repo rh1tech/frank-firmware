@@ -1,5 +1,12 @@
 {
   "repo": "rh1tech/frank-quest",
   "repoId": 1228231806,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/kyra.png",
+    "screenshots/gobliins.png",
+    "screenshots/throttle.png",
+    "screenshots/launcher.png",
+    "screenshots/*"
+  ]
 }

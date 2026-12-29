@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-prince",
   "repoId": 1120564358,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/game.png",
+    "screenshots/torch.png",
+    "screenshots/*"
+  ]
 }

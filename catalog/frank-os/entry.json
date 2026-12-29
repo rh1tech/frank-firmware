@@ -1,5 +1,8 @@
 {
   "repo": "rh1tech/frank-os",
   "repoId": 1154605426,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "images/screenshot*"
+  ]
 }

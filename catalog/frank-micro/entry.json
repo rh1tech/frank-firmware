@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-micro",
   "repoId": 1264781342,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screen_2.jpg",
+    "screenshots/screen_4.jpg",
+    "screenshots/screen_3.jpg",
+    "screenshots/*"
+  ]
 }

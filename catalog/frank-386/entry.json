@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-386",
   "repoId": 1139260391,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screen3.png",
+    "screenshots/screen4.png",
+    "screenshots/screen2.png"
+  ]
 }

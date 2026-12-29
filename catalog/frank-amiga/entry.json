@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-amiga",
   "repoId": 1436374177,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "docs/screenshots/lemmings.png",
+    "docs/screenshots/turrican2.png",
+    "docs/screenshots/castlevania-stage1.png",
+    "docs/screenshots/*"
+  ]
 }

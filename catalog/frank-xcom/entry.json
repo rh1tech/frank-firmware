@@ -1,5 +1,14 @@
 {
   "repo": "rh1tech/frank-xcom",
   "repoId": 1479343801,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/geoscape_ufo.png",
+    "screenshots/battle_ufo.png",
+    "screenshots/base.png",
+    "screenshots/battle_tftd.png",
+    "screenshots/*",
+    "!screenshots/no_card.png",
+    "!screenshots/loading.png"
+  ]
 }

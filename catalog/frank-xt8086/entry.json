@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-xt8086",
   "repoId": 1354594376,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "docs/screenshots/drdos.png",
+    "docs/screenshots/browser.png",
+    "docs/screenshots/setup.png",
+    "docs/screenshots/boot.png"
+  ]
 }

@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-carma",
   "repoId": 1480891244,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/race.png",
+    "screenshots/*"
+  ]
 }

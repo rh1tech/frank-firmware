@@ -1,5 +1,8 @@
 {
   "repo": "rh1tech/frank-dino",
   "repoId": 1441719807,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "docs/screenshots/spectrum128.png"
+  ]
 }

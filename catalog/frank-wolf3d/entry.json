@@ -1,5 +1,9 @@
 {
   "repo": "rh1tech/frank-wolf3d",
   "repoId": 1205979960,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/game.png",
+    "screenshots/*"
+  ]
 }

@@ -1,5 +1,12 @@
 {
   "repo": "rh1tech/frank-cpc",
   "repoId": 1246088205,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screenshot3.jpg",
+    "screenshots/screenshot2.jpg",
+    "screenshots/screenshot4.jpg",
+    "screenshots/screenshot5.jpg",
+    "screenshots/*"
+  ]
 }

@@ -86,17 +86,22 @@ test('manifests', () => {
 
 // A GitHub with one repository, whose answers a test can change.
 function world() {
-  const w = { id: 7, down: false, tag: 'v1.00', file: 'm2_demo_1_00.uf2', image: uf2(), own: null, downloads: 0 };
+  const w = { id: 7, down: false, tag: 'v1.00', file: 'm2_demo_1_00.uf2', image: uf2(), own: null, downloads: 0, shots: {} };
   const blob = (b) => createHash('sha1').update(`blob ${b.length}\0`).update(b).digest('hex');
   w.fetch = async (url) => {
     if (w.down) throw new Error('network down');
     const json = (x) => new Response(JSON.stringify(x));
     const path = url.replace('https://api.github.com', '');
     if (path === '/repos/a/demo') return json({ id: w.id, private: false, full_name: 'a/demo' });
+    const folder = /\/git\/trees\/HEAD%3A(.+)$/.exec(path)?.[1];
+    if (folder) {
+      const list = Object.entries(w.shots).filter(([p]) => p.slice(0, p.lastIndexOf('/')) === decodeURIComponent(folder));
+      return list.length ? json({ tree: list.map(([p, b]) => ({ type: 'blob', path: p.split('/').pop(), sha: blob(b), size: b.length })) }) : new Response('', { status: 404 });
+    }
     if (path.includes('/git/trees/')) {
       return w.own === null ? new Response('', { status: 404 }) : json({ tree: [{ type: 'blob', path: 'firmware.json', sha: blob(w.own), size: w.own.length }] });
     }
-    if (path.includes('/git/blobs/')) return new Response(w.own);
+    if (path.includes('/git/blobs/')) return new Response(Object.values(w.shots).find((b) => path.endsWith(blob(b))) ?? w.own);
     if (path.endsWith('/releases/latest')) {
       return json({ tag_name: w.tag, published_at: '2026-01-01T00:00:00Z', html_url: 'https://github.com/a/demo', assets: [{ id: 1, state: 'uploaded', name: w.file, size: w.image.length, updated_at: w.tag, browser_download_url: 'https://github.com/dl', digest: `sha256:${createHash('sha256').update(w.image).digest('hex')}` }] });
     }
@@ -145,6 +150,40 @@ test('the repository\'s manifest wins over the hub\'s', async () => {
   const r = await w.build();
   assert.equal(r.fw.name, 'Own');
   assert.equal(r.st.manifest, 'repository');
+});
+
+test('screenshots follow the repository', async () => {
+  const png = (n) => { // the smallest header imageSize reads, and a byte of its own
+    const b = Buffer.alloc(40);
+    Buffer.from('89504e470d0a1a0a0000000d49484452', 'hex').copy(b);
+    b.writeUInt32BE(640, 16); b.writeUInt32BE(480, 20); b[39] = n;
+    return b;
+  };
+  const w = world();
+  const ask = (screenshots) => writeFileSync(join(w.root, 'catalog/demo/entry.json'), JSON.stringify({ repo: 'a/demo', repoId: 7, official: true, screenshots }));
+  const names = (fw) => fw.screenshots.map((u) => u.split('/').pop().replace(/-[0-9a-f]+\.png$/, ''));
+  ask(['screenshots/game.png', 'screenshots/*', '!screenshots/loading.png']);
+  w.shots = { 'screenshots/browser.png': png(1), 'screenshots/copy.png': png(1), 'screenshots/game.png': png(2), 'screenshots/loading.png': png(3), 'screenshots/notes.txt': Buffer.from('x') };
+  const a = await w.build();
+  assert.deepEqual(names(a.fw), ['game', 'browser']);
+  // taken again, and one more: no change in the hub
+  w.shots['screenshots/game.png'] = png(4);
+  w.shots['screenshots/settings.png'] = png(5);
+  const b = await w.build();
+  assert.deepEqual(names(b.fw), ['game', 'browser', 'settings']);
+  assert.notEqual(b.fw.screenshots[0], a.fw.screenshots[0]);
+  // renamed or broken: said, and the rest stays
+  delete w.shots['screenshots/game.png'];
+  w.shots['screenshots/settings.png'] = Buffer.from('not a picture');
+  const c = await w.build();
+  assert.deepEqual(names(c.fw), ['browser']);
+  assert.equal(c.st.ok, true);
+  assert.equal(c.st.warnings.length, 2);
+  // the folder is gone: the manifest's own (none here)
+  w.shots = {};
+  assert.deepEqual((await w.build()).fw.screenshots, []);
+  ask(['../secret/x.png']);
+  assert.match((await w.build()).st.errors[0], /right form/);
 });
 
 const bad = {

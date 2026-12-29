@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-war1",
   "repoId": 1452778514,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/game.png",
+    "screenshots/orcs.png",
+    "screenshots/title.png",
+    "screenshots/*"
+  ]
 }

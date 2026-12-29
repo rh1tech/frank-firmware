@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-apple",
   "repoId": 1130391891,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/screen6.png",
+    "screenshots/screen2.png",
+    "screenshots/*",
+    "!screenshots/screen5.png"
+  ]
 }

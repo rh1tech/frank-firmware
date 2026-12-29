@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-mac",
   "repoId": 1504841226,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/macii.png",
+    "screenshots/plus.png",
+    "screenshots/*"
+  ]
 }

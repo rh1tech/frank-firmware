@@ -99,5 +99,9 @@ not show up in 15 minutes, [status.json](https://data.frank2350.com/v2/status.js
 says why; the previous version stays listed meanwhile. Text and picture changes
 are taken from your default branch, without a release.
 
+If your repository keeps its screenshots in a folder of its own, ask for
+`"screenshots": ["screenshots/game.png", "screenshots/*"]` in your `entry.json`:
+the catalogue then follows that folder.
+
 Your firmware stays yours: the catalogue only links to the files on your
 GitHub releases.

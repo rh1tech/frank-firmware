@@ -1,5 +1,13 @@
 {
   "repo": "rh1tech/frank-build",
   "repoId": 1505975253,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/duke3d.png",
+    "screenshots/blood.png",
+    "screenshots/sw.png",
+    "screenshots/redneck.png",
+    "screenshots/nam.png",
+    "screenshots/*"
+  ]
 }

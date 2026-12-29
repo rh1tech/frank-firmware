@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-ecat",
   "repoId": 1451919537,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/bk.png",
+    "screenshots/agat.png",
+    "screenshots/*"
+  ]
 }

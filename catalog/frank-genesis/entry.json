@@ -1,5 +1,10 @@
 {
   "repo": "rh1tech/frank-genesis",
   "repoId": 1130487014,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "frank/screens/screen1.png",
+    "frank/screens/screen3.png",
+    "screenshots/*"
+  ]
 }

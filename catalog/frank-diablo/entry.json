@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-diablo",
   "repoId": 1480587075,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/town.png",
+    "screenshots/caves.png",
+    "screenshots/hell.png",
+    "screenshots/*"
+  ]
 }

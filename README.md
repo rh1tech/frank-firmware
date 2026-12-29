@@ -60,6 +60,12 @@ frank2350.com can read them. When
 anything is wrong, the last good version stays in the catalogue and the reason
 goes to `status.json`. Nothing from a repository is ever run.
 
+`screenshots` in `entry.json` takes the pictures straight from the repository,
+in place of the manifest's list: `["screenshots/game.png", "screenshots/*"]` is
+that one first (the thumbnail), then the rest of the folder, 12 at most;
+`"!screenshots/loading.png"` leaves one out. A picture taken again for a release
+is then in the catalogue within 15 minutes, with no second copy to update.
+
 `entry.json` can also hold `pin` (stay on a tag), `hidden` (not built),
 `unlisted` (built, only in `status.json`), `tagPattern` (a repository with a
 tag series per firmware) and `release` (files kept by hand, for a repository

@@ -1,5 +1,11 @@
 {
   "repo": "rh1tech/frank-dk1",
   "repoId": 1485246630,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/level.png",
+    "screenshots/campaign_map.png",
+    "screenshots/*",
+    "!screenshots/loading.png"
+  ]
 }

@@ -1,5 +1,12 @@
 {
   "repo": "rh1tech/frank-neogeo",
   "repoId": 1504586293,
-  "official": true
+  "official": true,
+  "screenshots": [
+    "screenshots/mslug.png",
+    "screenshots/androdun.png",
+    "screenshots/nam1975.png",
+    "screenshots/*",
+    "!screenshots/flashing.png"
+  ]
 }

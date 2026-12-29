@@ -77,6 +77,9 @@ test('manifests', () => {
   assert.match(manifestProblems(manifest({ colour: 1 }))[0], /unknown field/);
   assert.match(manifestProblems(manifest({ screenshots: ['../../etc/x.png'] }))[0], /right form/);
   assert.match(manifestProblems(manifest({ files: [{ match: '*', entry: 'no' }] }))[0], /no entry/);
+  const many = (n) => manifest({ entries: Array.from({ length: n }, (_, i) => ({ id: `g${i}`, title: `Game ${i}`, description: 'd' })) });
+  assert.deepEqual(manifestProblems(many(64)), []);
+  assert.match(manifestProblems(many(65))[0], /the limit is 64/);
   // 63 bytes, not 63 letters
   assert.match(manifestProblems(manifest({ entries: [{ id: 'demo', title: 'Ж'.repeat(40), description: 'd' }] }))[0], /80 bytes/);
 });

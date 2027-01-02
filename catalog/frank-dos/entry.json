@@ -1,0 +1,10 @@
+{
+  "repo": "rh1tech/frank-dos",
+  "repoId": 1470931811,
+  "official": true,
+  "screenshots": [
+    "screenshots/doom.png",
+    "screenshots/system.png",
+    "screenshots/*"
+  ]
+}
